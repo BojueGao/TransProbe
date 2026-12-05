@@ -47,7 +47,7 @@ python scripts/run_stage.py report --execute
 
 训练周期性保存 `runs/<stage>/resume.pt`，包含模型、优化器和随机数状态。恢复时执行**同一目录、同一阶段**的 run_stage 命令；保留原 protocol、代码和 manifest。数据路径工具在训练开始后拒绝改动清单。以最后写入的检查点为准，未写入的步骤会重算；不根据目标指标挑选检查点。
 
-模型完成后，`runs/<stage>/final.pt` 是固定第 10 轮权重，`complete.json` 是对应记录。源码包只有历史只读说明，初次解压时这些文件不存在。
+模型完成后，`runs/<stage>/final.pt` 是固定第 10 轮权重，`complete.json` 是对应记录，随训练生成。
 
 ## 完整目标评测与报告
 
@@ -69,6 +69,4 @@ python tools/predict.py --images /absolute/path/example.png --category bottle \
 
 `--category` 为该图所属对象类别，用于 CLIP 文本端点；无需目标图像的异常标签或掩码。输出 `prediction.npz`（image_logits / pixel_logits）及 metadata.json；连续 logit 没有伪装成已校准概率，也没有目标阈值拟合。窗口配对干预与冻结模型均逐图执行，不建立目标参考库。
 
-需要带资源记录的标准速度诊断时，运行 `python scripts/run_stage.py benchmark --execute`；它也计入本目录预算。原实验 batch 16、1 次预热、5 次重复，D 前向流程约 5.3356 秒/批、2.9987 图/秒，含 CPU→GPU 复制，不含数据文件读取和预处理。
-
-本次交付仅做了源码完整性、语法、配置和启动计划检查，未重新安装整个 Linux 环境或执行新增包装器的 GPU 训练分支。原模型已完成训练和评测的证据与本次代码打包验证分别存放，不混为同一次实验。
+需要带资源记录的标准速度诊断时，运行 `python scripts/run_stage.py benchmark --execute`；它也计入本目录预算。基准使用 batch 16、1 次预热和 5 次重复，计时包含 CPU→GPU 复制，数据读取和预处理在计时前完成。

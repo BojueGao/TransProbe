@@ -1,8 +1,0 @@
-{
-  "phase": "stopped_by_user",
-  "time": 1796309235.0728066,
-  "previous_phase": "train_base",
-  "stop_receipt": "audit/user_stop.json",
-  "training_completed": false,
-  "target_evaluation_completed": false
-}

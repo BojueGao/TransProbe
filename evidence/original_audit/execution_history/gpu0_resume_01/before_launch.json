@@ -1,7 +1,0 @@
-{
-  "pid": 199053,
-  "physical_gpu": 0,
-  "gpu_uuid": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
-  "python": "/home/ubuntu/MyDisk/from-system-disk/Code/reproductions/AA-CLIP_20260909/.venv/bin/python",
-  "time": 1796302754.6359754
-}

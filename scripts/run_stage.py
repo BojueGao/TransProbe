@@ -1,7 +1,6 @@
 """Optional no-lock Linux stage wrapper; unchanged model code, cumulative 24h budget.
 
-Without --execute this prints a plan only. Resource records belong to a NEW run;
-historical completed receipts are kept under evidence/, never used as skip markers.
+Without --execute this prints a plan only. Resource records are generated for the current run.
 """
 import argparse
 import importlib.util

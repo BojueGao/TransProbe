@@ -45,7 +45,7 @@
 | `detection` | visual `5e-5` / text `1e-3` / other `3e-4` | 0.01 |
 | `controls` | `3e-4` | 0.05 |
 
-各阶段的损失、增强方式、对照头和完整目标集见 [实验设置](docs/EXPERIMENT_SETTINGS.md)。仓库版本已归档的统计和原始评测说明见 [v33 r1 实验结果](evidence/original_docs/RESULTS.md)。
+各阶段的损失、增强方式、对照头和完整目标集见 [实验设置](docs/EXPERIMENT_SETTINGS.md)。
 
 ## 环境与运行
 
@@ -93,4 +93,4 @@ python tools/predict.py --images /absolute/path/example.png --category bottle \
   --arm D_response --detector global_local --output /absolute/path/prediction
 ```
 
-逐阶段命令、恢复方法和输出目录见 [运行指南](docs/RUNNING.md)。原始打包说明见 [PACKAGE_README.md](docs/PACKAGE_README.md)，各文件职责见 [代码索引](docs/CODE_MAP.md)，AA-CLIP 的来源和授权见 [第三方声明](THIRD_PARTY_NOTICES.md)。
+逐阶段命令、恢复方法和输出目录见 [运行指南](docs/RUNNING.md)。各文件职责见 [代码索引](docs/CODE_MAP.md)，AA-CLIP 的来源和授权见 [第三方声明](THIRD_PARTY_NOTICES.md)。

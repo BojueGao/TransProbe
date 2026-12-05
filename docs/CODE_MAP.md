@@ -17,7 +17,6 @@
 | scripts/ | 本次整理增加的路径配置、静态检查与分阶段资源记录工具 |
 | manifests/ | 实际样本 ID、标签、掩码和评测清单 |
 | references/ | v28/v31/v32 统计参考与摘要哈希，均不含权重 |
-| evidence/ | 完成实验的只读配置、报告与核验记录，不作为新运行状态 |
 
 旧 `launch.py`、`run_pipeline.py` 以及 audit 中包含 stop/launch/resume/archive 的运维脚本为完整源码记录。部分依赖原实验 PID、历史目录或旧锁配置；新解压工程不直接执行这些历史入口。使用本包 README 的新运行命令。
 
