@@ -1,0 +1,24 @@
+{
+  "all_historical_weights_unchanged": true,
+  "historical_hashes": {
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v28/lineage/v16_direct.pt": "8991aae92a96344ba3f1e71b4235a6e4179edf1f99b4ade90b33615ba5935f33",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v28/lineage/v6_adapter.pt": "8c31bbf12dcb28cd2cf1ef663037d977344653968e1b19dcd0c274b05731367b",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v28/anchor/frozen_tail.pt": "680cc6a63f3a50e27da63804da470e9d0262a0d662bb7ad3f0f062f75eefe2ff",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v28/lineage/v23_direct.pt": "3dda27a1f005605b5b3ae51c196716fcfe90e98aae1dc17641d5633d79e7fbf8",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v28/runs/full_last/probe/selected.pt": "a13e4499c22dc7023c1a7774e4bc5438d5e97fa77bbf173c7ae9257d35667482",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v30/runs/base/final.pt": "7e678257e7489c6eca826a1672820f6dab5641ab474c46717f21634caf629eb4",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v30/runs/static/final.pt": "9464cd18b2ae0934ad29b5ed89f79c722d215aef6ce422b56ee8c256ec222ed6",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v30/runs/controls/final.pt": "3b902f53686acbbd2cea8d42f79f6a2aeaf8302dea992a1cdb90c10c87b35ab0",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v31/runs/base/final.pt": "11ebbdaeb556ae9122190546e6043546089b99e725b8b4107e476064ab68bd4f",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v31/runs/static/final.pt": "265de8e381c976e0717393438909feb070513790b937dd3cf1eb8ff52ba6e78e",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v31/runs/controls/final.pt": "49d47f5bbfda307610e6d6a28886864cac60475ea79f2dcae0b1a350b99c0da2",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v32/runs/base/final.pt": "b4a66637a7bc22f7a4495552fbe423a0372364b4711d70e30319e4347abcbf4f",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v32/runs/static/final.pt": "2fb1f0b3ed572efa6796fe8d6743b59bb07f958530d1f69706174661f1b81b02",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v32/runs/controls/final.pt": "5b25e886d3d25447f1ef814da4a9da9b625018381543d7aec9b3d55c615d3735",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v32/runs/detection/final.pt": "8c049b4ea5bbd784465a2080116f3cf7ad705bcb4e4a584028dd77a98fdaf9fa"
+  },
+  "public_clip_unchanged": true,
+  "dependency_code_unchanged": true,
+  "recorded_training_code_unchanged": true,
+  "pre_evaluation_analysis_plan_unchanged": true
+}

@@ -1,0 +1,17 @@
+{
+  "python": "3.10.19 | packaged by conda-forge | (main, Jan 26 2026, 23:45:08) [GCC 14.3.0]",
+  "platform": "Linux-7.0.0-38-generic-x86_64-with-glibc2.43",
+  "packages": {
+    "torch": "2.10.0+cu130",
+    "torchvision": "0.25.0+cu130",
+    "numpy": "1.26.3",
+    "scipy": "1.11.4",
+    "scikit-learn": "1.4.0",
+    "Pillow": "10.2.0",
+    "timm": "0.9.12",
+    "ftfy": "6.3.1",
+    "regex": "2026.1.15"
+  },
+  "cuda_build": "13.0",
+  "cudnn": 91501
+}

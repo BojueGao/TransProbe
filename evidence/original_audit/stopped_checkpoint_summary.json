@@ -1,0 +1,12 @@
+{
+  "completed_epochs": 7,
+  "next_step_zero_based": 20,
+  "saved_steps_in_current_epoch": 20,
+  "saved_images_in_current_epoch": 2560,
+  "history_epochs": 7,
+  "source_unique_seen": 10821,
+  "optimizer_state_retained": true,
+  "rng_state_retained": true,
+  "sha256": "59ec545b9aa65c699119b25c5030d20ba2c4412d34b3289ff9811e1b5b819807",
+  "training_was_not_resumed": true
+}

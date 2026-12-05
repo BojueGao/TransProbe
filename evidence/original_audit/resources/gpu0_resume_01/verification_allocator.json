@@ -1,0 +1,15 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "verification",
+  "entry": "verify.py",
+  "args": [],
+  "success": true,
+  "started_epoch": 1796373742.9910574,
+  "ended_epoch": 1796374251.6935086,
+  "wall_seconds": 508.70245265960693,
+  "pid": 1339120,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": null,
+  "torch_peak_reserved_mib": null,
+  "time": "2026-12-04T16:50:51+08:00"
+}

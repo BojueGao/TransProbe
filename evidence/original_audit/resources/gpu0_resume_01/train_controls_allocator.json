@@ -1,0 +1,18 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "train_controls",
+  "entry": "train.py",
+  "args": [
+    "--stage",
+    "controls"
+  ],
+  "success": true,
+  "started_epoch": 1796327965.6562734,
+  "ended_epoch": 1796366487.3076763,
+  "wall_seconds": 38521.65140390396,
+  "pid": 589073,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": 19627.36767578125,
+  "torch_peak_reserved_mib": 24548.0,
+  "time": "2026-12-04T14:41:27+08:00"
+}

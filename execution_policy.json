@@ -1,0 +1,15 @@
+{
+  "server": "A100-15",
+  "physical_gpu_index": 0,
+  "gpu_uuid": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "training_and_inference_same_gpu": true,
+  "shared_gpu_lock": false,
+  "file_locks_in_active_controller": false,
+  "future_transprobe_variants_inherit_this_policy": true,
+  "report_each_result": ["server", "physical_gpu_index", "gpu_uuid", "stage_duration", "training_log_duration", "evaluation_inference_duration", "process_peak_gpu_memory", "torch_peak_allocated_and_reserved_memory", "whole_device_memory_separately"],
+  "telemetry_sampling_seconds": 5,
+  "training_memory_fraction_preserved": 0.70,
+  "authorization": "User requested resuming v33, all future TransProbe training and inference on A100-15 physical GPU0, no shared locks, explicit duration and GPU-memory reporting.",
+  "model_protocol_unchanged": true
+}

@@ -1,0 +1,2539 @@
+{
+  "dataset": "BrainMRI",
+  "all": [
+    {
+      "id": "9bb3c39c37f2880dcdc1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y1.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "7d5f7809b4818b5d8e3a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y10.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "0d20ca672e394f1b9a5e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y100.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "0bcef4b271982b85c023",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y101.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "5cde35eb92c78aabab81",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y102.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "a4957cdf2c39721bc351",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y103.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "38d330acaf81bc10367c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y104.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "a1bbb484c21e875f3e32",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y105.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "58c4c0b0c0343c2433fa",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y106.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1c52af7c77f7d8f53007",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y107.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "fc00c8d2859b7dbe5600",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y108.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "100cae631299a3aea2e4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y109.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "c57ac8d8cba41549608e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y11.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4d2eaf80314c267fd0b2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y111.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "cfc862be7ddb5c63825e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y112.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "84bbd95e2080b9a8df53",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y113.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "65f5a24a3610daf09123",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y114.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "294fa956c85cf330f7c7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y115.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "9bee13eef97c81b3c6e4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y116.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "013f2abc4b69d0eb032f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y117.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "9029c7d97b5b0a2bbb02",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y12.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "efc5f33a9c5451829cdb",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y120.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "bed0f413dcbea2ae3620",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y13.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "04f778e7bef61d09b2b8",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y14.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "cfd6250923a8c606389a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y146.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e2d00ad149e1a7897b4e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y147.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "8ed2d56229da6f67fb4d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y148.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "062ddfd9bf7b70c5cb50",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y15.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "5f6b51b955fea49de611",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y153.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "9a7b8cb2827031948480",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y154.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ee7a4c08f60b2a2d5c2e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y155.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "0b77f41d202517347a0f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y156.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "2027f627e25ffe75e8f1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y157.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "8f1d1c211b974352750f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y158.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "7acf9cf5562776730d48",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y159.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "be932c8952763ab9a265",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y16.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "d478f9c857b9a111f7a7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y160.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4c19bfbfa04be62d2414",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y161.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "cdeef211718126436b28",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y162.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "767d909a71be443b4f20",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y163.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "7043fb88e8b435fba161",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y164.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "0cc2332dd599193b56b1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y165.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "aafd93d69fb754742ac7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y166.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "734de4582a02a006d2b7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y167.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "8a0c654f1b152ee5ef97",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y168.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4267e276d1a8708cc869",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y169.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "49e502c4068fd25850fd",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y17.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e80abd7fba98fe52a34c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y170.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e4b5028651b87f205967",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y18.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "8106e0eee1b6a157ed84",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y180.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "69cc67303dc93863541c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y181.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "f0afddd88ffca11944fe",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y182.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "cc86528078d9b0131997",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y183.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "3c08093d68cfce35a750",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y184.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "beeff9de8b4921998e30",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y185.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ed14d14e2e0545c1bf10",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y186.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ecf772570d926e6643d2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y187.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "fef7c73461f0bcd03d2c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y188.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "b6b3aa5cb263c6c78c3d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y19.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "61fc30f655adafe06fef",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y192.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "b703dba76b97e9f4e193",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y193.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "75903302880c7109a84a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y194.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e71e2cbf1710f28495d2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y195.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1139793dbe8dbf04ef50",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y2.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ec1ba8efad10914fb4b5",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y20.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "9ce76f06bc4a0c8669c9",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y21.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "74d78ea85593c07babd2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y22.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "edebff38d8f6f1ba8cb6",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y23.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4ccf4baf5c60b0ad3190",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y24.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1d7cc8c9df85c39c69f4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y242.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1b2dd9bd0cd7ee0b9a1a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y243.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1a60f9af0971d4dfd9df",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y244.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "f645d62a20c9d23260b8",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y245.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "d55e8d10fde00ba80717",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y246.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "53b3a0caefb4d14d4bfc",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y247.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "21ac11326e23f918397b",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y248.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "eba0d06fc44661088307",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y249.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e35ca8094c1db28643df",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y25.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4fa73cacca1f8f5f9992",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y250.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1a27237eb496381fec59",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y251.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "49364e4323d399ba2854",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y252.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ce60027296abb20ebeb4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y253.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "21fdcb2415d4978dfa6e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y254.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "cf4ecf43c4120caeb206",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y255.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "12736992c96014dafd2b",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y256.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "624f39eb182752ceea6d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y257.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "b3ce0b931b6a150253ad",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y258.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4163e3d27dc43746d5fd",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y259.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "06c5b73f785510f4ebc7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y26.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "6012a2f4a0088224ab21",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y27.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e47b0250cf7b10d5279f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y28.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "3631e3ced628eed0cb5f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y29.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "e3733d3ea1d2e70413b6",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y3.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ae511b55faa5e23b29a9",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y30.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "544f9aa2b22b1ab80395",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y31.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4d097e753bbb457fd478",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y32.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "46149b0b6778e3776ce2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y33.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "452ca41cebba62691153",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y34.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "82875d62c80604dc0f43",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y35.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "834c4f97b179a2b34564",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y36.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "f4c521d6cd9b2081da1e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y37.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "59eaf314cfa5bd7bd1a3",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y38.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "6b0974b80aba58362410",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y39.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "d4837866022a42d72b65",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y4.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "28b1fec118e6ae808de0",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y40.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ff0510d8599cfcbce116",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y41.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1bf37b979a6b5407775b",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y42.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "99248b794b59dd4d1a4f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y44.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "27b94f62f683ba4ccbfa",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y45.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4fa262d74e80c7ba268a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y46.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4b9ab260983055c72076",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y47.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "fc477b05e63e625e5b47",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y49.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "3d090c6d10fc8e277e16",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y50.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "09dadda2fc80d6b7e5e4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y51.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "dad16d0123ada5a6dd6d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y52.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "97541106928deb3a85d4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y53.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "64da0772185c233d1440",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y54.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "7f293bc04bd7dc74afa1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y55.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "fab7b031893db64e7551",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y56.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "cc2545f931457f0a89ba",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y58.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "c852600133907bcb5137",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y59.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "4e9297629301f066bb2d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y6.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "3ddb154e7c4ca7f3dedd",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y60.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "16571cb35c798b5b170d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y61.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "738ff7bebe47064d6c34",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y62.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "90a8e4c2b183a1f32281",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y65.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "b2821f3a9989c31aa837",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y66.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "f6a6b98665697a8593ef",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y67.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1af3f1dc361b735689ab",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y69.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "8e5ea89128fbd6d3c4ad",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y7.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "574f2b525daa0d3c44e3",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y70.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "842090626430a8e24394",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y71.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "653d5d9678112e460233",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y73.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "2a49fcb29f3178f225aa",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y74.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "0656010d5ee45eb15ef9",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y75.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "17cdfe796ea7f78a5b0f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y76.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "63e54773f7f86e2564d2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y77.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "bf73860f8659cc61fc3f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y78.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "fc642e3d24d58cdadb4b",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y79.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "2819e09ef847a760a4a3",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y8.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ae48e13836cb11592296",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y81.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "b99087e397537b83a811",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y82.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "188273b7a6640ac24d55",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y85.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "ee8de1dea2f73daf5a47",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y86.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "17198d73d95523608e8d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y89.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "aa391d76a7f6f62eecf6",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y9.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "f180bb45dbfd73bf8da7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y90.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "9b7e25603cf690457358",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y91.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "1f849789230f0e829fba",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y92.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "de2b4f43f715b1e0fdb2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y92.png",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "2a504f505dc7e507abff",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y95.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "bdbcf8cf241881a79fc9",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y96.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "934e267b965ec3fc8414",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y97.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "79b58838e5c6fbce819e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y98.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "8d039203c0477f0244b7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/defect/Y99.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 1,
+      "task": "detection"
+    },
+    {
+      "id": "52f611dacf6daa61de42",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/1 no.jpeg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "bb7bc9f32577c71a6db0",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/10 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "c46a04a3cc05d93b2efc",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/11 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "abab712a6974eb0c35aa",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/12 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "18945c18abc02822f59f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/13 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "4bccb57312e44062d735",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/14 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "832743ff0d9a2da52262",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/15 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "8bdfe17c0d2e95c6d890",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/17 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "9606fdd7b652be7b042e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/18 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "da244b23eee68b8092e8",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/19 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "078d1b5a9617332c505d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/2 no.jpeg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "3a9592a0b1c310b01235",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/20 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "ad84d560b09bab6eee17",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/21 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "15b00fe8805260e6d0ce",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/22 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "73a96e78ca7fd099691d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/23 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "1a2d97b89c8a8ac029fa",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/24 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "4c357b3bf5ab24d1897f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/25 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "c1ea630653133fb76b51",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/26 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "0753613698647b924123",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/27 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "a0fc425fa5befe88a4b0",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/28 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "6a4825f18d7148fccde0",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/29 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "7fb0e41011a69d64a194",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/3 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "d0edb4ba490546ab49a1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/30 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "4b9da14fc4130d249e0f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/31 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "1df402d0a52470218304",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/32 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "9c20bec2a9cfd3bd67e8",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/33 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "5afbcadcd31228c83f82",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/34 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "0038a99fe3bfb489dbe7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/35 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "0203ab4a5d370c8b3cf5",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/36 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "b9c5d982760510a00379",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/37 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "214f0ae328fe3b1ff350",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/38 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "2ea7dbef949aa6f75e14",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/39 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "5511e9c7a5f0f2bffcca",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/4 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "94831a3a4e19345dc206",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/40 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "83fc2be46f8cf809de19",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/41 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "b658d3bb3668c02cb357",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/42 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "8d6fbd988a96e20b8b31",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/43 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "b48350d6bf52f5914a38",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/44no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "df8de70cc1da5af7d3e6",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/45 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "13b3d1d25289e45b7b45",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/46 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "3d5934d9c3a3bb95afb7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/47 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "9fcd73174911af3f38d2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/48 no.jpeg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "bca0c39b08422292a3ce",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/49 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "0cc989bf47b941a53cf8",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/5 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "fab72036717360f438d1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/50 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "6061ae527e8c74774a82",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/6 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "838e3fa4bc8e55aa03c6",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/7 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "489c3f8746cb65c4335d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/8 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "451c95b708d8b2820967",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/9 no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "494d52de91032f41e5d2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N1.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "5b22a9bae005676f563c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N11.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "27f724ef47614597265f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N15.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "3243963a1f9aeb4363f7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N16.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "6da73129ea631c02eb16",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N17.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "0904e8ba58f09b772e3e",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N19.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "90206a4a878d9a4a52d3",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N2.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "71f797636c984ef9b21f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N20.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "791aebe27a70bca6acb4",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N21.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "64ec3b659284a471c17a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N22.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "88f8597503f75bc3a71c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N26.JPG",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "70647fe9913219c1bfbd",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N3.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "f722fcda28052aa3a174",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N5.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "2f4e2bcf7856950890f6",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/N6.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "d0a8bc49215cbf5bc6b2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No11.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "8a6f11f341340e02e3bd",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No12.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "63561314bd13f925ff64",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No13.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "9eedc7c1244e25f4a851",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No14.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "1008bb946e165f47a686",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No15.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "e71844ded1ef978e5a3a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No16.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "6b432859b5d7d0c3d497",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No17.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "521e2fdb7a0bb4b4a67c",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No18.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "ffa236eb8b4242a650e5",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No19.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "3317dfdece7bd669828b",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No20.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "4ed111ad1d40437a4109",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No21.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "742d808959e5315a38ce",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/No22.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "22a69bd7560f29303588",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 1.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "582569b1f915a70f6fd8",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 10.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "a963485100c2d878bac1",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 100.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "020abc1e6e5408b267eb",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 2.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "245d8369ba835631f5a5",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 3.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "0d3c5aec2640ed4663e7",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 4.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "8645c607cdaa14619464",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 5.jpeg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "ec830d944f05bbb58496",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 6.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "09e8acac8ca8c7039b49",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 7.jpeg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "9d491356f92bb6e35bab",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 8.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "e17d144dd6a403e19f37",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 89.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "9fd511baa14759d31fe9",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 9.png",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "51327fcb6a1708a0aad2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 90.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "84b817867eabda30c18b",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 91.jpeg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "a6f9424d9fa232091b96",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 92.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "1c97e494296cd7ea7f7d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 923.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "b928dbf14b5d3b364ead",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 94.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "f906835122c25473ec4f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 95.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "3fda8838236e860a180d",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 96.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "6711c374f426a0451a92",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 97.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "6dfc2123e3bef2c3947f",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 98.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "987f2ff5a643164ae9b2",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no 99.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    },
+    {
+      "id": "11161e597b2b7461483a",
+      "root": "/home/ubuntu/MyDisk/data/brain_mri",
+      "image_path": "test/good/no.jpg",
+      "mask_path": "",
+      "class_name": "brain MRI",
+      "label": 0,
+      "task": "detection"
+    }
+  ],
+  "test": [
+    "9bb3c39c37f2880dcdc1",
+    "7d5f7809b4818b5d8e3a",
+    "0d20ca672e394f1b9a5e",
+    "0bcef4b271982b85c023",
+    "5cde35eb92c78aabab81",
+    "a4957cdf2c39721bc351",
+    "38d330acaf81bc10367c",
+    "a1bbb484c21e875f3e32",
+    "58c4c0b0c0343c2433fa",
+    "1c52af7c77f7d8f53007",
+    "fc00c8d2859b7dbe5600",
+    "100cae631299a3aea2e4",
+    "c57ac8d8cba41549608e",
+    "4d2eaf80314c267fd0b2",
+    "cfc862be7ddb5c63825e",
+    "84bbd95e2080b9a8df53",
+    "65f5a24a3610daf09123",
+    "294fa956c85cf330f7c7",
+    "9bee13eef97c81b3c6e4",
+    "013f2abc4b69d0eb032f",
+    "9029c7d97b5b0a2bbb02",
+    "efc5f33a9c5451829cdb",
+    "bed0f413dcbea2ae3620",
+    "04f778e7bef61d09b2b8",
+    "cfd6250923a8c606389a",
+    "e2d00ad149e1a7897b4e",
+    "8ed2d56229da6f67fb4d",
+    "062ddfd9bf7b70c5cb50",
+    "5f6b51b955fea49de611",
+    "9a7b8cb2827031948480",
+    "ee7a4c08f60b2a2d5c2e",
+    "0b77f41d202517347a0f",
+    "2027f627e25ffe75e8f1",
+    "8f1d1c211b974352750f",
+    "7acf9cf5562776730d48",
+    "be932c8952763ab9a265",
+    "d478f9c857b9a111f7a7",
+    "4c19bfbfa04be62d2414",
+    "cdeef211718126436b28",
+    "767d909a71be443b4f20",
+    "7043fb88e8b435fba161",
+    "0cc2332dd599193b56b1",
+    "aafd93d69fb754742ac7",
+    "734de4582a02a006d2b7",
+    "8a0c654f1b152ee5ef97",
+    "4267e276d1a8708cc869",
+    "49e502c4068fd25850fd",
+    "e80abd7fba98fe52a34c",
+    "e4b5028651b87f205967",
+    "8106e0eee1b6a157ed84",
+    "69cc67303dc93863541c",
+    "f0afddd88ffca11944fe",
+    "cc86528078d9b0131997",
+    "3c08093d68cfce35a750",
+    "beeff9de8b4921998e30",
+    "ed14d14e2e0545c1bf10",
+    "ecf772570d926e6643d2",
+    "fef7c73461f0bcd03d2c",
+    "b6b3aa5cb263c6c78c3d",
+    "61fc30f655adafe06fef",
+    "b703dba76b97e9f4e193",
+    "75903302880c7109a84a",
+    "e71e2cbf1710f28495d2",
+    "1139793dbe8dbf04ef50",
+    "ec1ba8efad10914fb4b5",
+    "9ce76f06bc4a0c8669c9",
+    "74d78ea85593c07babd2",
+    "edebff38d8f6f1ba8cb6",
+    "4ccf4baf5c60b0ad3190",
+    "1d7cc8c9df85c39c69f4",
+    "1b2dd9bd0cd7ee0b9a1a",
+    "1a60f9af0971d4dfd9df",
+    "f645d62a20c9d23260b8",
+    "d55e8d10fde00ba80717",
+    "53b3a0caefb4d14d4bfc",
+    "21ac11326e23f918397b",
+    "eba0d06fc44661088307",
+    "e35ca8094c1db28643df",
+    "4fa73cacca1f8f5f9992",
+    "1a27237eb496381fec59",
+    "49364e4323d399ba2854",
+    "ce60027296abb20ebeb4",
+    "21fdcb2415d4978dfa6e",
+    "cf4ecf43c4120caeb206",
+    "12736992c96014dafd2b",
+    "624f39eb182752ceea6d",
+    "b3ce0b931b6a150253ad",
+    "4163e3d27dc43746d5fd",
+    "06c5b73f785510f4ebc7",
+    "6012a2f4a0088224ab21",
+    "e47b0250cf7b10d5279f",
+    "3631e3ced628eed0cb5f",
+    "e3733d3ea1d2e70413b6",
+    "ae511b55faa5e23b29a9",
+    "544f9aa2b22b1ab80395",
+    "4d097e753bbb457fd478",
+    "46149b0b6778e3776ce2",
+    "452ca41cebba62691153",
+    "82875d62c80604dc0f43",
+    "834c4f97b179a2b34564",
+    "f4c521d6cd9b2081da1e",
+    "59eaf314cfa5bd7bd1a3",
+    "6b0974b80aba58362410",
+    "d4837866022a42d72b65",
+    "28b1fec118e6ae808de0",
+    "ff0510d8599cfcbce116",
+    "1bf37b979a6b5407775b",
+    "99248b794b59dd4d1a4f",
+    "27b94f62f683ba4ccbfa",
+    "4fa262d74e80c7ba268a",
+    "4b9ab260983055c72076",
+    "fc477b05e63e625e5b47",
+    "3d090c6d10fc8e277e16",
+    "09dadda2fc80d6b7e5e4",
+    "dad16d0123ada5a6dd6d",
+    "97541106928deb3a85d4",
+    "64da0772185c233d1440",
+    "7f293bc04bd7dc74afa1",
+    "fab7b031893db64e7551",
+    "cc2545f931457f0a89ba",
+    "c852600133907bcb5137",
+    "4e9297629301f066bb2d",
+    "3ddb154e7c4ca7f3dedd",
+    "16571cb35c798b5b170d",
+    "738ff7bebe47064d6c34",
+    "90a8e4c2b183a1f32281",
+    "b2821f3a9989c31aa837",
+    "f6a6b98665697a8593ef",
+    "1af3f1dc361b735689ab",
+    "8e5ea89128fbd6d3c4ad",
+    "574f2b525daa0d3c44e3",
+    "842090626430a8e24394",
+    "653d5d9678112e460233",
+    "2a49fcb29f3178f225aa",
+    "0656010d5ee45eb15ef9",
+    "17cdfe796ea7f78a5b0f",
+    "63e54773f7f86e2564d2",
+    "bf73860f8659cc61fc3f",
+    "fc642e3d24d58cdadb4b",
+    "2819e09ef847a760a4a3",
+    "ae48e13836cb11592296",
+    "b99087e397537b83a811",
+    "188273b7a6640ac24d55",
+    "ee8de1dea2f73daf5a47",
+    "17198d73d95523608e8d",
+    "aa391d76a7f6f62eecf6",
+    "f180bb45dbfd73bf8da7",
+    "9b7e25603cf690457358",
+    "1f849789230f0e829fba",
+    "de2b4f43f715b1e0fdb2",
+    "2a504f505dc7e507abff",
+    "bdbcf8cf241881a79fc9",
+    "934e267b965ec3fc8414",
+    "79b58838e5c6fbce819e",
+    "8d039203c0477f0244b7",
+    "52f611dacf6daa61de42",
+    "bb7bc9f32577c71a6db0",
+    "c46a04a3cc05d93b2efc",
+    "abab712a6974eb0c35aa",
+    "18945c18abc02822f59f",
+    "4bccb57312e44062d735",
+    "832743ff0d9a2da52262",
+    "8bdfe17c0d2e95c6d890",
+    "9606fdd7b652be7b042e",
+    "da244b23eee68b8092e8",
+    "078d1b5a9617332c505d",
+    "3a9592a0b1c310b01235",
+    "ad84d560b09bab6eee17",
+    "15b00fe8805260e6d0ce",
+    "73a96e78ca7fd099691d",
+    "1a2d97b89c8a8ac029fa",
+    "4c357b3bf5ab24d1897f",
+    "c1ea630653133fb76b51",
+    "0753613698647b924123",
+    "a0fc425fa5befe88a4b0",
+    "6a4825f18d7148fccde0",
+    "7fb0e41011a69d64a194",
+    "d0edb4ba490546ab49a1",
+    "4b9da14fc4130d249e0f",
+    "1df402d0a52470218304",
+    "9c20bec2a9cfd3bd67e8",
+    "5afbcadcd31228c83f82",
+    "0038a99fe3bfb489dbe7",
+    "0203ab4a5d370c8b3cf5",
+    "b9c5d982760510a00379",
+    "214f0ae328fe3b1ff350",
+    "2ea7dbef949aa6f75e14",
+    "5511e9c7a5f0f2bffcca",
+    "94831a3a4e19345dc206",
+    "83fc2be46f8cf809de19",
+    "b658d3bb3668c02cb357",
+    "8d6fbd988a96e20b8b31",
+    "b48350d6bf52f5914a38",
+    "df8de70cc1da5af7d3e6",
+    "13b3d1d25289e45b7b45",
+    "3d5934d9c3a3bb95afb7",
+    "9fcd73174911af3f38d2",
+    "bca0c39b08422292a3ce",
+    "0cc989bf47b941a53cf8",
+    "fab72036717360f438d1",
+    "6061ae527e8c74774a82",
+    "838e3fa4bc8e55aa03c6",
+    "489c3f8746cb65c4335d",
+    "451c95b708d8b2820967",
+    "494d52de91032f41e5d2",
+    "5b22a9bae005676f563c",
+    "27f724ef47614597265f",
+    "3243963a1f9aeb4363f7",
+    "6da73129ea631c02eb16",
+    "0904e8ba58f09b772e3e",
+    "90206a4a878d9a4a52d3",
+    "71f797636c984ef9b21f",
+    "791aebe27a70bca6acb4",
+    "64ec3b659284a471c17a",
+    "88f8597503f75bc3a71c",
+    "70647fe9913219c1bfbd",
+    "f722fcda28052aa3a174",
+    "2f4e2bcf7856950890f6",
+    "d0a8bc49215cbf5bc6b2",
+    "8a6f11f341340e02e3bd",
+    "63561314bd13f925ff64",
+    "9eedc7c1244e25f4a851",
+    "1008bb946e165f47a686",
+    "e71844ded1ef978e5a3a",
+    "6b432859b5d7d0c3d497",
+    "521e2fdb7a0bb4b4a67c",
+    "ffa236eb8b4242a650e5",
+    "3317dfdece7bd669828b",
+    "4ed111ad1d40437a4109",
+    "742d808959e5315a38ce",
+    "22a69bd7560f29303588",
+    "582569b1f915a70f6fd8",
+    "a963485100c2d878bac1",
+    "020abc1e6e5408b267eb",
+    "245d8369ba835631f5a5",
+    "0d3c5aec2640ed4663e7",
+    "8645c607cdaa14619464",
+    "ec830d944f05bbb58496",
+    "09e8acac8ca8c7039b49",
+    "9d491356f92bb6e35bab",
+    "e17d144dd6a403e19f37",
+    "9fd511baa14759d31fe9",
+    "51327fcb6a1708a0aad2",
+    "84b817867eabda30c18b",
+    "a6f9424d9fa232091b96",
+    "1c97e494296cd7ea7f7d",
+    "b928dbf14b5d3b364ead",
+    "f906835122c25473ec4f",
+    "3fda8838236e860a180d",
+    "6711c374f426a0451a92",
+    "6dfc2123e3bef2c3947f",
+    "987f2ff5a643164ae9b2",
+    "11161e597b2b7461483a"
+  ],
+  "source": "VisA",
+  "target_selection": "released test partition; SDD full dataset"
+}

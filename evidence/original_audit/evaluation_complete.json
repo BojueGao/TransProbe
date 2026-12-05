@@ -1,0 +1,35 @@
+{
+  "datasets": [
+    "HeadCT",
+    "BrainMRI",
+    "Br35H",
+    "MVTec",
+    "MPDD",
+    "BTAD",
+    "SDD",
+    "DTD-S",
+    "ISIC",
+    "ColonDB",
+    "ClinicDB",
+    "Kvasir",
+    "TN3K",
+    "DAGM"
+  ],
+  "arms": [
+    "global_static",
+    "window_anchor",
+    "A_static",
+    "B_intervened",
+    "C_concat",
+    "D_response",
+    "E_direction"
+  ],
+  "checkpoint_sha256": {
+    "base": "9754218f868eb6b6440dae78e7c5b4c18b9f11bbd325283ffc3c690b5d0d1674",
+    "static": "5d44d0188f4e6a797819a415f7d59dee42d7085b1e99b25a389b6f71b5ab366d",
+    "detection": "1e11df8a219dd8d07973a210e41d164d9ed47e592d0998fd74118dd0519fe947",
+    "controls": "353b4dc1ddced211344cce93750674c6f2b93802378a603f1b96d57136f91606"
+  },
+  "protocol_sha256": "851967b7b74fab61cfd35ae46f1dfb82a9405027c62be0f3617b2d3a6dcfc092",
+  "time": 1796373729.509817
+}

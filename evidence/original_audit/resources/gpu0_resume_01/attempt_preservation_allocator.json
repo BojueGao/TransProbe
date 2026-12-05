@@ -1,0 +1,15 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "attempt_preservation",
+  "entry": "audit/attempt_preservation.py",
+  "args": [],
+  "success": true,
+  "started_epoch": 1796374785.1438527,
+  "ended_epoch": 1796374787.1398554,
+  "wall_seconds": 1.9960033893585205,
+  "pid": 1359945,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": null,
+  "torch_peak_reserved_mib": null,
+  "time": "2026-12-04T16:59:47+08:00"
+}

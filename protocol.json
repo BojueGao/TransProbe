@@ -1,0 +1,159 @@
+{
+  "version": "v33-window-aligned-amplitude-response",
+  "engineering_revision": "r1",
+  "seed": 0,
+  "source": "VisA",
+  "source_count": 10821,
+  "source_split": "all",
+  "validation": false,
+  "checkpoint_policy": "fixed_final_epoch_each_stage",
+  "stages": [
+    "base",
+    "static",
+    "detection",
+    "controls"
+  ],
+  "epochs_per_stage": 10,
+  "groups_per_class_per_epoch": 203,
+  "presentations_per_epoch": 9744,
+  "group_layout": "two_normal_then_two_anomalous_same_category",
+  "sampler": "equal_category_groups; shuffled without-replacement cycling queues per category-label across epochs; all source images must be covered in each completed stage",
+  "batch_size": 128,
+  "base_micro_batch": 16,
+  "frozen_reader_micro_batch": 16,
+  "clip_micro_batch": 16,
+  "eval_batch_size": 32,
+  "workers": 2,
+  "input_size": 518,
+  "feature_layers": [
+    6,
+    12,
+    18,
+    24
+  ],
+  "feature_width": 768,
+  "clip_precision": "CLIP FP32 TF32off; stored featuresFP16; base/detection adapters and window head linear/convolutionBF16; mixing,losses FP32",
+  "base_model": "bounded residual visual adaptation and shared state offsets; 75percent object-agnostic and25percent category direction; cosine-only localization; no arbitrary Evidence MLP; detached pixel path for image calibration",
+  "base_loss": "mean clean/style balanced_BCE+positive_Dice+0.5_equal_region_coverage;0.1_style_consistency;image_BCE_detached_map",
+  "base_supervision_resolution": 518,
+  "base_lrs": {
+    "visual": 5e-05,
+    "text": 0.001,
+    "other": 0.0001
+  },
+  "base_weight_decay": 0.01,
+  "static_model": "convex two-step feature-affinity message passing of base logits at74 grid; spatial offsets8 at dilation1/2; no raw-feature anomaly predictor",
+  "static_lr": 0.003,
+  "static_weight_decay": 0.01,
+  "control_lr": 0.0003,
+  "control_weight_decay": 0.05,
+  "optimizer": "AdamW",
+  "schedule": "epoch_cosine_1_to_0.1",
+  "gradient_clip_norm": 5,
+  "localization_loss": "balanced full-resolution pixel BCE + positive-image Dice +0.5 equal-region low-FPR coverage;0.1 clean/style consistency",
+  "control_parameters_each": 24742,
+  "arms": {
+    "A_static": "factual only",
+    "B_intervened": "intervention only",
+    "C_concat": "ordinary factual/intervention fusion",
+    "D_response": "factual conditioned raw paired response",
+    "E_direction": "factual conditioned spatially centered unit-RMS response"
+  },
+  "shared_controls": "five independent optimizers; same24742 initial parameters, exact same source images, windows, features and style plan; independent learned2view and4layer convex weights",
+  "image_detection": "independent global CLS and multi-scale local semantic detector; no localization gradients or historical task weights; shared fused detection for all localization readouts",
+  "generic_weights_only": "OpenAI CLIP ViT-L/14@336px; no v6/v12/v16/v23/v28 task checkpoint load",
+  "preprocessing": "same AA-CLIP visual-stage raw augmentation as v28",
+  "target_selection": false,
+  "metric": "v28 exact image/pixel AUROC and AP; 200-threshold 8-connected PRO with FPR0.3; identical manifests and 518x518 metric grid",
+  "gpu_uuids_allowed": [
+    "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff"
+  ],
+  "gpu3_prohibited": true,
+  "historical_weights": "all v28/v30/v31/v32 preserved, never initialization/teachers",
+  "confirmation_scope": "single seed developmental comparison; no statistical significance or independent unseen benchmark claim",
+  "base_arms": [
+    "base_clean",
+    "base"
+  ],
+  "visual_hidden": 32,
+  "visual_residual_bound": 0.25,
+  "text_residual_bound": 0.25,
+  "generic_state_fraction": 0.75,
+  "style_max_strength": 0.35,
+  "style_beta": 0.1,
+  "style_probability": 0.5,
+  "style_consistency_weight": 0.1,
+  "region_loss_weight": 0.5,
+  "style_definition": "source-only channel mean/std exchange with different-category same-label donor; weak Beta statistics mix; same affine for factual/intervened paired features; no target statistics fitting",
+  "static_micro_batch": 16,
+  "control_micro_batch": 16,
+  "literature": "WinCLIP section4.2 multi-scale window evidence is a motivation, not a reproduction; our windows use crops/re-encoding and native-versus-independent-VV patch pairs, not masked-token window CLS",
+  "localization_readouts": [
+    "global_static",
+    "window_anchor",
+    "A_static",
+    "B_intervened",
+    "C_concat",
+    "D_response",
+    "E_direction"
+  ],
+  "detection_readouts": [
+    "legacy",
+    "global",
+    "local",
+    "global_local"
+  ],
+  "primary_candidate": "D_response + replayed v32 global_local detector",
+  "interpolation_control": "bilinear37to74to518 with align_corners=False; zero learned parameters",
+  "detection_micro_batch": 16,
+  "detection_hidden": 32,
+  "detection_residual_bound": 0.25,
+  "detection_temperature_initial": 100.0,
+  "detection_temperature_bounds": [
+    1.0,
+    100.0
+  ],
+  "detection_global_weight_bounds": [
+    0.1,
+    0.9
+  ],
+  "detection_local_pool_kernels": [
+    1,
+    3,
+    7
+  ],
+  "detection_local_top_fraction": 0.01,
+  "detection_lrs": {
+    "visual": 5e-05,
+    "text": 0.001,
+    "other": 0.0003
+  },
+  "detection_weight_decay": 0.01,
+  "detection_patch_weight": 0.5,
+  "detection_consistency_weight": 0.1,
+  "detection_loss": "mean BCE across fused/global/local image logits +0.5*(balanced full-resolution patch BCE+positive-image Dice); average clean/style supervision +0.1 image probability consistency",
+  "detection_style": "same source-only same-label/different-category donor as local statistic mix; CLS convex blend with same donor and strength then unit normalization; no target fitting",
+  "localization_replay": "fresh v32 base/static with unchanged numerical training; new controls replace old heads; historical weights only compared by hashes",
+  "control_grid": 74,
+  "window_crop_size": 294,
+  "window_offsets": [
+    0,
+    224
+  ],
+  "window_input_size": 448,
+  "window_feature_grid": 32,
+  "window_canvas_crop_size": 42,
+  "window_canvas_offsets": [
+    0,
+    32
+  ],
+  "window_blend_floor": 0.05,
+  "window_anchor_fraction": 0.5,
+  "control_residual_bound": 1.5,
+  "control_loss": "same full518 balanced BCE+positive Dice+0.5region coverage, mean clean/style +0.1 consistency; no new loss term",
+  "window_rule": "four overlapping294pixel crops from augmented518input, each resized448; same public CLIP; align32patch maps back to42cells on74grid with fixed positive cosine blending; no target fitting",
+  "response_rule": "two aligned views: full image and blended local windows; raw sqrt768*(I-F), no response normalization or output spatial-mean removal; E compares spatial centering plus RMS normalization together, not amplitude alone",
+  "detection_replay": "fresh public-CLIP v32 detection training unchanged; require final base/static/detection tensor equality before target evaluation",
+  "budget": "one fixed10epoch round per4stages, five matched controls,7localization+4detection readouts across14targets; no target-driven extra rounds",
+  "content_rule": "All five heads retain uncentered factual/intervention content, scaled by sqrt768; no per-image spatial content mean removal. Fairness amendment before all target observations; r0 partial attempt preserved."
+}

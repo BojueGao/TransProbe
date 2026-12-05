@@ -1,0 +1,100 @@
+{
+  "primary": "D_response + replayed v32 global_local detector",
+  "seed": 0,
+  "validation": false,
+  "target_selection": false,
+  "checkpoint": "epoch10_each_stage",
+  "contrasts": [
+    [
+      "D_response",
+      "v32_D"
+    ],
+    [
+      "D_response",
+      "v31_D"
+    ],
+    [
+      "D_response",
+      "v28"
+    ],
+    [
+      "D_response",
+      "A_static"
+    ],
+    [
+      "D_response",
+      "B_intervened"
+    ],
+    [
+      "D_response",
+      "C_concat"
+    ],
+    [
+      "D_response",
+      "E_direction"
+    ],
+    [
+      "D_response",
+      "window_anchor"
+    ],
+    [
+      "window_anchor",
+      "global_static"
+    ],
+    [
+      "A_static",
+      "window_anchor"
+    ]
+  ],
+  "detection_contrasts": [
+    [
+      "global_local",
+      "v32_D"
+    ],
+    [
+      "global_local",
+      "v31_D"
+    ],
+    [
+      "global_local",
+      "v28"
+    ],
+    [
+      "global_local",
+      "legacy"
+    ],
+    [
+      "global_local",
+      "global"
+    ],
+    [
+      "global_local",
+      "local"
+    ]
+  ],
+  "domains": {
+    "industrial": [
+      "MVTec",
+      "MPDD",
+      "BTAD",
+      "SDD",
+      "DTD-S",
+      "DAGM"
+    ],
+    "medical_localization": [
+      "ISIC",
+      "ColonDB",
+      "ClinicDB",
+      "Kvasir",
+      "TN3K"
+    ],
+    "medical_detection": [
+      "HeadCT",
+      "BrainMRI",
+      "Br35H"
+    ]
+  },
+  "success": "retain exact v32 detection; D exceeds v32 P-AUROC and PRO and matched A/B on both macro metrics; substantive paired gain predefined >=0.3pp each versus A and B, plus majority datasets dual improvement; all target regressions reported",
+  "amplitude_evidence": "D versus E separates raw response amplitude/mean preservation from direction normalization at same views,head capacity,budget; not proof every amplitude design is optimal",
+  "limitations": "one developmental seed; historically reused targets; raw versus normalized response changes intensity and spatial mean together; no significance or independent SOTA confirmation"
+}

@@ -1,0 +1,15 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "inference_verification",
+  "entry": "audit/check_prediction.py",
+  "args": [],
+  "success": true,
+  "started_epoch": 1796374255.881551,
+  "ended_epoch": 1796374394.8729036,
+  "wall_seconds": 138.99135327339172,
+  "pid": 1349040,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": 5006.49658203125,
+  "torch_peak_reserved_mib": 11572.0,
+  "time": "2026-12-04T16:53:14+08:00"
+}

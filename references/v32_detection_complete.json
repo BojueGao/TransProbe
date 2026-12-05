@@ -1,0 +1,19 @@
+{
+  "stage": "detection",
+  "epochs": 10,
+  "selection": "fixed_final_epoch",
+  "final_sha256": "8c049b4ea5bbd784465a2080116f3cf7ad705bcb4e4a584028dd77a98fdaf9fa",
+  "initial_hashes": {
+    "detection": "ceba755c0d4e18eff595a21905698eb6813d18c12f2e0bef55d98af92309e306"
+  },
+  "final_hashes": {
+    "detection": "294bb88b81624cc73bd4ac70e9bc711e76e800714055974a6b2e8993eb9df09a"
+  },
+  "frozen_hashes": {},
+  "source_unique": 10821,
+  "presentations": 97440,
+  "seconds": 11844.982718467712,
+  "peak_reserved_mib": 11558.0,
+  "protocol_sha256": "eb63a423272c0e4a5d0299122aa23d916d28f40fe0cb351b4f4f743546e8ae76",
+  "validation": false
+}

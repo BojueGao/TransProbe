@@ -1,0 +1,15 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "source_diagnostic",
+  "entry": "tools/diagnose_source.py",
+  "args": [],
+  "success": true,
+  "started_epoch": 1796374589.2643576,
+  "ended_epoch": 1796374777.7554483,
+  "wall_seconds": 188.49109148979187,
+  "pid": 1356010,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": 14128.21435546875,
+  "torch_peak_reserved_mib": 26676.0,
+  "time": "2026-12-04T16:59:37+08:00"
+}

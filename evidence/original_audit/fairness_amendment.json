@@ -1,0 +1,12 @@
+{
+  "kind": "pre-target protocol amendment",
+  "old_revision": "r0",
+  "new_revision": "r1",
+  "reason": "Give factual/intervention/fusion controls full uncentered content information, matching paired head information access; D/E still compare raw versus normalized response. No target evaluated.",
+  "stopped_owned_groups": [
+    182494,
+    184380
+  ],
+  "time": 1796302328.390571,
+  "partial_weights_preserved": true
+}

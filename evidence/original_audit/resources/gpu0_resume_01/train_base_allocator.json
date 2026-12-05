@@ -1,0 +1,18 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "train_base",
+  "entry": "train.py",
+  "args": [
+    "--stage",
+    "base"
+  ],
+  "success": true,
+  "started_epoch": 1796310448.065936,
+  "ended_epoch": 1796312626.6669676,
+  "wall_seconds": 2178.601032972336,
+  "pid": 353992,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": 7027.806640625,
+  "torch_peak_reserved_mib": 11566.0,
+  "time": "2026-12-03T23:43:46+08:00"
+}

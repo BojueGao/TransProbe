@@ -1,0 +1,9 @@
+{
+  "passed": true,
+  "axis_errors": {
+    "0": 0.0021085995249450207,
+    "1": 0.0021085995249450207
+  },
+  "all_pixels_covered": true,
+  "protocol_sha256": "851967b7b74fab61cfd35ae46f1dfb82a9405027c62be0f3617b2d3a6dcfc092"
+}

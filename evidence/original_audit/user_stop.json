@@ -1,0 +1,134 @@
+{
+  "reason": "User explicitly requested ending this run and releasing GPU memory while retaining weights.",
+  "time": "2026-12-03T22:47:15+08:00",
+  "previous_pipeline": {
+    "phase": "train_base",
+    "pid": 199053,
+    "time": 1796302756.07049
+  },
+  "previous_post": {
+    "phase": "waiting_for_pipeline",
+    "pid": 199135,
+    "time": 1796302756.697787
+  },
+  "last_training_progress": {
+    "stage": "base",
+    "pid": 199212,
+    "time": 1796308516.1985784,
+    "phase": "training",
+    "epoch": 8,
+    "step": 22,
+    "steps": 77,
+    "images": 2816,
+    "images_per_second": 11.898918490714284,
+    "terms": {
+      "base_clean": {
+        "total": 2.0600623274222016,
+        "pixel_bce": 0.16999401338398457,
+        "dice": 0.9141717925667763,
+        "region": 0.13695341115817428,
+        "image_bce": 0.9074198240414262,
+        "gradient_norm": 0.6434942483901978
+      },
+      "base": {
+        "total": 2.0610397757206727,
+        "pixel_bce": 0.16979487426578999,
+        "dice": 0.9143138378858566,
+        "region": 0.13680605753324926,
+        "image_bce": 0.9088969778385945,
+        "style_segmentation": 2.060641850795946,
+        "style_consistency": 0.00014503458726267127,
+        "gradient_norm": 0.6451564431190491
+      }
+    },
+    "reserved_mib": 11566.0
+  },
+  "owned_processes_before": [
+    {
+      "pid": 199053,
+      "state": "T",
+      "ppid": 1,
+      "pgid": 199053,
+      "session": 199053,
+      "start_ticks": 200569321,
+      "cmd": "/home/ubuntu/MyDisk/from-system-disk/Code/reproductions/AA-CLIP_20260909/.venv/bin/python -u /home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/run_pipeline.py ",
+      "cwd": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33"
+    },
+    {
+      "pid": 199135,
+      "state": "T",
+      "ppid": 1,
+      "pgid": 199135,
+      "session": 199135,
+      "start_ticks": 200569385,
+      "cmd": "/home/ubuntu/MyDisk/from-system-disk/Code/reproductions/AA-CLIP_20260909/.venv/bin/python -u /home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/audit/finish_evidence.py ",
+      "cwd": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33"
+    },
+    {
+      "pid": 199212,
+      "state": "T",
+      "ppid": 199053,
+      "pgid": 199053,
+      "session": 199053,
+      "start_ticks": 200569465,
+      "cmd": "/home/ubuntu/MyDisk/from-system-disk/Code/reproductions/AA-CLIP_20260909/.venv/bin/python -u train.py --stage base ",
+      "cwd": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33"
+    },
+    {
+      "pid": 308778,
+      "state": "T",
+      "ppid": 199212,
+      "pgid": 199053,
+      "session": 199053,
+      "start_ticks": 201121818,
+      "cmd": "/home/ubuntu/MyDisk/from-system-disk/Code/reproductions/AA-CLIP_20260909/.venv/bin/python -u train.py --stage base ",
+      "cwd": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33"
+    },
+    {
+      "pid": 308788,
+      "state": "T",
+      "ppid": 199212,
+      "pgid": 199053,
+      "session": 199053,
+      "start_ticks": 201121825,
+      "cmd": "/home/ubuntu/MyDisk/from-system-disk/Code/reproductions/AA-CLIP_20260909/.venv/bin/python -u train.py --stage base ",
+      "cwd": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33"
+    }
+  ],
+  "actions": [
+    {
+      "pgid": 199053,
+      "signal": "SIGTERM"
+    },
+    {
+      "pgid": 199053,
+      "signal": "SIGCONT to deliver pending termination of stopped processes"
+    },
+    {
+      "pgid": 199135,
+      "signal": "SIGTERM"
+    },
+    {
+      "pgid": 199135,
+      "signal": "SIGCONT to deliver pending termination of stopped processes"
+    }
+  ],
+  "all_owned_processes_exited": true,
+  "new_checkpoint_hashes_unchanged": {
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_01.pt": "983966603ad941399412fcfbd653114f5951d5e7459bcea8f173049ef99bc902",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_02.pt": "bcc8d70f57e7a65cea3e358ee6b17bd0568534812419f6de94ccefcc19b87fb6",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_03.pt": "d563c960eceb3727e96b84c296d996753cbe5d22bb2aa0f5278ecba408b555e3",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_04.pt": "af4e840247b1fdfa7cd831630c98fba454dd82430ada3171135de839909d9234",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_05.pt": "da9a32edbeca612e3990bd64551887f5bd7047ab71c18e44bf6e1b92dd509999",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_06.pt": "e441d2e1b91c38ec8d09f815052a71efb885eddfebf496a83dc4e71071fdcafc",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/epoch_07.pt": "6a9015402df2fafd23eaab07bbe70510d84b03ab32834bda76924102fcb3c647",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/initial.pt": "59adea8b868547f0e9f372ad48b7f57aff3c9634c846db0837bcea33fffcbf7e",
+    "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v33/runs/base/resume.pt": "59ec545b9aa65c699119b25c5030d20ba2c4412d34b3289ff9811e1b5b819807"
+  },
+  "historical_weights_unchanged": 15,
+  "r0_partial_checkpoints_preserved": true,
+  "physical_gpu": 0,
+  "gpu3_untouched": true,
+  "training_incomplete": true,
+  "target_evaluation_started": false
+}

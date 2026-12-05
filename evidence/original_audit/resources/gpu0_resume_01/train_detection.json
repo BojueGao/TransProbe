@@ -1,0 +1,41 @@
+{
+  "phase": "train_detection",
+  "entry": "train.py",
+  "args": [
+    "--stage",
+    "detection"
+  ],
+  "started_epoch": 1796320722.1533349,
+  "ended_epoch": 1796327963.4737043,
+  "wall_seconds": 7241.320370197296,
+  "returncode": 0,
+  "sampling_interval_seconds": 5,
+  "samples": 1359,
+  "sampling_errors": 0,
+  "sampled_peaks_mib": {
+    "own_process_memory_mib": 12126.0,
+    "device_used_mib": 14527.0,
+    "other_process_memory_mib": 2380.0
+  },
+  "physical_gpu": 0,
+  "gpu_uuid": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "whole_device_peak_includes_other_jobs": true,
+  "allocator": {
+    "session": "gpu0_resume_01",
+    "phase": "train_detection",
+    "entry": "train.py",
+    "args": [
+      "--stage",
+      "detection"
+    ],
+    "success": true,
+    "started_epoch": 1796320722.2194319,
+    "ended_epoch": 1796327960.815548,
+    "wall_seconds": 7238.596117019653,
+    "pid": 504552,
+    "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+    "torch_peak_allocated_mib": 7028.95458984375,
+    "torch_peak_reserved_mib": 11558.0,
+    "time": "2026-12-04T03:59:20+08:00"
+  }
+}

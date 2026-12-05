@@ -1,0 +1,15 @@
+{
+  "session": "gpu0_resume_01",
+  "phase": "response_diagnostic",
+  "entry": "audit/check_response.py",
+  "args": [],
+  "success": true,
+  "started_epoch": 1796374788.0154123,
+  "ended_epoch": 1796374854.9062982,
+  "wall_seconds": 66.89088606834412,
+  "pid": 1360117,
+  "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "torch_peak_allocated_mib": 13832.54736328125,
+  "torch_peak_reserved_mib": 28118.0,
+  "time": "2026-12-04T17:00:54+08:00"
+}

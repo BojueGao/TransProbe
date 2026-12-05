@@ -1,0 +1,17 @@
+{
+  "time": 1796310423.377471,
+  "physical_gpu": 0,
+  "gpu_uuid": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "gpu_name": "NVIDIA A100-SXM4-40GB",
+  "own_process_memory_mib": 0,
+  "own_gpu_pids": [],
+  "other_process_memory_mib": 2380.0,
+  "device_used_mib": 2389.0,
+  "device_total_mib": 40960.0,
+  "device_gpu_utilization_percent": 5.0,
+  "passed": true,
+  "training_code_and_model_protocol_unchanged": true,
+  "checkpoint_hashes_verified": true,
+  "lock_free_active_entry": "audit/run_gpu0.py",
+  "telemetry_owned_pid_filter_checked": true
+}

@@ -1,0 +1,16 @@
+{
+  "passed": true,
+  "checks": {
+    "base": {
+      "base_clean": true,
+      "base": true
+    },
+    "static": {
+      "static": true
+    },
+    "detection": {
+      "detection": true
+    }
+  },
+  "scope": "Freshly trained public-CLIP source stages, no historical task initialization"
+}

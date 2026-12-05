@@ -1,0 +1,37 @@
+{
+  "reviewed_results": true,
+  "no_additional_run_launched": true,
+  "completed_on": "2026-12-04",
+  "timestamp_basis": "Server completion receipt; not the desktop client calendar",
+  "decision": "revise",
+  "decision_reason": "v33 retains v32 detection and beats matched factual/intervened heads, but overall PRO is lower than v32 and the prespecified substantial-probe threshold is not met. The fixed full/window semantic anchor degrades both localization metrics; do not promote the whole candidate.",
+  "interpretation": "v33 的匹配探针头有小幅条件收益，但固定全图/窗口语义融合造成明显跨域退化，尤其影响医学 PRO。相对 v32 的像素 AUROC +0.3373 pp、PRO −0.1501 pp；整体升级未成立。源图收益未可靠迁移，图像错配诊断尚不能证明稳定的内容对应。保留 v32 为完整模型基线，v33 代码、权重和对照证据保留。",
+  "lesson": "Isolate window feature use from forced semantic-score mixing before promoting a local-window model. Matched D-versus-A/B/C gains can coexist with overall regression, and correction-versus-anchor gains include repairs already achievable by a factual head. Zero-response gating proves dependence on nonzero input, not reliable image-specific response correspondence.",
+  "retained_module_ids": [],
+  "incumbent_after_review": "B0",
+  "review_type": "Single-agent evidence self-check; not an independent-agent review",
+  "judgments": {
+    "detection_retained": true,
+    "localization_beats_v32": false,
+    "localization_beats_v28": false,
+    "probe_beats_A_and_B": true,
+    "probe_substantial_vs_A_and_B": false,
+    "probe_beats_C": true,
+    "raw_response_beats_normalized": true,
+    "window_anchor_improves": false,
+    "primary_success": false
+  },
+  "evidence": [
+    "RESULTS.md",
+    "REVIEW.md",
+    "results/comparison.json",
+    "results/scientific_summary.json",
+    "results/response_diagnostic.json",
+    "results/resource_summary.json",
+    "audit/completion_verification.json",
+    "audit/inference_verification.json",
+    "audit/input_preservation_final.json",
+    "audit/final_process_check.json"
+  ],
+  "planned_followup_only": "Retain full-image anchor/detector; isolate feature-only window corrections and full-view response controls; no new run has been launched."
+}

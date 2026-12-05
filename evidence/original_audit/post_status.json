@@ -1,0 +1,7 @@
+{
+  "phase": "complete",
+  "pid": 353855,
+  "time": 1796374858.117356,
+  "controller": "audit/run_gpu0.py",
+  "session": "gpu0_resume_01"
+}

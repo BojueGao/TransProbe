@@ -1,0 +1,21 @@
+{
+  "stage": "static",
+  "epochs": 10,
+  "selection": "fixed_final_epoch",
+  "final_sha256": "2fb1f0b3ed572efa6796fe8d6743b59bb07f958530d1f69706174661f1b81b02",
+  "initial_hashes": {
+    "static": "2e90f97a50b62db024312c8f4ba1b33ffde4c3670899bb08e9d4829a7cdc9a74"
+  },
+  "final_hashes": {
+    "static": "a335fbe8035404febfcf37bbcb6cc1a7fdb39b3baa49b27c4fdf69f3eb9f3372"
+  },
+  "frozen_hashes": {
+    "base": "f5b9e952a825e735f485b4322ae4653c0faa52920b2a504cbcd9060238a50de0"
+  },
+  "source_unique": 10821,
+  "presentations": 97440,
+  "seconds": 14075.274258375168,
+  "peak_reserved_mib": 11560.0,
+  "protocol_sha256": "eb63a423272c0e4a5d0299122aa23d916d28f40fe0cb351b4f4f743546e8ae76",
+  "validation": false
+}

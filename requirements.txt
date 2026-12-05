@@ -1,0 +1,18 @@
+# Install PyTorch separately from the official cu130 index; see environment/README.md.
+numpy==1.26.3
+scipy==1.11.4
+scikit-learn==1.4.0
+Pillow==10.2.0
+ftfy==6.3.1
+regex==2026.1.15
+tqdm==4.66.1
+setuptools==79.0.1
+packaging==26.2
+tifffile==2025.5.10
+# Retain dependencies of the bundled AA-CLIP modules and diagnostics:
+timm==0.9.12
+kornia==0.6.9
+scikit-image==0.22.0
+opencv-python-headless==4.10.0.84
+pandas==1.5.2
+PyYAML==6.0.3

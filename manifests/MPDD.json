@@ -1,0 +1,4589 @@
+{
+  "dataset": "MPDD",
+  "all": [
+    {
+      "id": "a075fb8242ea53372470",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/000.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d3bb93fc2940951ef5d6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/001.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1671e13a4427951ab3f1",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/002.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "12a6c6e44fc7dc9a2f25",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/003.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c562f8268e3864cc1063",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/004.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6692294c28270d2242c9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/005.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4c3cf802bd214c242fd0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/006.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4aa5f1283331d57e3a80",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/007.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8ce02835686b4ac0edfb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/008.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "74a5c5e5b48dd78fc502",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/009.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "763587f3307704e27eca",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/010.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1b9135a1685ce079b482",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/011.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9ab3b8bb1a29ed9a7df9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/012.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "32fc3c6e36f857737215",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/013.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "956b92d156e88315d89f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/014.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4f1ba9e725380805feea",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/015.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2110bd70e182584d4e8a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/016.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bd5a4d5dfdb06d920952",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/017.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2bd2fdc201c1f76b3e7a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/018.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "52de1827f14ce9993407",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/019.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ded461ceb7dde1d5826e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/020.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cd63ca4f6de30ff9b070",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/021.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8da70d507021d7ea3528",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/022.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fd24663cbbb67c8f1b4a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/023.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6ec847a37add5251111c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/024.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "df2c2e43a99db71b20b9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/025.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6b2efaaf0c107ec1c623",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/026.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7aba28212de2383236b4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/027.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "de0fee87fef9377dcf4b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/028.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "29bacbda8b745bb357ea",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/029.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "871d4f3780db379b650e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/030.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e091663b9cf8d629930a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/good/031.png",
+      "mask_path": "",
+      "class_name": "bracket_black",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8ac331f1d309a7a493cc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/000.png",
+      "mask_path": "bracket_black/ground_truth/hole/000_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "dfc89b3a95f8d6e823d5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/001.png",
+      "mask_path": "bracket_black/ground_truth/hole/001_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "420b34b625bcdd2ee897",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/002.png",
+      "mask_path": "bracket_black/ground_truth/hole/002_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2cd96afedfa96f3290e0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/003.png",
+      "mask_path": "bracket_black/ground_truth/hole/003_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e2195844876397bfd03b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/004.png",
+      "mask_path": "bracket_black/ground_truth/hole/004_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ab40d76633826b193b11",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/005.png",
+      "mask_path": "bracket_black/ground_truth/hole/005_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "52a5b6338f3e5a1175ec",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/006.png",
+      "mask_path": "bracket_black/ground_truth/hole/006_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2cce419074a25d3e15a9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/007.png",
+      "mask_path": "bracket_black/ground_truth/hole/007_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4beaeaeb509f4d34c827",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/008.png",
+      "mask_path": "bracket_black/ground_truth/hole/008_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6e3399e994b46b85ed06",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/009.png",
+      "mask_path": "bracket_black/ground_truth/hole/009_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ae46e2456e8d40ace23a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/010.png",
+      "mask_path": "bracket_black/ground_truth/hole/010_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "758da7240d48935e93c7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/hole/011.png",
+      "mask_path": "bracket_black/ground_truth/hole/011_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d0ee3155262420f8a1b3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/000.png",
+      "mask_path": "bracket_black/ground_truth/scratches/000_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bdd63a385a22c71d4fe1",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/001.png",
+      "mask_path": "bracket_black/ground_truth/scratches/001_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a0c85f6a908ff6bfbd76",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/002.png",
+      "mask_path": "bracket_black/ground_truth/scratches/002_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a9021067fd28ae7deae4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/003.png",
+      "mask_path": "bracket_black/ground_truth/scratches/003_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8b1eb171d5e7834cb94e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/004.png",
+      "mask_path": "bracket_black/ground_truth/scratches/004_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "41212448d27ecdef6ce8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/005.png",
+      "mask_path": "bracket_black/ground_truth/scratches/005_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "735312e320bf4e0e412b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/006.png",
+      "mask_path": "bracket_black/ground_truth/scratches/006_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "984d161e16e449f0931d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/007.png",
+      "mask_path": "bracket_black/ground_truth/scratches/007_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "130a93284806ad7f5700",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/008.png",
+      "mask_path": "bracket_black/ground_truth/scratches/008_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2cb1c2fd9d6ef07f8340",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/009.png",
+      "mask_path": "bracket_black/ground_truth/scratches/009_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "330c7e0a6f5388b0f7a2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/010.png",
+      "mask_path": "bracket_black/ground_truth/scratches/010_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3987f37df6fadc01cdd3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/011.png",
+      "mask_path": "bracket_black/ground_truth/scratches/011_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4b1d13fdff24753167ca",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/012.png",
+      "mask_path": "bracket_black/ground_truth/scratches/012_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "19df68b096451a59d226",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/013.png",
+      "mask_path": "bracket_black/ground_truth/scratches/013_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8431e97a6f9a61050556",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/014.png",
+      "mask_path": "bracket_black/ground_truth/scratches/014_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "06b933d6bee61319f95d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/015.png",
+      "mask_path": "bracket_black/ground_truth/scratches/015_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cbe476830bb7802111d7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/016.png",
+      "mask_path": "bracket_black/ground_truth/scratches/016_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "964d1e4a999c5721331e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/017.png",
+      "mask_path": "bracket_black/ground_truth/scratches/017_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "14d4f19a0ea60fddff1b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/018.png",
+      "mask_path": "bracket_black/ground_truth/scratches/018_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d90b83730e75a808375c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/019.png",
+      "mask_path": "bracket_black/ground_truth/scratches/019_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cf765b4ff9724768ad82",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/020.png",
+      "mask_path": "bracket_black/ground_truth/scratches/020_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "acdbf60c45a6564f8bcd",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/021.png",
+      "mask_path": "bracket_black/ground_truth/scratches/021_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "53c2464d85b0f7433091",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/022.png",
+      "mask_path": "bracket_black/ground_truth/scratches/022_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "378047d1866636d98322",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/023.png",
+      "mask_path": "bracket_black/ground_truth/scratches/023_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "791c225a07e004af18b6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/024.png",
+      "mask_path": "bracket_black/ground_truth/scratches/024_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "49e2e9cda24513241d20",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/025.png",
+      "mask_path": "bracket_black/ground_truth/scratches/025_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d8bdcf7e313cb1c6e194",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/026.png",
+      "mask_path": "bracket_black/ground_truth/scratches/026_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b11e8e9c5bbd938dcd0f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/027.png",
+      "mask_path": "bracket_black/ground_truth/scratches/027_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0c85ce8b46a0c9e40fd3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/028.png",
+      "mask_path": "bracket_black/ground_truth/scratches/028_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "81ac28a13ccaea2f1a1f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/029.png",
+      "mask_path": "bracket_black/ground_truth/scratches/029_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bcf9142e15592d02d209",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/030.png",
+      "mask_path": "bracket_black/ground_truth/scratches/030_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8283babc6715c3c29528",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/031.png",
+      "mask_path": "bracket_black/ground_truth/scratches/031_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "db3aa2535071bfc0e450",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/032.png",
+      "mask_path": "bracket_black/ground_truth/scratches/032_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "de80e18266c93672fa92",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/033.png",
+      "mask_path": "bracket_black/ground_truth/scratches/033_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7afc282796bb356e3484",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_black/test/scratches/034.png",
+      "mask_path": "bracket_black/ground_truth/scratches/034_mask.png",
+      "class_name": "bracket_black",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "39143953eef7ac275a5f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/000.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/000_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8c85b071948c5f80dda7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/001.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/001_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "387aca2d3b3ec0d9af35",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/002.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/002_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "07f6027bc456bc044861",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/003.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/003_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0f05f8efe53bab6c675e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/004.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/004_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cdf00b409ddc9997cb4d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/005.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/005_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1c400c9384123aff0b71",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/006.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/006_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8057344a838e2d7f85f9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/007.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/007_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "9e0e086466be7b3fff97",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/008.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/008_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ddcf0a2108cae7c65a00",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/009.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/009_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0716da97627a161296b7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/010.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/010_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "9c00ebea2a334a63b226",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/011.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/011_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2d3e7d6f0186a6d70a3f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/012.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/012_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "47149c6b0bc6dcbd6722",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/013.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/013_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "15c2fbf927553cb86fe9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/014.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/014_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "75dfb360ae7b8fc52f18",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/015.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/015_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b65977afdf00e65da710",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/bend_and_parts_mismatch/016.png",
+      "mask_path": "bracket_brown/ground_truth/bend_and_parts_mismatch/016_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7fc99669948065bcd93c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/000.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2c0adedb4fe78f2b2939",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/001.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "76664fc435d9991c9b5b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/002.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9badb7723a32da659576",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/003.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3581804c472facddb710",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/004.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c1513a3c85686f7d204f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/005.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bdf16da4471f1b7fc647",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/006.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "92fc21e597715afe2a82",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/007.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7e56b056024923954627",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/008.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3ee150bc90c365c54e08",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/009.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3d981efd48b8a3a17afa",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/010.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5919445be1ba18232b69",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/011.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4371dd44aefc46acc64b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/012.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1a99ee07e6a79d0c3da6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/013.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b2661814d7609bf6c36e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/014.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "924e4b9a0af80cbfa0ce",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/015.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e6ef9632bc30feb74965",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/016.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "24ac3d3ef92ab89a27b6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/017.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dee5c00895dd0340bbd0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/018.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e799bf44186d0c31e4af",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/019.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "03536d21846a56af5394",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/020.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4ccac876a53a7bdff269",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/021.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9a68c16208e427fece20",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/022.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bcc42bdee16b10e37391",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/023.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a4e4e9d5cf64423bf135",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/024.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "150cdad77cbb0c374abb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/good/025.png",
+      "mask_path": "",
+      "class_name": "bracket_brown",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fc797b1e09ab32d16cbb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/000.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/000_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8857fbdfca4a3fa5c249",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/001.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/001_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6a940a48239534dc2d8f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/002.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/002_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "be7c80bdfbe4e4d4f69e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/003.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/003_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d9d309419b9e67ea0868",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/004.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/004_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "157200442df4090875ce",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/005.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/005_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a28bafd3fa7cdc374d2c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/006.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/006_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3e574ea61cbfd1f49bb6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/007.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/007_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "301a367af20e0c258146",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/008.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/008_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8a926453e107f228ba6b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/009.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/009_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c3db7cddb8271e0d7981",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/010.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/010_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ee67bdfb07bf48846417",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/011.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/011_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "349983b2512ff4914dcb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/012.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/012_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "357a76b4e6fe169fc3eb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/013.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/013_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b522c92f88e24644b071",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/014.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/014_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6f510d79393fd6da7170",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/015.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/015_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c93a5f08aeb24ee44166",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/016.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/016_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ebbfe08e8d354e994a4a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/017.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/017_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "20fde7c399852b2795b5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/018.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/018_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "425044b8529161caecfa",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/019.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/019_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3da079e7fbcdf02538dc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/020.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/020_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "36fefb6bb61c6ae2558d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/021.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/021_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e254c678b7bb7839e40e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/022.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/022_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c1a1ac2a17b2fe0c62b7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/023.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/023_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8d867e36b82647ae7456",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/024.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/024_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cb3043e944c3674e1879",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/025.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/025_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "540e976ca9cab508af79",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/026.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/026_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "454199107beade7f8fb7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/027.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/027_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5be3e0675ea3a15adb28",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/028.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/028_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "768184f7e8a61930634c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/029.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/029_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c8cbee7d15f63eef493b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/030.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/030_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8113d492e1af1ea14bc9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/031.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/031_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f7f0acd27e8a2c46e4bc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/032.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/032_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3aa59bd6bef34e0c0789",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_brown/test/parts_mismatch/033.png",
+      "mask_path": "bracket_brown/ground_truth/parts_mismatch/033_mask.png",
+      "class_name": "bracket_brown",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "673e8bd975b7697c3c5e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/000.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/000_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "db79dd2b031f6665f47f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/001.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/001_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a2804f472da959b7a8c1",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/002.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/002_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "18a4f32cc87a1089a0a9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/003.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/003_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8d2883d2cf67fe62a363",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/004.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/004_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "61aadf56bf9408509db8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/005.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/005_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7efaf0394e2c4f53c54d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/006.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/006_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f49e4640b756ee5025c3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/007.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/007_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0918644303ce2635057e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/008.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/008_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8507422a774df8776664",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/009.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/009_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e3b81a6a1bd491e09bd4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/010.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/010_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a4147a71507aa45f58d5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/011.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/011_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "52fd96a57fb23f8afc9d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/defective_painting/012.png",
+      "mask_path": "bracket_white/ground_truth/defective_painting/012_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "09be462c57991afe8414",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/000.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fa52ba435986383e2d9d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/001.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "224d747ea139fbe75e83",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/002.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b2fc0a7ec139e4d49877",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/003.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f322f8f98293076b266e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/004.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0bee862d4531763823f4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/005.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ccbdd113e8fe28d3b0a5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/006.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a8922196ce86337b09dd",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/007.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "954fcd2d060d4dd26287",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/008.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c92f2b0dbf11764a0e14",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/009.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "caafb3aee4fcdeeef774",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/010.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "053f930d113b67d8786c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/011.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "04ec58c551ab847fd8c0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/012.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "25defc404021cf7d39a0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/013.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e4d9ea4def00df434e91",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/014.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "903c48f482d570a005b0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/015.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7e86c86401cb00971231",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/016.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "014340ff86f37409e8c9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/017.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "827cfdca05dc268dc9a5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/018.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "982565059b7239e1abf9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/019.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0c7e76ddb2c001a17522",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/020.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fd6dfbe3b2adf94ab14f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/021.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4d77fb7849e22aa9786e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/022.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "73b4ded63b2e7dc31d51",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/023.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6630c634a04d33d8edc3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/024.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e1d0b236182cde0a0c3f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/025.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ab2e3f08363a023d2df6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/026.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d9715290682ff8ea61ae",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/027.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "39d0c02ed484ab61ea00",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/028.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f173a8608510b9a1c52e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/good/029.png",
+      "mask_path": "",
+      "class_name": "bracket_white",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1436f614f85104fc473d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/000.png",
+      "mask_path": "bracket_white/ground_truth/scratches/000_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c4a635b74bfcce5103fd",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/001.png",
+      "mask_path": "bracket_white/ground_truth/scratches/001_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d2cd89f19a4983211587",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/002.png",
+      "mask_path": "bracket_white/ground_truth/scratches/002_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7bc05dcd633d396789e9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/003.png",
+      "mask_path": "bracket_white/ground_truth/scratches/003_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3a9e5973b05f67bc3ccf",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/004.png",
+      "mask_path": "bracket_white/ground_truth/scratches/004_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "09c75d66e4eeb4ed59d0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/005.png",
+      "mask_path": "bracket_white/ground_truth/scratches/005_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "931620dd4a186d39a60e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/006.png",
+      "mask_path": "bracket_white/ground_truth/scratches/006_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4e4b35f587929e4b475a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/007.png",
+      "mask_path": "bracket_white/ground_truth/scratches/007_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a4a7a8e8ccfb22079837",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/008.png",
+      "mask_path": "bracket_white/ground_truth/scratches/008_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "594cdc13765b168bbc06",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/009.png",
+      "mask_path": "bracket_white/ground_truth/scratches/009_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5dd9a37e68c4755f4f2c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/010.png",
+      "mask_path": "bracket_white/ground_truth/scratches/010_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0019788f196c1b1fb895",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/011.png",
+      "mask_path": "bracket_white/ground_truth/scratches/011_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6af45e93c25baf5f591d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/012.png",
+      "mask_path": "bracket_white/ground_truth/scratches/012_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "af4bc165f8ec8fb8cbc9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/013.png",
+      "mask_path": "bracket_white/ground_truth/scratches/013_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "62a4d8ebdb62c91b3a2c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/014.png",
+      "mask_path": "bracket_white/ground_truth/scratches/014_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d7162c007621f86d2fd5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/015.png",
+      "mask_path": "bracket_white/ground_truth/scratches/015_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4fa3c43788cbe0631c92",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "bracket_white/test/scratches/016.png",
+      "mask_path": "bracket_white/ground_truth/scratches/016_mask.png",
+      "class_name": "bracket_white",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3c9d9f31415301bcae39",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/000.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "33c548aa75d1131ff9a8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/001.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "12de922eb3eae3982db8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/002.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "63876fbe629f75d3dc82",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/003.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "893565fa67d4c8ec7d87",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/004.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3d3b70fa2fedb6dba1f1",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/005.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7189f82a5ec4f356dc1f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/006.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b4d518d3167dd5dc9deb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/007.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "25a1954196ed7bc02d19",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/008.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e98129f8f3bbbe59c335",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/009.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6277fef9a81366aa1c3c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/010.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cff738101acacf14b0c7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/011.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3c1eb2b91beeeb1a618a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/012.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d1e5e1366259665a996e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/013.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ac485811b211f4d526f2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/014.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5a70a9da623c0ca2d618",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/015.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "aacbde04e6d6854dfac8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/016.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6196eaab53b862af5e97",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/017.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a0d618fbe102e1d67094",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/018.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2081b219469c74a06352",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/019.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a91f084fad94674eeebc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/020.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2d228ecc1dfcbdb2e975",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/021.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fd6cdacf537225825ba0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/022.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "006916f7c389ff158e3f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/023.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bf59a50588fbbe43b569",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/024.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bf86dcdcf5c5f3621637",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/025.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f485228352e3703a39d5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/026.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "83543a98313c59848384",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/027.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "050f81f652a21a5a5af9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/028.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8dfc32c4e33a89021d07",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/good/029.png",
+      "mask_path": "",
+      "class_name": "connector",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4eaaaefbe3d64e810432",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/000.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/000_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2ed9e9bbd65a0f8bd023",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/001.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/001_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e89dac5c11ac26069775",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/002.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/002_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "9f39559c20012f36b2db",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/003.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/003_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4ff807b21529512c5c2a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/004.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/004_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c21103d205d2e0565a6e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/005.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/005_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b66dc6f30db54b40a093",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/006.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/006_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "528d19f4bc087aca8bf1",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/007.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/007_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1f7353d61e597ee39729",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/008.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/008_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d652f484670a7b7d7531",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/009.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/009_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5ea19f86033afb8bbea7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/010.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/010_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a61f40dccf7638ae6c60",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/011.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/011_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "dbd99c62faa59c7eaaf3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/012.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/012_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "468c100198f7c648046a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "connector/test/parts_mismatch/013.png",
+      "mask_path": "connector/ground_truth/parts_mismatch/013_mask.png",
+      "class_name": "connector",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ea05312a1e1ae2b8a2d6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/000.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6567f8e7e0a6bb44b9b2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/001.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a30053033d30288ecfb2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/002.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d604816f94e2757d8cb6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/003.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2f5cfc6849fdbcf8b431",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/004.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "76916e763604f5d33e66",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/005.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ece9c870480496a01a25",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/006.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5aee65aca93cf04ede6f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/007.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d0faf310ed12377fc995",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/008.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5f60ca86dd81fc5fd1aa",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/009.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6c3c01e4404b0af046be",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/010.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "48ebbee35b1113661d44",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/011.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cfaa19c35b1802d99e9d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/012.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "38bf9e0b51f71d7685ec",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/013.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f0a908afa75e7cd3f279",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/014.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1f5fa13928375b0b59cf",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/015.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c2d5babf2a09a82bbea5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/016.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "255947406dd967cb6884",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/017.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "07ec6cec99aa0510e351",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/018.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7b660e3dc93db21357e5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/019.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "90cef8fe3cc4141dafff",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/020.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bb06456d51ffc78fa32d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/021.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "26fbf9be51026fcb745e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/022.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "69bcedddd8ec0f4fe667",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/023.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3000fd4109c5a52179dc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/024.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "31386dea504ae994f11f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/good/025.png",
+      "mask_path": "",
+      "class_name": "metal_plate",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "33753d45f0054ab8925d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/000.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/000_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7197368a1671b7f61146",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/001.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/001_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "31775f7f1e0f02c5b342",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/002.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/002_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7575060cc718952e09c0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/003.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/003_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "44c553c78680ffd84b36",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/004.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/004_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "904f2beb4c0111f70334",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/005.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/005_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8032582a69cedf10f9db",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/006.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/006_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "25ba1fc305234b828b04",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/007.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/007_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b1da00ab948e75dbfe6d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/008.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/008_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3bfb1b9c8cba66f8e458",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/009.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/009_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0eea00a2ef14a4046583",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/010.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/010_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5c96393009aba6bd4627",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/011.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/011_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c6aa55db70bed9cb6b38",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/012.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/012_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "32d2f32c56866444627e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/major_rust/013.png",
+      "mask_path": "metal_plate/ground_truth/major_rust/013_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d588a39fcc6b93d0528b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/000.png",
+      "mask_path": "metal_plate/ground_truth/scratches/000_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ebff9a7a726a98a553c6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/001.png",
+      "mask_path": "metal_plate/ground_truth/scratches/001_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "543bf5b20d2532eb8607",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/002.png",
+      "mask_path": "metal_plate/ground_truth/scratches/002_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b0b9ed36035df4eb11d2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/003.png",
+      "mask_path": "metal_plate/ground_truth/scratches/003_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7e0349fd3a99eef15edf",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/004.png",
+      "mask_path": "metal_plate/ground_truth/scratches/004_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "70fff5b315c10f62b671",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/005.png",
+      "mask_path": "metal_plate/ground_truth/scratches/005_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a51dba95f24adb63dec2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/006.png",
+      "mask_path": "metal_plate/ground_truth/scratches/006_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1cb1730f0c42d61fd6b6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/007.png",
+      "mask_path": "metal_plate/ground_truth/scratches/007_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "db549fcb85191750cacb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/008.png",
+      "mask_path": "metal_plate/ground_truth/scratches/008_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f0d585e4d914135cc129",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/009.png",
+      "mask_path": "metal_plate/ground_truth/scratches/009_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "83ea7be03d2905f7b3f3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/010.png",
+      "mask_path": "metal_plate/ground_truth/scratches/010_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b8b33e56fd5130c1c6b4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/011.png",
+      "mask_path": "metal_plate/ground_truth/scratches/011_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "db81257452cd25b8fcc3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/012.png",
+      "mask_path": "metal_plate/ground_truth/scratches/012_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c994636711a3fa2ffc2c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/013.png",
+      "mask_path": "metal_plate/ground_truth/scratches/013_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b18e0a520fdb6759ddb3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/014.png",
+      "mask_path": "metal_plate/ground_truth/scratches/014_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "68636ad7fb7cdb72737b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/015.png",
+      "mask_path": "metal_plate/ground_truth/scratches/015_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5350ecc03a9f60375f01",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/016.png",
+      "mask_path": "metal_plate/ground_truth/scratches/016_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1ed2d4de3156db14f50f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/017.png",
+      "mask_path": "metal_plate/ground_truth/scratches/017_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0fc3703e2d25bc7dc890",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/018.png",
+      "mask_path": "metal_plate/ground_truth/scratches/018_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "178067b730a14d682df0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/019.png",
+      "mask_path": "metal_plate/ground_truth/scratches/019_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c77ad78f4e0d8281b431",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/020.png",
+      "mask_path": "metal_plate/ground_truth/scratches/020_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "783b324c399e2eee4f3e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/021.png",
+      "mask_path": "metal_plate/ground_truth/scratches/021_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d26f2d67cfe8f843aa39",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/022.png",
+      "mask_path": "metal_plate/ground_truth/scratches/022_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f4c907c9b54d7ff6aaa0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/023.png",
+      "mask_path": "metal_plate/ground_truth/scratches/023_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "800788439fd7b299a495",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/024.png",
+      "mask_path": "metal_plate/ground_truth/scratches/024_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a417026842d5df07f8d5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/025.png",
+      "mask_path": "metal_plate/ground_truth/scratches/025_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "765f7587c7ef76b7b103",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/026.png",
+      "mask_path": "metal_plate/ground_truth/scratches/026_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1b5dadebf7d336897234",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/027.png",
+      "mask_path": "metal_plate/ground_truth/scratches/027_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ec62fb960d3d5cc0f856",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/028.png",
+      "mask_path": "metal_plate/ground_truth/scratches/028_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ab4d5c2a14ed65d4a0c4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/029.png",
+      "mask_path": "metal_plate/ground_truth/scratches/029_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "63af54063c0f2e7b5ad8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/030.png",
+      "mask_path": "metal_plate/ground_truth/scratches/030_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bf3763cf731da237d435",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/031.png",
+      "mask_path": "metal_plate/ground_truth/scratches/031_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c713d4c0c54b3442b24e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/032.png",
+      "mask_path": "metal_plate/ground_truth/scratches/032_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "139bcaf96032344d4192",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/scratches/033.png",
+      "mask_path": "metal_plate/ground_truth/scratches/033_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7d89074dcb02986a17ae",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/000.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/000_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cf224b54cd0938185b83",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/001.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/001_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "786082021d56026aa6a6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/002.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/002_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e836c044d0cc0a8b8a74",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/003.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/003_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a4c8fd711db18f05e988",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/004.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/004_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d9ff5b9e6760601a94a5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/005.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/005_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4a313c73d3a51b6af626",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/006.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/006_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f8cc80a47e2a40e42dd6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/007.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/007_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cb340f6956cc0ad7e208",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/008.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/008_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "529c4ca8a1ae974a724f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/009.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/009_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "37072788449c671ff475",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/010.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/010_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "957374a668fd1c7f1518",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/011.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/011_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "12ad6210900c7529d95e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/012.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/012_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "74fd0b6ec02c12c02496",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/013.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/013_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e47b9b074aa4d01239be",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/014.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/014_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4a9cef71574525db23a5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/015.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/015_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f6ef70961a0e1874542c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/016.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/016_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "fb1099a534a50559cc3c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/017.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/017_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e140e1f8da944ec15444",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/018.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/018_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "72162a32ccc5d5a6d2ef",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/019.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/019_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5a8b25c7df32fe2ce41e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/020.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/020_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bd89ec8f4161a70eadb9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/021.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/021_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8276658c4b180fdc1136",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "metal_plate/test/total_rust/022.png",
+      "mask_path": "metal_plate/ground_truth/total_rust/022_mask.png",
+      "class_name": "metal_plate",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f3e755e11d2648d61ce5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/000.png",
+      "mask_path": "tubes/ground_truth/anomalous/000_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ab20ae0ceed8d1fb688a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/001.png",
+      "mask_path": "tubes/ground_truth/anomalous/001_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1591b25f3ae031f51b04",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/002.png",
+      "mask_path": "tubes/ground_truth/anomalous/002_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a1cf98babceee9ad5388",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/003.png",
+      "mask_path": "tubes/ground_truth/anomalous/003_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5da679f92845c657db15",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/004.png",
+      "mask_path": "tubes/ground_truth/anomalous/004_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6b6c3789aaa331c21aa6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/005.png",
+      "mask_path": "tubes/ground_truth/anomalous/005_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7c1d18a17930fc373d8b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/006.png",
+      "mask_path": "tubes/ground_truth/anomalous/006_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "87982e30de464e8f3266",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/007.png",
+      "mask_path": "tubes/ground_truth/anomalous/007_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b80dd4d9264795d77734",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/008.png",
+      "mask_path": "tubes/ground_truth/anomalous/008_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1525c5c2c8ae1adc9c4a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/009.png",
+      "mask_path": "tubes/ground_truth/anomalous/009_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "9a24ead76449564de1cc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/010.png",
+      "mask_path": "tubes/ground_truth/anomalous/010_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6b9175b331619f8dbeae",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/011.png",
+      "mask_path": "tubes/ground_truth/anomalous/011_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d7ade5ccbb8e012db90a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/012.png",
+      "mask_path": "tubes/ground_truth/anomalous/012_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e13aa5161d706d503ae5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/013.png",
+      "mask_path": "tubes/ground_truth/anomalous/013_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "303aa3d39ebb7c5b670b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/014.png",
+      "mask_path": "tubes/ground_truth/anomalous/014_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "30081f4afad50a408673",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/015.png",
+      "mask_path": "tubes/ground_truth/anomalous/015_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "08fe9c1d694edabe9e7e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/016.png",
+      "mask_path": "tubes/ground_truth/anomalous/016_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "260ca1fd2850e1508f2a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/017.png",
+      "mask_path": "tubes/ground_truth/anomalous/017_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8645f07f418f054ad437",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/018.png",
+      "mask_path": "tubes/ground_truth/anomalous/018_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bbd2404656dd359a590e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/019.png",
+      "mask_path": "tubes/ground_truth/anomalous/019_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0bd7b65dedc90f2b15fb",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/020.png",
+      "mask_path": "tubes/ground_truth/anomalous/020_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "70078fa722b8cc39ecdc",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/021.png",
+      "mask_path": "tubes/ground_truth/anomalous/021_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d352de8f2dcf0ebe32f0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/022.png",
+      "mask_path": "tubes/ground_truth/anomalous/022_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e6a903f04dfc5553a37e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/023.png",
+      "mask_path": "tubes/ground_truth/anomalous/023_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a0f353cefad18a25656f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/024.png",
+      "mask_path": "tubes/ground_truth/anomalous/024_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "89ba60232fafdf5b4d22",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/025.png",
+      "mask_path": "tubes/ground_truth/anomalous/025_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "17da517a97a1b6129dad",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/026.png",
+      "mask_path": "tubes/ground_truth/anomalous/026_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c0a1aac449f2009d71b8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/027.png",
+      "mask_path": "tubes/ground_truth/anomalous/027_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7fbcebac36d247d4cdf2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/028.png",
+      "mask_path": "tubes/ground_truth/anomalous/028_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "77f486f75f8d37bdaed9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/029.png",
+      "mask_path": "tubes/ground_truth/anomalous/029_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "af13bab0c2317d62b7b1",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/030.png",
+      "mask_path": "tubes/ground_truth/anomalous/030_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "cb5aa6e75a156f420950",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/031.png",
+      "mask_path": "tubes/ground_truth/anomalous/031_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bb6a1cdbb4b3b4e337f2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/032.png",
+      "mask_path": "tubes/ground_truth/anomalous/032_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "51e2d02294247258e527",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/033.png",
+      "mask_path": "tubes/ground_truth/anomalous/033_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8538224b422ef9882358",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/034.png",
+      "mask_path": "tubes/ground_truth/anomalous/034_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "25ef14b97559192ac0b6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/035.png",
+      "mask_path": "tubes/ground_truth/anomalous/035_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3861268834a73d3c1450",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/036.png",
+      "mask_path": "tubes/ground_truth/anomalous/036_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "02c278e5305d51b5c521",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/037.png",
+      "mask_path": "tubes/ground_truth/anomalous/037_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a8e5b29583de580c312a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/038.png",
+      "mask_path": "tubes/ground_truth/anomalous/038_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1aa767257030f5996533",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/039.png",
+      "mask_path": "tubes/ground_truth/anomalous/039_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "fa49e04ac5dbf74ec12a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/040.png",
+      "mask_path": "tubes/ground_truth/anomalous/040_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a001d5d697a8d38f7c63",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/041.png",
+      "mask_path": "tubes/ground_truth/anomalous/041_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "776e59871e3674833509",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/042.png",
+      "mask_path": "tubes/ground_truth/anomalous/042_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4d464a801ccf3611cb0b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/043.png",
+      "mask_path": "tubes/ground_truth/anomalous/043_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ebbb1087db6b45039ab3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/044.png",
+      "mask_path": "tubes/ground_truth/anomalous/044_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "dfa9ad896b0c498ce751",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/045.png",
+      "mask_path": "tubes/ground_truth/anomalous/045_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "9e1de2180f26ab679d20",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/046.png",
+      "mask_path": "tubes/ground_truth/anomalous/046_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "65e3ca6bd934f710eac8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/047.png",
+      "mask_path": "tubes/ground_truth/anomalous/047_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "50b9551285f6ccf15a77",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/048.png",
+      "mask_path": "tubes/ground_truth/anomalous/048_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ea4cb598c5f95d7ab2d6",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/049.png",
+      "mask_path": "tubes/ground_truth/anomalous/049_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "dc0e5fa6701975ed1942",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/050.png",
+      "mask_path": "tubes/ground_truth/anomalous/050_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8619dd6509c902d916e0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/051.png",
+      "mask_path": "tubes/ground_truth/anomalous/051_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "63d13aec5da6d2db663c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/052.png",
+      "mask_path": "tubes/ground_truth/anomalous/052_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ef9ed8734d6e7fa9afa4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/053.png",
+      "mask_path": "tubes/ground_truth/anomalous/053_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "4c67ea6b3ac39044fee4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/054.png",
+      "mask_path": "tubes/ground_truth/anomalous/054_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e1c528146d149b08e395",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/055.png",
+      "mask_path": "tubes/ground_truth/anomalous/055_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3fe707a498ade073cc3c",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/056.png",
+      "mask_path": "tubes/ground_truth/anomalous/056_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "442b132e323d90e24c6b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/057.png",
+      "mask_path": "tubes/ground_truth/anomalous/057_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0a1c7f89cf35e8e0bc53",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/058.png",
+      "mask_path": "tubes/ground_truth/anomalous/058_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "55127be166cdc5e53638",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/059.png",
+      "mask_path": "tubes/ground_truth/anomalous/059_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7cfa622c79c2500c9c22",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/060.png",
+      "mask_path": "tubes/ground_truth/anomalous/060_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8f8e5c0c2ffbb8c3ade4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/061.png",
+      "mask_path": "tubes/ground_truth/anomalous/061_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6b596357025f64bdcbc7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/062.png",
+      "mask_path": "tubes/ground_truth/anomalous/062_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "fca24095eb211a53b3df",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/063.png",
+      "mask_path": "tubes/ground_truth/anomalous/063_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "408c9a3b8aa58cd416fa",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/064.png",
+      "mask_path": "tubes/ground_truth/anomalous/064_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "964e1d1213bf2ee67a13",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/065.png",
+      "mask_path": "tubes/ground_truth/anomalous/065_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8ed78ed360e12ec2dc1e",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/066.png",
+      "mask_path": "tubes/ground_truth/anomalous/066_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7e684bea8db52e532476",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/067.png",
+      "mask_path": "tubes/ground_truth/anomalous/067_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "eb969216c1c33c0acb3a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/anomalous/068.png",
+      "mask_path": "tubes/ground_truth/anomalous/068_mask.png",
+      "class_name": "tubes",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5f8d006067607d7e8fd7",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/000.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "225307a7d65434643a70",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/001.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cd44d7cde83ef735d4a3",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/002.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5bbdd193876700152904",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/003.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f21cc2d6737a9fd420b8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/004.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bacbb62317f6ab5e3a7a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/005.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e369aa255ab5cff6b9d4",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/006.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3bda1cb26579042d7530",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/007.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f03ca219dcee5dc80c94",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/008.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bab7b7ef6253e855ed87",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/009.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ce4349e997692a556d0b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/010.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "455b299565146b701007",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/011.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "be186d98181d75ef4bf9",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/012.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "50f650d43b4d88a6a360",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/013.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "58661ca37500eba190d2",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/014.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fe3171466de15dd304f0",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/015.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d1ce605de7e9b67d0348",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/016.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "42992238b126ac1e485a",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/017.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "749eb9a837916ca18b09",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/018.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2e35d95ac3ea0fe54b79",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/019.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dd4a10ea81f8855f2ed5",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/020.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d5564ebd31d04401921d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/021.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3ad9ba129a60dd784a2b",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/022.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "92c0ac73acfc63ef1d04",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/023.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8138b4adbb7bd5fe1218",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/024.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "562a60e6d91130157e36",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/025.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "359b225dcbdb61de3e4f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/026.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9a44b005daad10df3ef8",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/027.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ef44f3eb5f61ae34345d",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/028.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "80343b236b89ac22e214",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/029.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b5307313df61baeccd44",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/030.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "266827c3ff213eca966f",
+      "root": "/home/ubuntu/MyDisk/data/MPDD",
+      "image_path": "tubes/test/good/031.png",
+      "mask_path": "",
+      "class_name": "tubes",
+      "label": 0,
+      "task": "localization"
+    }
+  ],
+  "test": [
+    "a075fb8242ea53372470",
+    "d3bb93fc2940951ef5d6",
+    "1671e13a4427951ab3f1",
+    "12a6c6e44fc7dc9a2f25",
+    "c562f8268e3864cc1063",
+    "6692294c28270d2242c9",
+    "4c3cf802bd214c242fd0",
+    "4aa5f1283331d57e3a80",
+    "8ce02835686b4ac0edfb",
+    "74a5c5e5b48dd78fc502",
+    "763587f3307704e27eca",
+    "1b9135a1685ce079b482",
+    "9ab3b8bb1a29ed9a7df9",
+    "32fc3c6e36f857737215",
+    "956b92d156e88315d89f",
+    "4f1ba9e725380805feea",
+    "2110bd70e182584d4e8a",
+    "bd5a4d5dfdb06d920952",
+    "2bd2fdc201c1f76b3e7a",
+    "52de1827f14ce9993407",
+    "ded461ceb7dde1d5826e",
+    "cd63ca4f6de30ff9b070",
+    "8da70d507021d7ea3528",
+    "fd24663cbbb67c8f1b4a",
+    "6ec847a37add5251111c",
+    "df2c2e43a99db71b20b9",
+    "6b2efaaf0c107ec1c623",
+    "7aba28212de2383236b4",
+    "de0fee87fef9377dcf4b",
+    "29bacbda8b745bb357ea",
+    "871d4f3780db379b650e",
+    "e091663b9cf8d629930a",
+    "8ac331f1d309a7a493cc",
+    "dfc89b3a95f8d6e823d5",
+    "420b34b625bcdd2ee897",
+    "2cd96afedfa96f3290e0",
+    "e2195844876397bfd03b",
+    "ab40d76633826b193b11",
+    "52a5b6338f3e5a1175ec",
+    "2cce419074a25d3e15a9",
+    "4beaeaeb509f4d34c827",
+    "6e3399e994b46b85ed06",
+    "ae46e2456e8d40ace23a",
+    "758da7240d48935e93c7",
+    "d0ee3155262420f8a1b3",
+    "bdd63a385a22c71d4fe1",
+    "a0c85f6a908ff6bfbd76",
+    "a9021067fd28ae7deae4",
+    "8b1eb171d5e7834cb94e",
+    "41212448d27ecdef6ce8",
+    "735312e320bf4e0e412b",
+    "984d161e16e449f0931d",
+    "130a93284806ad7f5700",
+    "2cb1c2fd9d6ef07f8340",
+    "330c7e0a6f5388b0f7a2",
+    "3987f37df6fadc01cdd3",
+    "4b1d13fdff24753167ca",
+    "19df68b096451a59d226",
+    "8431e97a6f9a61050556",
+    "06b933d6bee61319f95d",
+    "cbe476830bb7802111d7",
+    "964d1e4a999c5721331e",
+    "14d4f19a0ea60fddff1b",
+    "d90b83730e75a808375c",
+    "cf765b4ff9724768ad82",
+    "acdbf60c45a6564f8bcd",
+    "53c2464d85b0f7433091",
+    "378047d1866636d98322",
+    "791c225a07e004af18b6",
+    "49e2e9cda24513241d20",
+    "d8bdcf7e313cb1c6e194",
+    "b11e8e9c5bbd938dcd0f",
+    "0c85ce8b46a0c9e40fd3",
+    "81ac28a13ccaea2f1a1f",
+    "bcf9142e15592d02d209",
+    "8283babc6715c3c29528",
+    "db3aa2535071bfc0e450",
+    "de80e18266c93672fa92",
+    "7afc282796bb356e3484",
+    "39143953eef7ac275a5f",
+    "8c85b071948c5f80dda7",
+    "387aca2d3b3ec0d9af35",
+    "07f6027bc456bc044861",
+    "0f05f8efe53bab6c675e",
+    "cdf00b409ddc9997cb4d",
+    "1c400c9384123aff0b71",
+    "8057344a838e2d7f85f9",
+    "9e0e086466be7b3fff97",
+    "ddcf0a2108cae7c65a00",
+    "0716da97627a161296b7",
+    "9c00ebea2a334a63b226",
+    "2d3e7d6f0186a6d70a3f",
+    "47149c6b0bc6dcbd6722",
+    "15c2fbf927553cb86fe9",
+    "75dfb360ae7b8fc52f18",
+    "b65977afdf00e65da710",
+    "7fc99669948065bcd93c",
+    "2c0adedb4fe78f2b2939",
+    "76664fc435d9991c9b5b",
+    "9badb7723a32da659576",
+    "3581804c472facddb710",
+    "c1513a3c85686f7d204f",
+    "bdf16da4471f1b7fc647",
+    "92fc21e597715afe2a82",
+    "7e56b056024923954627",
+    "3ee150bc90c365c54e08",
+    "3d981efd48b8a3a17afa",
+    "5919445be1ba18232b69",
+    "4371dd44aefc46acc64b",
+    "1a99ee07e6a79d0c3da6",
+    "b2661814d7609bf6c36e",
+    "924e4b9a0af80cbfa0ce",
+    "e6ef9632bc30feb74965",
+    "24ac3d3ef92ab89a27b6",
+    "dee5c00895dd0340bbd0",
+    "e799bf44186d0c31e4af",
+    "03536d21846a56af5394",
+    "4ccac876a53a7bdff269",
+    "9a68c16208e427fece20",
+    "bcc42bdee16b10e37391",
+    "a4e4e9d5cf64423bf135",
+    "150cdad77cbb0c374abb",
+    "fc797b1e09ab32d16cbb",
+    "8857fbdfca4a3fa5c249",
+    "6a940a48239534dc2d8f",
+    "be7c80bdfbe4e4d4f69e",
+    "d9d309419b9e67ea0868",
+    "157200442df4090875ce",
+    "a28bafd3fa7cdc374d2c",
+    "3e574ea61cbfd1f49bb6",
+    "301a367af20e0c258146",
+    "8a926453e107f228ba6b",
+    "c3db7cddb8271e0d7981",
+    "ee67bdfb07bf48846417",
+    "349983b2512ff4914dcb",
+    "357a76b4e6fe169fc3eb",
+    "b522c92f88e24644b071",
+    "6f510d79393fd6da7170",
+    "c93a5f08aeb24ee44166",
+    "ebbfe08e8d354e994a4a",
+    "20fde7c399852b2795b5",
+    "425044b8529161caecfa",
+    "3da079e7fbcdf02538dc",
+    "36fefb6bb61c6ae2558d",
+    "e254c678b7bb7839e40e",
+    "c1a1ac2a17b2fe0c62b7",
+    "8d867e36b82647ae7456",
+    "cb3043e944c3674e1879",
+    "540e976ca9cab508af79",
+    "454199107beade7f8fb7",
+    "5be3e0675ea3a15adb28",
+    "768184f7e8a61930634c",
+    "c8cbee7d15f63eef493b",
+    "8113d492e1af1ea14bc9",
+    "f7f0acd27e8a2c46e4bc",
+    "3aa59bd6bef34e0c0789",
+    "673e8bd975b7697c3c5e",
+    "db79dd2b031f6665f47f",
+    "a2804f472da959b7a8c1",
+    "18a4f32cc87a1089a0a9",
+    "8d2883d2cf67fe62a363",
+    "61aadf56bf9408509db8",
+    "7efaf0394e2c4f53c54d",
+    "f49e4640b756ee5025c3",
+    "0918644303ce2635057e",
+    "8507422a774df8776664",
+    "e3b81a6a1bd491e09bd4",
+    "a4147a71507aa45f58d5",
+    "52fd96a57fb23f8afc9d",
+    "09be462c57991afe8414",
+    "fa52ba435986383e2d9d",
+    "224d747ea139fbe75e83",
+    "b2fc0a7ec139e4d49877",
+    "f322f8f98293076b266e",
+    "0bee862d4531763823f4",
+    "ccbdd113e8fe28d3b0a5",
+    "a8922196ce86337b09dd",
+    "954fcd2d060d4dd26287",
+    "c92f2b0dbf11764a0e14",
+    "caafb3aee4fcdeeef774",
+    "053f930d113b67d8786c",
+    "04ec58c551ab847fd8c0",
+    "25defc404021cf7d39a0",
+    "e4d9ea4def00df434e91",
+    "903c48f482d570a005b0",
+    "7e86c86401cb00971231",
+    "014340ff86f37409e8c9",
+    "827cfdca05dc268dc9a5",
+    "982565059b7239e1abf9",
+    "0c7e76ddb2c001a17522",
+    "fd6dfbe3b2adf94ab14f",
+    "4d77fb7849e22aa9786e",
+    "73b4ded63b2e7dc31d51",
+    "6630c634a04d33d8edc3",
+    "e1d0b236182cde0a0c3f",
+    "ab2e3f08363a023d2df6",
+    "d9715290682ff8ea61ae",
+    "39d0c02ed484ab61ea00",
+    "f173a8608510b9a1c52e",
+    "1436f614f85104fc473d",
+    "c4a635b74bfcce5103fd",
+    "d2cd89f19a4983211587",
+    "7bc05dcd633d396789e9",
+    "3a9e5973b05f67bc3ccf",
+    "09c75d66e4eeb4ed59d0",
+    "931620dd4a186d39a60e",
+    "4e4b35f587929e4b475a",
+    "a4a7a8e8ccfb22079837",
+    "594cdc13765b168bbc06",
+    "5dd9a37e68c4755f4f2c",
+    "0019788f196c1b1fb895",
+    "6af45e93c25baf5f591d",
+    "af4bc165f8ec8fb8cbc9",
+    "62a4d8ebdb62c91b3a2c",
+    "d7162c007621f86d2fd5",
+    "4fa3c43788cbe0631c92",
+    "3c9d9f31415301bcae39",
+    "33c548aa75d1131ff9a8",
+    "12de922eb3eae3982db8",
+    "63876fbe629f75d3dc82",
+    "893565fa67d4c8ec7d87",
+    "3d3b70fa2fedb6dba1f1",
+    "7189f82a5ec4f356dc1f",
+    "b4d518d3167dd5dc9deb",
+    "25a1954196ed7bc02d19",
+    "e98129f8f3bbbe59c335",
+    "6277fef9a81366aa1c3c",
+    "cff738101acacf14b0c7",
+    "3c1eb2b91beeeb1a618a",
+    "d1e5e1366259665a996e",
+    "ac485811b211f4d526f2",
+    "5a70a9da623c0ca2d618",
+    "aacbde04e6d6854dfac8",
+    "6196eaab53b862af5e97",
+    "a0d618fbe102e1d67094",
+    "2081b219469c74a06352",
+    "a91f084fad94674eeebc",
+    "2d228ecc1dfcbdb2e975",
+    "fd6cdacf537225825ba0",
+    "006916f7c389ff158e3f",
+    "bf59a50588fbbe43b569",
+    "bf86dcdcf5c5f3621637",
+    "f485228352e3703a39d5",
+    "83543a98313c59848384",
+    "050f81f652a21a5a5af9",
+    "8dfc32c4e33a89021d07",
+    "4eaaaefbe3d64e810432",
+    "2ed9e9bbd65a0f8bd023",
+    "e89dac5c11ac26069775",
+    "9f39559c20012f36b2db",
+    "4ff807b21529512c5c2a",
+    "c21103d205d2e0565a6e",
+    "b66dc6f30db54b40a093",
+    "528d19f4bc087aca8bf1",
+    "1f7353d61e597ee39729",
+    "d652f484670a7b7d7531",
+    "5ea19f86033afb8bbea7",
+    "a61f40dccf7638ae6c60",
+    "dbd99c62faa59c7eaaf3",
+    "468c100198f7c648046a",
+    "ea05312a1e1ae2b8a2d6",
+    "6567f8e7e0a6bb44b9b2",
+    "a30053033d30288ecfb2",
+    "d604816f94e2757d8cb6",
+    "2f5cfc6849fdbcf8b431",
+    "76916e763604f5d33e66",
+    "ece9c870480496a01a25",
+    "5aee65aca93cf04ede6f",
+    "d0faf310ed12377fc995",
+    "5f60ca86dd81fc5fd1aa",
+    "6c3c01e4404b0af046be",
+    "48ebbee35b1113661d44",
+    "cfaa19c35b1802d99e9d",
+    "38bf9e0b51f71d7685ec",
+    "f0a908afa75e7cd3f279",
+    "1f5fa13928375b0b59cf",
+    "c2d5babf2a09a82bbea5",
+    "255947406dd967cb6884",
+    "07ec6cec99aa0510e351",
+    "7b660e3dc93db21357e5",
+    "90cef8fe3cc4141dafff",
+    "bb06456d51ffc78fa32d",
+    "26fbf9be51026fcb745e",
+    "69bcedddd8ec0f4fe667",
+    "3000fd4109c5a52179dc",
+    "31386dea504ae994f11f",
+    "33753d45f0054ab8925d",
+    "7197368a1671b7f61146",
+    "31775f7f1e0f02c5b342",
+    "7575060cc718952e09c0",
+    "44c553c78680ffd84b36",
+    "904f2beb4c0111f70334",
+    "8032582a69cedf10f9db",
+    "25ba1fc305234b828b04",
+    "b1da00ab948e75dbfe6d",
+    "3bfb1b9c8cba66f8e458",
+    "0eea00a2ef14a4046583",
+    "5c96393009aba6bd4627",
+    "c6aa55db70bed9cb6b38",
+    "32d2f32c56866444627e",
+    "d588a39fcc6b93d0528b",
+    "ebff9a7a726a98a553c6",
+    "543bf5b20d2532eb8607",
+    "b0b9ed36035df4eb11d2",
+    "7e0349fd3a99eef15edf",
+    "70fff5b315c10f62b671",
+    "a51dba95f24adb63dec2",
+    "1cb1730f0c42d61fd6b6",
+    "db549fcb85191750cacb",
+    "f0d585e4d914135cc129",
+    "83ea7be03d2905f7b3f3",
+    "b8b33e56fd5130c1c6b4",
+    "db81257452cd25b8fcc3",
+    "c994636711a3fa2ffc2c",
+    "b18e0a520fdb6759ddb3",
+    "68636ad7fb7cdb72737b",
+    "5350ecc03a9f60375f01",
+    "1ed2d4de3156db14f50f",
+    "0fc3703e2d25bc7dc890",
+    "178067b730a14d682df0",
+    "c77ad78f4e0d8281b431",
+    "783b324c399e2eee4f3e",
+    "d26f2d67cfe8f843aa39",
+    "f4c907c9b54d7ff6aaa0",
+    "800788439fd7b299a495",
+    "a417026842d5df07f8d5",
+    "765f7587c7ef76b7b103",
+    "1b5dadebf7d336897234",
+    "ec62fb960d3d5cc0f856",
+    "ab4d5c2a14ed65d4a0c4",
+    "63af54063c0f2e7b5ad8",
+    "bf3763cf731da237d435",
+    "c713d4c0c54b3442b24e",
+    "139bcaf96032344d4192",
+    "7d89074dcb02986a17ae",
+    "cf224b54cd0938185b83",
+    "786082021d56026aa6a6",
+    "e836c044d0cc0a8b8a74",
+    "a4c8fd711db18f05e988",
+    "d9ff5b9e6760601a94a5",
+    "4a313c73d3a51b6af626",
+    "f8cc80a47e2a40e42dd6",
+    "cb340f6956cc0ad7e208",
+    "529c4ca8a1ae974a724f",
+    "37072788449c671ff475",
+    "957374a668fd1c7f1518",
+    "12ad6210900c7529d95e",
+    "74fd0b6ec02c12c02496",
+    "e47b9b074aa4d01239be",
+    "4a9cef71574525db23a5",
+    "f6ef70961a0e1874542c",
+    "fb1099a534a50559cc3c",
+    "e140e1f8da944ec15444",
+    "72162a32ccc5d5a6d2ef",
+    "5a8b25c7df32fe2ce41e",
+    "bd89ec8f4161a70eadb9",
+    "8276658c4b180fdc1136",
+    "f3e755e11d2648d61ce5",
+    "ab20ae0ceed8d1fb688a",
+    "1591b25f3ae031f51b04",
+    "a1cf98babceee9ad5388",
+    "5da679f92845c657db15",
+    "6b6c3789aaa331c21aa6",
+    "7c1d18a17930fc373d8b",
+    "87982e30de464e8f3266",
+    "b80dd4d9264795d77734",
+    "1525c5c2c8ae1adc9c4a",
+    "9a24ead76449564de1cc",
+    "6b9175b331619f8dbeae",
+    "d7ade5ccbb8e012db90a",
+    "e13aa5161d706d503ae5",
+    "303aa3d39ebb7c5b670b",
+    "30081f4afad50a408673",
+    "08fe9c1d694edabe9e7e",
+    "260ca1fd2850e1508f2a",
+    "8645f07f418f054ad437",
+    "bbd2404656dd359a590e",
+    "0bd7b65dedc90f2b15fb",
+    "70078fa722b8cc39ecdc",
+    "d352de8f2dcf0ebe32f0",
+    "e6a903f04dfc5553a37e",
+    "a0f353cefad18a25656f",
+    "89ba60232fafdf5b4d22",
+    "17da517a97a1b6129dad",
+    "c0a1aac449f2009d71b8",
+    "7fbcebac36d247d4cdf2",
+    "77f486f75f8d37bdaed9",
+    "af13bab0c2317d62b7b1",
+    "cb5aa6e75a156f420950",
+    "bb6a1cdbb4b3b4e337f2",
+    "51e2d02294247258e527",
+    "8538224b422ef9882358",
+    "25ef14b97559192ac0b6",
+    "3861268834a73d3c1450",
+    "02c278e5305d51b5c521",
+    "a8e5b29583de580c312a",
+    "1aa767257030f5996533",
+    "fa49e04ac5dbf74ec12a",
+    "a001d5d697a8d38f7c63",
+    "776e59871e3674833509",
+    "4d464a801ccf3611cb0b",
+    "ebbb1087db6b45039ab3",
+    "dfa9ad896b0c498ce751",
+    "9e1de2180f26ab679d20",
+    "65e3ca6bd934f710eac8",
+    "50b9551285f6ccf15a77",
+    "ea4cb598c5f95d7ab2d6",
+    "dc0e5fa6701975ed1942",
+    "8619dd6509c902d916e0",
+    "63d13aec5da6d2db663c",
+    "ef9ed8734d6e7fa9afa4",
+    "4c67ea6b3ac39044fee4",
+    "e1c528146d149b08e395",
+    "3fe707a498ade073cc3c",
+    "442b132e323d90e24c6b",
+    "0a1c7f89cf35e8e0bc53",
+    "55127be166cdc5e53638",
+    "7cfa622c79c2500c9c22",
+    "8f8e5c0c2ffbb8c3ade4",
+    "6b596357025f64bdcbc7",
+    "fca24095eb211a53b3df",
+    "408c9a3b8aa58cd416fa",
+    "964e1d1213bf2ee67a13",
+    "8ed78ed360e12ec2dc1e",
+    "7e684bea8db52e532476",
+    "eb969216c1c33c0acb3a",
+    "5f8d006067607d7e8fd7",
+    "225307a7d65434643a70",
+    "cd44d7cde83ef735d4a3",
+    "5bbdd193876700152904",
+    "f21cc2d6737a9fd420b8",
+    "bacbb62317f6ab5e3a7a",
+    "e369aa255ab5cff6b9d4",
+    "3bda1cb26579042d7530",
+    "f03ca219dcee5dc80c94",
+    "bab7b7ef6253e855ed87",
+    "ce4349e997692a556d0b",
+    "455b299565146b701007",
+    "be186d98181d75ef4bf9",
+    "50f650d43b4d88a6a360",
+    "58661ca37500eba190d2",
+    "fe3171466de15dd304f0",
+    "d1ce605de7e9b67d0348",
+    "42992238b126ac1e485a",
+    "749eb9a837916ca18b09",
+    "2e35d95ac3ea0fe54b79",
+    "dd4a10ea81f8855f2ed5",
+    "d5564ebd31d04401921d",
+    "3ad9ba129a60dd784a2b",
+    "92c0ac73acfc63ef1d04",
+    "8138b4adbb7bd5fe1218",
+    "562a60e6d91130157e36",
+    "359b225dcbdb61de3e4f",
+    "9a44b005daad10df3ef8",
+    "ef44f3eb5f61ae34345d",
+    "80343b236b89ac22e214",
+    "b5307313df61baeccd44",
+    "266827c3ff213eca966f"
+  ],
+  "source": "VisA",
+  "target_selection": "released test partition; SDD full dataset"
+}

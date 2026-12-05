@@ -1,0 +1,6 @@
+{
+  "phase": "stopped_by_user",
+  "time": 1796309235.0947423,
+  "previous_pid": 199135,
+  "stop_receipt": "audit/user_stop.json"
+}

@@ -1,0 +1,17 @@
+{
+  "Br35H": "/home/ubuntu/MyDisk/data/Br35h_anomaly_detection",
+  "BrainMRI": "/home/ubuntu/MyDisk/data/brain_mri",
+  "BTAD": "/home/ubuntu/MyDisk/data/btad",
+  "ClinicDB": "/home/ubuntu/MyDisk/data/CVC-ClinicDB",
+  "ColonDB": "/home/ubuntu/MyDisk/data/CVC-ColonDB",
+  "DAGM": "/home/ubuntu/MyDisk/data/DAGM_anomaly_detection",
+  "DTD-S": "/home/ubuntu/MyDisk/data/DTD-Synthetic-unzipped",
+  "HeadCT": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v20/raw_recovered/HeadCT/headct",
+  "ISIC": "/home/ubuntu/MyDisk/data/ISIC",
+  "Kvasir": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v20/raw_recovered/KvasirSEG/Kvasir-SEG",
+  "MPDD": "/home/ubuntu/MyDisk/data/MPDD",
+  "MVTec": "/home/ubuntu/MyDisk/data/mvtec_anomaly_detection",
+  "SDD": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+  "TN3K": "/home/ubuntu/MyDisk/TransProbe_optimization_20261110/v20/raw_recovered/TN3K/TN3K",
+  "VisA": "/home/ubuntu/MyDisk/data/VisA"
+}

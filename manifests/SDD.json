@@ -1,0 +1,3999 @@
+{
+  "dataset": "SDD",
+  "all": [
+    {
+      "id": "ad0b1e8695a5c7c58e0b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fbefaa2f5169ab555135",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "569f2d79be26762451d2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c19e399a1a7a2284778f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8f193c3fbe8f02868293",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7ea308afd442782c25bf",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part5.jpg",
+      "mask_path": "kos01/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7ddc10e5f9c0fc062d12",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bfbbbe2d342d5b0f7f01",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos01/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f09954165ae5c804ed03",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "eb38cc0075f26ca45157",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "748490b714c91f118f3b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "381507f16399c5105f6d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8a48329193a4ae537a04",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "44b8777840162cafa5ed",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0a346f32773767fdef9c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part6.jpg",
+      "mask_path": "kos02/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "86c3b0f26dd332b1d18b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos02/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4dafd401631a946649b8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d9420ce6feb9bda39ac9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c2bd1e3f3097a8105d6c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part2.jpg",
+      "mask_path": "kos03/Part2_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0b1ab8bf4b0cc5cfcafd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cb9f0a8d0e6bddd84da3",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f2e39af7b68502b24adc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "609f66a18d837bbeaf29",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "62d1d79c7c870a299ff6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos03/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d2b531179fb0ec3c99e5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "94ddb84e11bcff630222",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "71b2320832bd66178769",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "33bb1e8d87a641d39214",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part3.jpg",
+      "mask_path": "kos04/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a0406bb8105f39aa7b72",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ea13344347b85524d690",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "df06ab52ec3bca31e52c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "29b04182f421548f3230",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos04/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3bf11e24b643893a2fcc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c2424b0be5372e9b3b0a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5b6dc1bfe5d528895171",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "86e800e15df30089d08f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "53e88e972f7b6e9ea46c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b3ba73fba9dedf5d89dc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part5.jpg",
+      "mask_path": "kos05/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e023fc0b10be58e2d725",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "972459dcb1f7b45b105d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos05/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6851dfa278d8071d025d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "60ba89cff260e42e7672",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "48a6fd35054eae5350a9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9a5dd17d805d24b8ec56",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2d2ed001a14382e74403",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b241c2a4f41991d53abc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "813e091a359542bcde87",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5a818b77ef2d3d8599a8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos06/Part7.jpg",
+      "mask_path": "kos06/Part7_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8d541fd7ca8e773bcde0",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6ecb43636013cbe56866",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part1.jpg",
+      "mask_path": "kos07/Part1_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2072583a68de8a139c8b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bfb53640b016a0ea2f1f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "edb547d820e0042f2ba3",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a23c49e108aabc15938a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e25eb357c839c7792b7c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f3f71797132d6b70f511",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos07/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "06ba3cde8f4abee678f6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "86542dd14d2b81123a7e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "415fe6b6af2dc69bc579",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part2.jpg",
+      "mask_path": "kos08/Part2_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a2b0d935f174ce50800f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4b616027578cb7963657",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c178562ec43b06cb4803",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e0c443caae62ab7ac3e4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "da072389d7d692746478",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos08/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cc2190166c46788dc9fd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9147456943a67b9ad9b9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "61a9ebce47c7dd90ebf9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "18539856738971721e4e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "50b997d760255319f8ce",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bd0725f834f17f611cba",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e1eb32476cbdc91ee936",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part6.jpg",
+      "mask_path": "kos09/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6c19cc0709aa4fc8ae7f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos09/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "69fd9dea3aaca8ac8bd6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dfb77bdac8f1c545a501",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c2681408a6d1af9e1fa8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "85174ae2b9b7c72307ce",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part3.jpg",
+      "mask_path": "kos10/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ddeb07ae06905c7a266d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bd949a7872860d6aab0e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f3623e7abb21ef000394",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "35d397636f70a7626024",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos10/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0ea1472b91e274d2dbf9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e2a1a42261a00b236240",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b23bebedd5aa29466914",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a806c4c03aa8da8f0ad6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9a79798df8b21aa544c1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part4.jpg",
+      "mask_path": "kos11/Part4_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "acc8f9b94992f71fd96e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9d73e10e3364915937f8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "26e367201be195ec4d6b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos11/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "19448c8a195ee72a68e5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3caf859525d77b80b05c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "678861510919d7165778",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f1bae62a6a3a3138a915",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "daf88bfa4a9acb15db9e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "793ead1b4c2773c4a95f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part5.jpg",
+      "mask_path": "kos12/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1faf42f7321c483b472e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e50f193b41a396bac347",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos12/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e3d0ecf8d98fe9cf2c12",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fe47ba6d8c87423c4e47",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7c5f19e2e93e83dcf95e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "571edf0ece5758bdea74",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part3.jpg",
+      "mask_path": "kos13/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "106d9aa4478318a1e7ba",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "12de386d2a17542a91cd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c1a6697993d0c4f46df8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "55b571a1df2468a05746",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos13/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1b299b120a90208df91b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "662c9765e04fb2aa03d5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "32bd6dbb6480321e9ec4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "188423e8e678958e2860",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "56c698b7d94b79b28315",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "499028433aa275abc134",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cb2973811c8fc4cac779",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8a142c2b8ec276d8f874",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos14/Part7.jpg",
+      "mask_path": "kos14/Part7_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "306fb7a478d041853595",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d3a157391c85d134578a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cc751db6d5d51fe3bfe8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "261d1563d98f631f4a1e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part3.jpg",
+      "mask_path": "kos15/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2639b6c107bf0fbd8756",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fde99e3f2f8e4bd0b939",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "809c95c5efd962e3070e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d3fa89decfcbd4c7d48a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos15/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6ba373c6de8e7a73918c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e34bb70f3d3de5d9ab6d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dbf78b6b3d15aa4f9e32",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "081744b90194fc023522",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "af0880bf4434b517f721",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "abefb83b12e02a2ad315",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part5.jpg",
+      "mask_path": "kos16/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "41cccab5b0aba9566509",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c488635209a4162dd14c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos16/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6b95f384f4de51b73a87",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "75928fd62f2ca9e3a71b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d7d03a2644a15ab131bb",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "df07a6dd646f3ee4485d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "653758879e32a419e5e5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1bafd7064dc6bd674054",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part5.jpg",
+      "mask_path": "kos17/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d3f4d3f834f2f32b9ed9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8b947aba384c0ed7448f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos17/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8518ef92f95f6b2654a2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5f288bcbbd6079b84668",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "072a9503425fb73bdad4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "77abd8b7926ffdc3841a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part3.jpg",
+      "mask_path": "kos18/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "62da02d813d0fd759a06",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b1254b5bb4f5aac5fd9c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1938e41c81a3a156c6d2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2d477f93eb183cb7faf5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos18/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "13e40267073ccff94333",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6aee944533b662595820",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a9ac98c927492e63ab98",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0893c997666b73c688f8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d58e76a3077c8b3539ba",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6ddbb01fd8ce6649b302",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part5.jpg",
+      "mask_path": "kos19/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3a84bedec7ecaca4e335",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4981939e634f28efc35d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos19/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c920ae0b8432164409cc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d04e6b663ef46ea333a2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d2d515a662d996552d86",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "621e728ff1a1fff98f68",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "21340cc937e316206674",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part4.jpg",
+      "mask_path": "kos20/Part4_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "1c557c1bc5bf4a800f69",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d841512309d4a8f32e6d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c503d1325a2ceb21c486",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos20/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a35daa03f9bb72cb7d46",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "33991311eb0d189e08f5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a114f51bdd4c30a9f6a0",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ce4312505814063e89e7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a3bbff824bb8ed6b4be0",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a22db463e342f0489f71",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part5.jpg",
+      "mask_path": "kos21/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "62a99d58c770a9aaeb3c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos21/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "750af92ee14bf39afd14",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cb3109a13acd28bdee71",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e323de7dd870a786d890",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c7b463036dce02fd2959",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "21da332ee117360eed9e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d10fd0c555ad7a19cb74",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "93b835733ce7b5ae023a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part6.jpg",
+      "mask_path": "kos22/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ed058856eaee01d4445f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos22/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bf14727db869974af38a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6a5882d71432a1ee5dd1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b7b5d57d25a43b60509b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ac50f6bcf512b0343c19",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3590e1783f15568cc113",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4e4b785054b1418b65d2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "db0a147f47f1270e4030",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part6.jpg",
+      "mask_path": "kos23/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ab44450685211a3e6e87",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos23/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d04da3e77c1478fc0c4d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a00cbd367c6e474c7f3a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part1.jpg",
+      "mask_path": "kos24/Part1_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d45e2c3593b831db6dce",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "07c5f99d3994a4a47537",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3642ece6568b21c331fb",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9a2857d803642cd05355",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "443fa7bbf4fafddbb53c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a3be9a80fa3eb0259781",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos24/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ecb6b46c0d1780484390",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e9cb53156a2a8179146e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "74b0238e98de633cd976",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3b3b7ed06967b26fc3b8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "36319a3cc7d402173b3b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part4.jpg",
+      "mask_path": "kos25/Part4_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "9549cb6274dfacf1f159",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dcb4d16cb5e52ed8ece7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ce68bd79a297a6de65a1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos25/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4395a060964669f5b87a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9ec13ad9b7914bbf147e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e19a3654f87fa703d2ed",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5976b733b9fd5c265d86",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c0a54f87068d1fd2615e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6dc34df3e077c1382bae",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part5.jpg",
+      "mask_path": "kos26/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b15dba980d6ed918ec6f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f7dcfbb6d26108dd626e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos26/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a60d788cf00304e4a429",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part0.jpg",
+      "mask_path": "kos27/Part0_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "7a56780bab1a48e06da9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c06ee0f0c49d6d4371e1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cd03e94d6c3a04e2258e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "09726735a2692f22700f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "58febf9ad34586598aa2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3bf251ab4b22d300a552",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1187415421334c5f3b4d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos27/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d245d7258e130ce568f4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "aa3f2fdf3ad26e1d097c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "70bee6dcfe961343c369",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5f7a7700bf235ab724d7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part3.jpg",
+      "mask_path": "kos28/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "dd21949470e8392230bd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "98b2f2c7df3a373cc5b0",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "39c7998ba550d10ae22d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a059b6e329c5de817dd9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos28/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ce36816187b4048dacf8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part0.jpg",
+      "mask_path": "kos29/Part0_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e2aa89c1de34f07a42bf",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f1613f94c478e2bec76e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f6cf0597ae66fa16edf4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dc1f40292b1885db6963",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cf44b389490663c8b262",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4100a723f137b05a388b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "03cbdbd4ac2173e56d61",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos29/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ad5e8c41139b7221ae12",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part0.jpg",
+      "mask_path": "kos30/Part0_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "c7c21f248aaa0f8ec2f6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "175c9019ee3bd816aae6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "de93848dca7a2156e644",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ebc9417af2ceafd2f45a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d4ad118f181ffeaaf879",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "35fa572718dd84931c9d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9353b1c253f2a4d4ac16",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos30/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c3f6f5e5c7e2133f695a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dcf3ed5e01432959d9b6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part1.jpg",
+      "mask_path": "kos31/Part1_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2fc30bd50d3b14159be2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "78ffdda892acd55affb7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4ef467f8a15828ebfaa2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6ec7f188861b0bf1a5fc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5b57f9101589197f4ca8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "eb6c3983b2b7d9ff8df2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos31/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "db3584d61fce551eaa11",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5f4c8ae285c124531f2f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2c069c1c8392ef6be834",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part2.jpg",
+      "mask_path": "kos32/Part2_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8aad4417df1281dc0a86",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9c99d35518bf15429edd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "368adf341a1223d387d9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9e330a746e580db29aab",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "aee48bda9d588cab56e4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos32/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e5c2e23dacfc7b20c0bf",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0db9998b2235419024f7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "facd0bb3fb8372a07d9d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "53cbab096ec2d8ecab54",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "79e68ab363f8735c0d2e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9efc56f3b0c844f70a7e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "eaaef167e37d921e1325",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part6.jpg",
+      "mask_path": "kos33/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "8f9f8229547a14ba05e9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos33/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "41eafcf705579ab76082",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part0.jpg",
+      "mask_path": "kos34/Part0_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "66616a5a906b0ece4ea2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2f452a33ec6550223422",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8f906de0e5b73151cf0b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5120cdcc4c03ee16d0ea",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e8dc802bbcb8eacf5fbd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3d8d111f763cbf27333a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "74e077365b230f9fe051",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos34/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4902cc4eca9033881c0b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "dc29121ff6b95b3186e7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "65aac11a2ca1ad891eb7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a42fdbf87d760aea0a71",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "de8bffd2d4edd87cf103",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0eff250f83404c29a73a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part5.jpg",
+      "mask_path": "kos35/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "6518a3e74df0c9b328d1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "870002b58735a1fadd93",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos35/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "76504a585f767a727605",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7041648923e057d166b6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "90a1741d4b12e0a83985",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7b6c31b2df5b6d118766",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part3.jpg",
+      "mask_path": "kos36/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e72ed4f9cb5bc06f135c",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "77b573bf3bb259293698",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d82e4ce5df2874b84e65",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7a7cafcbe43745b496cb",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos36/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3e90db6359a2739f440b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part0.jpg",
+      "mask_path": "kos37/Part0_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "2c3fda748194464903c1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f68df9feeb10aa3b1876",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ad9db3d4c626f23fd96d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "839c4fa7d31a0bd3d05d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "7e671402be054a853091",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "83bfe071e7154b6c3d88",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "37dd5028144cbc523942",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos37/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "461507f7cb7112cee114",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part0.jpg",
+      "mask_path": "kos38/Part0_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "66cfedee800186864273",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part1.jpg",
+      "mask_path": "kos38/Part1_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "d5930cc73407e48ed7f0",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "db7815d95f51e34a99cd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4e3223cadc220411bf9d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "24db99ffe6c1acfdae66",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0e0b11648048e926a334",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a4445edd18b1110b7783",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos38/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "aa17aa37160d623f9a9e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "668c10336f98d2706570",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9254ee7b28aba809f158",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "0d9b97aeec6cdadc1d63",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4ef48eaa69a431dc69b3",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2d48fc66ef35389225bd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "40176731699a473b3356",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part6.jpg",
+      "mask_path": "kos39/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "59c8c299daa59bc32756",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos39/Part7.jpg",
+      "mask_path": "kos39/Part7_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "ed9b9f695fa791505191",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4faaa895524e34602d80",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "fcdbeb47fd2917ee38c1",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6565beb96e7096b7ff01",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e8b1e6d0b1fc52190a57",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "63c583aa1f06853ab9c3",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part5.jpg",
+      "mask_path": "kos40/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "f82c1ad69a1ffae1ce24",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a421461402e00ec618bf",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos40/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1367dcf7b49f2ff181fe",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d7342af4f60aea684be5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "080746ffcff030f27612",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "36299c44453a91841496",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a3d4671b067684b6af90",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4a37c54f226997583958",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1a288ba23b2d95cfbec7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "48e7ed10dbe71808adbe",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos41/Part7.jpg",
+      "mask_path": "kos41/Part7_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "669abbd1aa74e8624095",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "9a347408d35e23db1086",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "872cc19ad9f069d717ca",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6bcfb258a8768eaea244",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part3.jpg",
+      "mask_path": "kos42/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bacf2d309807fddf9054",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "231ae9cdcf497a8e393a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bd91e4f8bd2bb697529a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bda2dba89b8e74f5cb7e",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos42/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "bd7d6496988fac3d4e93",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a8c33b8c1446a91cffc4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part1.jpg",
+      "mask_path": "kos43/Part1_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "bf1a38adfd6dc8df0f63",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "96f98ac8f54cced91301",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "13c58e420b89936e4a80",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4159e4fe25a970dd4138",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c4501b1ec142691de566",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1961226e2172221ab47a",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos43/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3d3356f9ca9ff509cf59",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1218eab9407396dbb0f8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "f6d5e7b0b370c49048b7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8cf23eb72f7e3bde3fa2",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "24c5dbdcf3604a5f297f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a50d30d5e3088ab65c67",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "31bcc24301a1cc0addc9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part6.jpg",
+      "mask_path": "kos44/Part6_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "54887572af7f57e1ad01",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos44/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "8d29a7e3c8affad55049",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "79d259ddbc50a10edd66",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4f4c5d7ebf9b1df0e7ac",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cdbdd164e9eb19467966",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part3.jpg",
+      "mask_path": "kos45/Part3_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "e3703559925db3221335",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1581460a969adfd13b8d",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "aa391d5d1c1c4ed49ca7",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "5df4923b096115413459",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos45/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "580b53adb46ae7826bcc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "20b5e89eb6be14d556a8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e96ea8e90d5cfc435963",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1a137541fb34d6463b67",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "ebea4603a0897c47faa8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "d1efef370c65a06125dc",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "2bc57095308328668490",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e9e56d839c7bf6a39bec",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos46/Part7.jpg",
+      "mask_path": "kos46/Part7_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "0085b1fdaf82c2b637c4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b92d96f1875bea3d0246",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "716edac36a79bab33256",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part2.jpg",
+      "mask_path": "kos47/Part2_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "3db8b58bc74dba20541b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "1ba636a0ebbbb6b35625",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "3483165a405da28ea2a5",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "cd3159dd8cdb8dbf73c9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "b517bc82bae91ea45b4b",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos47/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "65b9711801fb1bfd9ada",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "db9aa9e79f39287d1b12",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "89f513383c1fd7f0bea0",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "14830854441b0ac0c106",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6ad57647f09cacc67ee4",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "a0b7bce36d5d89511956",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part5.jpg",
+      "mask_path": "kos48/Part5_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "b7da69b50e9f70110044",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e02df37069cf7dc26286",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos48/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "28ce57b8e09088e3c7d9",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "45b6e2d45d7b7a363c99",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "75d0a7c8d9c4269469f6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part2.jpg",
+      "mask_path": "kos49/Part2_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "a6ec619d42a0e899d08f",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "6629f8f1c3d506983893",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part4.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "16ec5149c01ca77baf25",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "c48836644a8f637d6018",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "449478aba3acf0af0e66",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos49/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "4cb988c5991a19b97f01",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part0.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "80bfd190845a5357daf6",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part1.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "16fc24588c45a62d8dbd",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part2.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "e822547081cc01e13aaa",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part3.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "759080a9720eecb1d695",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part4.jpg",
+      "mask_path": "kos50/Part4_label.bmp",
+      "class_name": "commutators",
+      "label": 1,
+      "task": "localization"
+    },
+    {
+      "id": "5ee151d1cae91d417e98",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part5.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "321b6b49d49047e4d7d8",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part6.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    },
+    {
+      "id": "53bdefd6b507d96c2b22",
+      "root": "/home/ubuntu/MyDisk/data/KolektorSDD_v1",
+      "image_path": "kos50/Part7.jpg",
+      "mask_path": "",
+      "class_name": "commutators",
+      "label": 0,
+      "task": "localization"
+    }
+  ],
+  "test": [
+    "ad0b1e8695a5c7c58e0b",
+    "fbefaa2f5169ab555135",
+    "569f2d79be26762451d2",
+    "c19e399a1a7a2284778f",
+    "8f193c3fbe8f02868293",
+    "7ea308afd442782c25bf",
+    "7ddc10e5f9c0fc062d12",
+    "bfbbbe2d342d5b0f7f01",
+    "f09954165ae5c804ed03",
+    "eb38cc0075f26ca45157",
+    "748490b714c91f118f3b",
+    "381507f16399c5105f6d",
+    "8a48329193a4ae537a04",
+    "44b8777840162cafa5ed",
+    "0a346f32773767fdef9c",
+    "86c3b0f26dd332b1d18b",
+    "4dafd401631a946649b8",
+    "d9420ce6feb9bda39ac9",
+    "c2bd1e3f3097a8105d6c",
+    "0b1ab8bf4b0cc5cfcafd",
+    "cb9f0a8d0e6bddd84da3",
+    "f2e39af7b68502b24adc",
+    "609f66a18d837bbeaf29",
+    "62d1d79c7c870a299ff6",
+    "d2b531179fb0ec3c99e5",
+    "94ddb84e11bcff630222",
+    "71b2320832bd66178769",
+    "33bb1e8d87a641d39214",
+    "a0406bb8105f39aa7b72",
+    "ea13344347b85524d690",
+    "df06ab52ec3bca31e52c",
+    "29b04182f421548f3230",
+    "3bf11e24b643893a2fcc",
+    "c2424b0be5372e9b3b0a",
+    "5b6dc1bfe5d528895171",
+    "86e800e15df30089d08f",
+    "53e88e972f7b6e9ea46c",
+    "b3ba73fba9dedf5d89dc",
+    "e023fc0b10be58e2d725",
+    "972459dcb1f7b45b105d",
+    "6851dfa278d8071d025d",
+    "60ba89cff260e42e7672",
+    "48a6fd35054eae5350a9",
+    "9a5dd17d805d24b8ec56",
+    "2d2ed001a14382e74403",
+    "b241c2a4f41991d53abc",
+    "813e091a359542bcde87",
+    "5a818b77ef2d3d8599a8",
+    "8d541fd7ca8e773bcde0",
+    "6ecb43636013cbe56866",
+    "2072583a68de8a139c8b",
+    "bfb53640b016a0ea2f1f",
+    "edb547d820e0042f2ba3",
+    "a23c49e108aabc15938a",
+    "e25eb357c839c7792b7c",
+    "f3f71797132d6b70f511",
+    "06ba3cde8f4abee678f6",
+    "86542dd14d2b81123a7e",
+    "415fe6b6af2dc69bc579",
+    "a2b0d935f174ce50800f",
+    "4b616027578cb7963657",
+    "c178562ec43b06cb4803",
+    "e0c443caae62ab7ac3e4",
+    "da072389d7d692746478",
+    "cc2190166c46788dc9fd",
+    "9147456943a67b9ad9b9",
+    "61a9ebce47c7dd90ebf9",
+    "18539856738971721e4e",
+    "50b997d760255319f8ce",
+    "bd0725f834f17f611cba",
+    "e1eb32476cbdc91ee936",
+    "6c19cc0709aa4fc8ae7f",
+    "69fd9dea3aaca8ac8bd6",
+    "dfb77bdac8f1c545a501",
+    "c2681408a6d1af9e1fa8",
+    "85174ae2b9b7c72307ce",
+    "ddeb07ae06905c7a266d",
+    "bd949a7872860d6aab0e",
+    "f3623e7abb21ef000394",
+    "35d397636f70a7626024",
+    "0ea1472b91e274d2dbf9",
+    "e2a1a42261a00b236240",
+    "b23bebedd5aa29466914",
+    "a806c4c03aa8da8f0ad6",
+    "9a79798df8b21aa544c1",
+    "acc8f9b94992f71fd96e",
+    "9d73e10e3364915937f8",
+    "26e367201be195ec4d6b",
+    "19448c8a195ee72a68e5",
+    "3caf859525d77b80b05c",
+    "678861510919d7165778",
+    "f1bae62a6a3a3138a915",
+    "daf88bfa4a9acb15db9e",
+    "793ead1b4c2773c4a95f",
+    "1faf42f7321c483b472e",
+    "e50f193b41a396bac347",
+    "e3d0ecf8d98fe9cf2c12",
+    "fe47ba6d8c87423c4e47",
+    "7c5f19e2e93e83dcf95e",
+    "571edf0ece5758bdea74",
+    "106d9aa4478318a1e7ba",
+    "12de386d2a17542a91cd",
+    "c1a6697993d0c4f46df8",
+    "55b571a1df2468a05746",
+    "1b299b120a90208df91b",
+    "662c9765e04fb2aa03d5",
+    "32bd6dbb6480321e9ec4",
+    "188423e8e678958e2860",
+    "56c698b7d94b79b28315",
+    "499028433aa275abc134",
+    "cb2973811c8fc4cac779",
+    "8a142c2b8ec276d8f874",
+    "306fb7a478d041853595",
+    "d3a157391c85d134578a",
+    "cc751db6d5d51fe3bfe8",
+    "261d1563d98f631f4a1e",
+    "2639b6c107bf0fbd8756",
+    "fde99e3f2f8e4bd0b939",
+    "809c95c5efd962e3070e",
+    "d3fa89decfcbd4c7d48a",
+    "6ba373c6de8e7a73918c",
+    "e34bb70f3d3de5d9ab6d",
+    "dbf78b6b3d15aa4f9e32",
+    "081744b90194fc023522",
+    "af0880bf4434b517f721",
+    "abefb83b12e02a2ad315",
+    "41cccab5b0aba9566509",
+    "c488635209a4162dd14c",
+    "6b95f384f4de51b73a87",
+    "75928fd62f2ca9e3a71b",
+    "d7d03a2644a15ab131bb",
+    "df07a6dd646f3ee4485d",
+    "653758879e32a419e5e5",
+    "1bafd7064dc6bd674054",
+    "d3f4d3f834f2f32b9ed9",
+    "8b947aba384c0ed7448f",
+    "8518ef92f95f6b2654a2",
+    "5f288bcbbd6079b84668",
+    "072a9503425fb73bdad4",
+    "77abd8b7926ffdc3841a",
+    "62da02d813d0fd759a06",
+    "b1254b5bb4f5aac5fd9c",
+    "1938e41c81a3a156c6d2",
+    "2d477f93eb183cb7faf5",
+    "13e40267073ccff94333",
+    "6aee944533b662595820",
+    "a9ac98c927492e63ab98",
+    "0893c997666b73c688f8",
+    "d58e76a3077c8b3539ba",
+    "6ddbb01fd8ce6649b302",
+    "3a84bedec7ecaca4e335",
+    "4981939e634f28efc35d",
+    "c920ae0b8432164409cc",
+    "d04e6b663ef46ea333a2",
+    "d2d515a662d996552d86",
+    "621e728ff1a1fff98f68",
+    "21340cc937e316206674",
+    "1c557c1bc5bf4a800f69",
+    "d841512309d4a8f32e6d",
+    "c503d1325a2ceb21c486",
+    "a35daa03f9bb72cb7d46",
+    "33991311eb0d189e08f5",
+    "a114f51bdd4c30a9f6a0",
+    "ce4312505814063e89e7",
+    "a3bbff824bb8ed6b4be0",
+    "a22db463e342f0489f71",
+    "62a99d58c770a9aaeb3c",
+    "750af92ee14bf39afd14",
+    "cb3109a13acd28bdee71",
+    "e323de7dd870a786d890",
+    "c7b463036dce02fd2959",
+    "21da332ee117360eed9e",
+    "d10fd0c555ad7a19cb74",
+    "93b835733ce7b5ae023a",
+    "ed058856eaee01d4445f",
+    "bf14727db869974af38a",
+    "6a5882d71432a1ee5dd1",
+    "b7b5d57d25a43b60509b",
+    "ac50f6bcf512b0343c19",
+    "3590e1783f15568cc113",
+    "4e4b785054b1418b65d2",
+    "db0a147f47f1270e4030",
+    "ab44450685211a3e6e87",
+    "d04da3e77c1478fc0c4d",
+    "a00cbd367c6e474c7f3a",
+    "d45e2c3593b831db6dce",
+    "07c5f99d3994a4a47537",
+    "3642ece6568b21c331fb",
+    "9a2857d803642cd05355",
+    "443fa7bbf4fafddbb53c",
+    "a3be9a80fa3eb0259781",
+    "ecb6b46c0d1780484390",
+    "e9cb53156a2a8179146e",
+    "74b0238e98de633cd976",
+    "3b3b7ed06967b26fc3b8",
+    "36319a3cc7d402173b3b",
+    "9549cb6274dfacf1f159",
+    "dcb4d16cb5e52ed8ece7",
+    "ce68bd79a297a6de65a1",
+    "4395a060964669f5b87a",
+    "9ec13ad9b7914bbf147e",
+    "e19a3654f87fa703d2ed",
+    "5976b733b9fd5c265d86",
+    "c0a54f87068d1fd2615e",
+    "6dc34df3e077c1382bae",
+    "b15dba980d6ed918ec6f",
+    "f7dcfbb6d26108dd626e",
+    "a60d788cf00304e4a429",
+    "7a56780bab1a48e06da9",
+    "c06ee0f0c49d6d4371e1",
+    "cd03e94d6c3a04e2258e",
+    "09726735a2692f22700f",
+    "58febf9ad34586598aa2",
+    "3bf251ab4b22d300a552",
+    "1187415421334c5f3b4d",
+    "d245d7258e130ce568f4",
+    "aa3f2fdf3ad26e1d097c",
+    "70bee6dcfe961343c369",
+    "5f7a7700bf235ab724d7",
+    "dd21949470e8392230bd",
+    "98b2f2c7df3a373cc5b0",
+    "39c7998ba550d10ae22d",
+    "a059b6e329c5de817dd9",
+    "ce36816187b4048dacf8",
+    "e2aa89c1de34f07a42bf",
+    "f1613f94c478e2bec76e",
+    "f6cf0597ae66fa16edf4",
+    "dc1f40292b1885db6963",
+    "cf44b389490663c8b262",
+    "4100a723f137b05a388b",
+    "03cbdbd4ac2173e56d61",
+    "ad5e8c41139b7221ae12",
+    "c7c21f248aaa0f8ec2f6",
+    "175c9019ee3bd816aae6",
+    "de93848dca7a2156e644",
+    "ebc9417af2ceafd2f45a",
+    "d4ad118f181ffeaaf879",
+    "35fa572718dd84931c9d",
+    "9353b1c253f2a4d4ac16",
+    "c3f6f5e5c7e2133f695a",
+    "dcf3ed5e01432959d9b6",
+    "2fc30bd50d3b14159be2",
+    "78ffdda892acd55affb7",
+    "4ef467f8a15828ebfaa2",
+    "6ec7f188861b0bf1a5fc",
+    "5b57f9101589197f4ca8",
+    "eb6c3983b2b7d9ff8df2",
+    "db3584d61fce551eaa11",
+    "5f4c8ae285c124531f2f",
+    "2c069c1c8392ef6be834",
+    "8aad4417df1281dc0a86",
+    "9c99d35518bf15429edd",
+    "368adf341a1223d387d9",
+    "9e330a746e580db29aab",
+    "aee48bda9d588cab56e4",
+    "e5c2e23dacfc7b20c0bf",
+    "0db9998b2235419024f7",
+    "facd0bb3fb8372a07d9d",
+    "53cbab096ec2d8ecab54",
+    "79e68ab363f8735c0d2e",
+    "9efc56f3b0c844f70a7e",
+    "eaaef167e37d921e1325",
+    "8f9f8229547a14ba05e9",
+    "41eafcf705579ab76082",
+    "66616a5a906b0ece4ea2",
+    "2f452a33ec6550223422",
+    "8f906de0e5b73151cf0b",
+    "5120cdcc4c03ee16d0ea",
+    "e8dc802bbcb8eacf5fbd",
+    "3d8d111f763cbf27333a",
+    "74e077365b230f9fe051",
+    "4902cc4eca9033881c0b",
+    "dc29121ff6b95b3186e7",
+    "65aac11a2ca1ad891eb7",
+    "a42fdbf87d760aea0a71",
+    "de8bffd2d4edd87cf103",
+    "0eff250f83404c29a73a",
+    "6518a3e74df0c9b328d1",
+    "870002b58735a1fadd93",
+    "76504a585f767a727605",
+    "7041648923e057d166b6",
+    "90a1741d4b12e0a83985",
+    "7b6c31b2df5b6d118766",
+    "e72ed4f9cb5bc06f135c",
+    "77b573bf3bb259293698",
+    "d82e4ce5df2874b84e65",
+    "7a7cafcbe43745b496cb",
+    "3e90db6359a2739f440b",
+    "2c3fda748194464903c1",
+    "f68df9feeb10aa3b1876",
+    "ad9db3d4c626f23fd96d",
+    "839c4fa7d31a0bd3d05d",
+    "7e671402be054a853091",
+    "83bfe071e7154b6c3d88",
+    "37dd5028144cbc523942",
+    "461507f7cb7112cee114",
+    "66cfedee800186864273",
+    "d5930cc73407e48ed7f0",
+    "db7815d95f51e34a99cd",
+    "4e3223cadc220411bf9d",
+    "24db99ffe6c1acfdae66",
+    "0e0b11648048e926a334",
+    "a4445edd18b1110b7783",
+    "aa17aa37160d623f9a9e",
+    "668c10336f98d2706570",
+    "9254ee7b28aba809f158",
+    "0d9b97aeec6cdadc1d63",
+    "4ef48eaa69a431dc69b3",
+    "2d48fc66ef35389225bd",
+    "40176731699a473b3356",
+    "59c8c299daa59bc32756",
+    "ed9b9f695fa791505191",
+    "4faaa895524e34602d80",
+    "fcdbeb47fd2917ee38c1",
+    "6565beb96e7096b7ff01",
+    "e8b1e6d0b1fc52190a57",
+    "63c583aa1f06853ab9c3",
+    "f82c1ad69a1ffae1ce24",
+    "a421461402e00ec618bf",
+    "1367dcf7b49f2ff181fe",
+    "d7342af4f60aea684be5",
+    "080746ffcff030f27612",
+    "36299c44453a91841496",
+    "a3d4671b067684b6af90",
+    "4a37c54f226997583958",
+    "1a288ba23b2d95cfbec7",
+    "48e7ed10dbe71808adbe",
+    "669abbd1aa74e8624095",
+    "9a347408d35e23db1086",
+    "872cc19ad9f069d717ca",
+    "6bcfb258a8768eaea244",
+    "bacf2d309807fddf9054",
+    "231ae9cdcf497a8e393a",
+    "bd91e4f8bd2bb697529a",
+    "bda2dba89b8e74f5cb7e",
+    "bd7d6496988fac3d4e93",
+    "a8c33b8c1446a91cffc4",
+    "bf1a38adfd6dc8df0f63",
+    "96f98ac8f54cced91301",
+    "13c58e420b89936e4a80",
+    "4159e4fe25a970dd4138",
+    "c4501b1ec142691de566",
+    "1961226e2172221ab47a",
+    "3d3356f9ca9ff509cf59",
+    "1218eab9407396dbb0f8",
+    "f6d5e7b0b370c49048b7",
+    "8cf23eb72f7e3bde3fa2",
+    "24c5dbdcf3604a5f297f",
+    "a50d30d5e3088ab65c67",
+    "31bcc24301a1cc0addc9",
+    "54887572af7f57e1ad01",
+    "8d29a7e3c8affad55049",
+    "79d259ddbc50a10edd66",
+    "4f4c5d7ebf9b1df0e7ac",
+    "cdbdd164e9eb19467966",
+    "e3703559925db3221335",
+    "1581460a969adfd13b8d",
+    "aa391d5d1c1c4ed49ca7",
+    "5df4923b096115413459",
+    "580b53adb46ae7826bcc",
+    "20b5e89eb6be14d556a8",
+    "e96ea8e90d5cfc435963",
+    "1a137541fb34d6463b67",
+    "ebea4603a0897c47faa8",
+    "d1efef370c65a06125dc",
+    "2bc57095308328668490",
+    "e9e56d839c7bf6a39bec",
+    "0085b1fdaf82c2b637c4",
+    "b92d96f1875bea3d0246",
+    "716edac36a79bab33256",
+    "3db8b58bc74dba20541b",
+    "1ba636a0ebbbb6b35625",
+    "3483165a405da28ea2a5",
+    "cd3159dd8cdb8dbf73c9",
+    "b517bc82bae91ea45b4b",
+    "65b9711801fb1bfd9ada",
+    "db9aa9e79f39287d1b12",
+    "89f513383c1fd7f0bea0",
+    "14830854441b0ac0c106",
+    "6ad57647f09cacc67ee4",
+    "a0b7bce36d5d89511956",
+    "b7da69b50e9f70110044",
+    "e02df37069cf7dc26286",
+    "28ce57b8e09088e3c7d9",
+    "45b6e2d45d7b7a363c99",
+    "75d0a7c8d9c4269469f6",
+    "a6ec619d42a0e899d08f",
+    "6629f8f1c3d506983893",
+    "16ec5149c01ca77baf25",
+    "c48836644a8f637d6018",
+    "449478aba3acf0af0e66",
+    "4cb988c5991a19b97f01",
+    "80bfd190845a5357daf6",
+    "16fc24588c45a62d8dbd",
+    "e822547081cc01e13aaa",
+    "759080a9720eecb1d695",
+    "5ee151d1cae91d417e98",
+    "321b6b49d49047e4d7d8",
+    "53bdefd6b507d96c2b22"
+  ],
+  "source": "VisA",
+  "target_selection": "released test partition; SDD full dataset"
+}

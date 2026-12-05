@@ -1,0 +1,17 @@
+{
+  "Br35H": "/your/data/Br35H",
+  "BrainMRI": "/your/data/BrainMRI",
+  "BTAD": "/your/data/BTAD",
+  "ClinicDB": "/your/data/ClinicDB",
+  "ColonDB": "/your/data/ColonDB",
+  "DAGM": "/your/data/DAGM",
+  "DTD-S": "/your/data/DTD-S",
+  "HeadCT": "/your/data/HeadCT",
+  "ISIC": "/your/data/ISIC",
+  "Kvasir": "/your/data/Kvasir",
+  "MPDD": "/your/data/MPDD",
+  "MVTec": "/your/data/MVTec",
+  "SDD": "/your/data/SDD",
+  "TN3K": "/your/data/TN3K",
+  "VisA": "/your/data/VisA"
+}

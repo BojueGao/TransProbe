@@ -1,0 +1,25 @@
+{
+  "complete": true,
+  "images": 19115,
+  "metric_arithmetic_checks": 1524,
+  "all_source_images_used_per_stage": true,
+  "identical_initial_base_and_control_tensors": true,
+  "final_epoch_exact": true,
+  "shared_detection_identical": true,
+  "replay_tensor_hashes": {
+    "base": {
+      "base_clean": true,
+      "base": true
+    },
+    "static": {
+      "static": true
+    },
+    "detection": {
+      "detection": true
+    }
+  },
+  "all_v32_base_static_detection_tensors_reproduced": true,
+  "v32_detection_max_score_error": 0.0,
+  "global_static_metrics_match_v32": true,
+  "protocol_sha256": "851967b7b74fab61cfd35ae46f1dfb82a9405027c62be0f3617b2d3a6dcfc092"
+}

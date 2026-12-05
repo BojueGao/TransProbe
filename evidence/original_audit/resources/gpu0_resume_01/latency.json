@@ -1,0 +1,35 @@
+{
+  "phase": "latency",
+  "entry": "tools/benchmark.py",
+  "args": [],
+  "started_epoch": 1796374396.9647346,
+  "ended_epoch": 1796374589.2201672,
+  "wall_seconds": 192.255432844162,
+  "returncode": 0,
+  "sampling_interval_seconds": 5,
+  "samples": 36,
+  "sampling_errors": 0,
+  "sampled_peaks_mib": {
+    "own_process_memory_mib": 18210.0,
+    "device_used_mib": 18219.0,
+    "other_process_memory_mib": 0.0
+  },
+  "physical_gpu": 0,
+  "gpu_uuid": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+  "whole_device_peak_includes_other_jobs": true,
+  "allocator": {
+    "session": "gpu0_resume_01",
+    "phase": "latency",
+    "entry": "tools/benchmark.py",
+    "args": [],
+    "success": true,
+    "started_epoch": 1796374396.9915278,
+    "ended_epoch": 1796374587.0716934,
+    "wall_seconds": 190.08016562461853,
+    "pid": 1352204,
+    "gpu_visible": "GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff",
+    "torch_peak_allocated_mib": 13543.5966796875,
+    "torch_peak_reserved_mib": 17676.0,
+    "time": "2026-12-04T16:56:27+08:00"
+  }
+}
