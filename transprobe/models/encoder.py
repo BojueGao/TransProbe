@@ -1,6 +1,6 @@
 import torch
-from attention_probe import AttentionProbe
-from common import config
+from transprobe.models.attention_probe import AttentionProbe
+from transprobe.common import config
 
 class Encoder:
     def __init__(self,categories):

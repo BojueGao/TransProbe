@@ -6,7 +6,7 @@ from pathlib import Path
 
 root = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(root))
-from common import read_json, atomic_json
+from transprobe.common import read_json, atomic_json
 from gpu_resources import owned_pids, read_process, sample
 
 pipeline = read_json(root / 'pipeline_status.json')

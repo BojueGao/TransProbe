@@ -3,7 +3,7 @@ import json,os,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 from gpu_resources import sample
-from common import read_json,sha,atomic_json
+from transprobe.common import read_json,sha,atomic_json
 policy=read_json(root/'execution_policy.json');record=sample(policy['gpu_uuid'],os.getpgrp())
 assert record['physical_gpu']==0 and record['own_process_memory_mib']==0,record
 seal=read_json(root/'audit/input_provenance.json')

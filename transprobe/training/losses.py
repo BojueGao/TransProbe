@@ -1,7 +1,7 @@
 import torch
 from torch.nn import functional as F
-from tensor_ops import resize
-from common import config
+from transprobe.tensor_ops import resize
+from transprobe.common import config
 
 def balanced_mean(value,target):
     axes=(1,2,3);pos=target.sum(axes);neg=(1-target).sum(axes)

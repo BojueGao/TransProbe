@@ -45,7 +45,7 @@ python scripts/run_stage.py report --execute
 
 ## 中断与恢复
 
-训练周期性保存 `runs/<stage>/resume.pt`，包含模型、优化器和随机数状态。恢复时执行**同一目录、同一阶段**的 run_stage 命令；保留原 protocol、代码和 manifest。数据路径工具在训练开始后拒绝改动清单。以最后写入的检查点为准，未写入的步骤会重算；不根据目标指标挑选检查点。
+训练周期性保存 `runs/<stage>/resume.pt`，包含模型、优化器和随机数状态。恢复时执行**同一目录、同一阶段**的 run_stage 命令；使用开始该次训练时的代码版本、protocol 和 manifest。数据路径工具在训练开始后拒绝改动清单。以最后写入的检查点为准，未写入的步骤会重算；不根据目标指标挑选检查点。
 
 模型完成后，`runs/<stage>/final.pt` 是固定第 10 轮权重，`complete.json` 是对应记录，随训练生成。
 
@@ -53,7 +53,7 @@ python scripts/run_stage.py report --execute
 
 evaluate 运行 14 个固定目标清单，保存七种定位读出、四种检测读出及指标。`results/raw` 的多组 518×518 浮点图会占用大量磁盘，应预留至少约 160 GiB 工作空间。恢复评测可复用当前运行匹配相同权重哈希的已完成类别，不把别的实验结果复制到该目录。
 
-report 使用 references 中的历史统计，输出 `results/comparison.json`、CSV 和 HTML；无需历史训练权重。原实验的 `verify.py` 还会逐图对照相邻 v32 原始结果，未作为独立包默认步骤；若需同等历史审计，必须先准备原服务器只读旧结果。
+report 使用 references 中的历史统计，输出 `results/comparison.json`、CSV 和 HTML；无需历史训练权重。原实验的 `audit/verify.py` 还会逐图对照相邻 v32 原始结果，未作为独立包默认步骤；若需同等历史审计，必须先准备原服务器只读旧结果。
 
 ## 单张或多张原图推理
 
@@ -63,9 +63,11 @@ report 使用 references 中的历史统计，输出 `results/comparison.json`�
 export CUDA_VISIBLE_DEVICES=GPU-be0171ba-07e5-ea81-0774-766ace8fe1ff
 export TRANSPROBE_DISABLE_SOURCE_CACHE=1
 export TRANSPROBE_DISABLE_TARGET_CACHE=1
-python tools/predict.py --images /absolute/path/example.png --category bottle \
+python predict.py --images /absolute/path/example.png --category bottle \
   --arm D_response --detector global_local --output /absolute/path/prediction
 ```
+
+原命令 `python tools/predict.py` 也可调用同一推理入口。
 
 `--category` 为该图所属对象类别，用于 CLIP 文本端点；无需目标图像的异常标签或掩码。输出 `prediction.npz`（image_logits / pixel_logits）及 metadata.json；连续 logit 没有伪装成已校准概率，也没有目标阈值拟合。窗口配对干预与冻结模型均逐图执行，不建立目标参考库。
 

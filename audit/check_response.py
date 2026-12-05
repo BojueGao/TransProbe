@@ -5,11 +5,11 @@ root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 import numpy as np
 import torch
 from torch.utils.data import DataLoader
-from common import read_json,atomic_json
-from image_io import Images,rows_for
-from aa_preprocessing import MEAN,STD
-from predictor import Predictor
-from fast_metrics import category_metrics
+from transprobe.common import read_json,atomic_json
+from transprobe.data.image_io import Images,rows_for
+from transprobe.data.aa_preprocessing import MEAN,STD
+from transprobe.models.predictor import Predictor
+from transprobe.metrics.fast_metrics import category_metrics
 
 assert read_json(root/'audit/completion_verification.json')['complete']
 source=read_json(root/'results/source_diagnostic/diagnostic.json');chosen=source['ids'][:32]

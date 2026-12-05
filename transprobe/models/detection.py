@@ -3,10 +3,10 @@ import math
 import torch
 from torch import nn
 from torch.nn import functional as F
-from blocks import VisualAdapter,norm
-from common import config
-from losses import balanced_mean
-from tensor_ops import resize
+from transprobe.models.blocks import VisualAdapter,norm
+from transprobe.common import config
+from transprobe.training.losses import balanced_mean
+from transprobe.tensor_ops import resize
 
 class GlobalAdapter(nn.Module):
     def __init__(self):

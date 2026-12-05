@@ -1,13 +1,13 @@
 """Label-free final prediction. Detection sees full images only."""
 import torch
-from common import ARMS,NAMES,config,setup
-from encoder import Encoder,read_base,read_static
-from models import BaseModel,StaticModel,localization
-from train import load_frozen
-from detection import DetectionModel,read_detection
-from window_features import WindowFeatures,shared_anchor
-from window_head import WindowHead
-from tensor_ops import resize
+from transprobe.common import ARMS,NAMES,config,setup
+from transprobe.models.encoder import Encoder,read_base,read_static
+from transprobe.models.localization import BaseModel,StaticModel,localization
+from transprobe.training.replay_train import load_frozen
+from transprobe.models.detection import DetectionModel,read_detection
+from transprobe.models.window_features import WindowFeatures,shared_anchor
+from transprobe.models.window_head import WindowHead
+from transprobe.tensor_ops import resize
 
 class Predictor:
     def __init__(self,categories):

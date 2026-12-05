@@ -1,7 +1,7 @@
 import sys,json
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
-from common import sha,read_json,atomic_json
+from transprobe.common import sha,read_json,atomic_json
 before=read_json(root/'audit/input_provenance.json')
 for p,d in before['historical_weights'].items():assert sha(p)==d
 assert sha(before['public_weight_path'])==before['public_sha256']

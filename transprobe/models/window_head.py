@@ -3,7 +3,7 @@ import math
 import torch
 from torch import nn
 from torch.nn import functional as F
-from common import config
+from transprobe.common import config
 
 class WindowHead(nn.Module):
     def __init__(self,arm):

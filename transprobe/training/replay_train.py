@@ -1,13 +1,13 @@
 import argparse,hashlib,json,math,os,time
 import torch
 from torch.utils.data import DataLoader
-from common import ROOT,ARMS,config,setup,atomic_json,checkpoint,sha,tensor_sha,rng_state,restore_rng,read_json
-from data import Source,FullCoverageSchedule,collate,gpu_targets
-from encoder import Encoder,read_base,read_static
-from models import BaseModel,StaticModel,ControlHead,localization
-from losses import base_loss,refinement_loss
-from augmentation import style_plan,styled
-from detection import DetectionModel,detection_loss,styled_global
+from transprobe.common import ROOT,ARMS,config,setup,atomic_json,checkpoint,sha,tensor_sha,rng_state,restore_rng,read_json,code_hashes
+from transprobe.data.dataset import Source,FullCoverageSchedule,collate,gpu_targets
+from transprobe.models.encoder import Encoder,read_base,read_static
+from transprobe.models.localization import BaseModel,StaticModel,ControlHead,localization
+from transprobe.training.losses import base_loss,refinement_loss
+from transprobe.data.augmentation import style_plan,styled
+from transprobe.models.detection import DetectionModel,detection_loss,styled_global
 
 def status(stage,**extra):
     row=dict(stage=stage,pid=os.getpid(),time=time.time(),**extra)
@@ -24,7 +24,7 @@ def main(stage,max_steps=None):
     if (run/'complete.json').exists():assert sha(run/'final.pt')==read_json(run/'complete.json')['final_sha256'];return
     source=Source();schedule=FullCoverageSchedule(source.rows)
     settings=dict(stage=stage,protocol_sha256=sha(ROOT/'protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),
-                  initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256={p.name:sha(p) for p in sorted(ROOT.glob('*.py'))})
+                  initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256=code_hashes())
     if (run/'config.json').exists():assert read_json(run/'config.json')==settings,'Code/configuration changed during run'
     else:atomic_json(run/'config.json',settings)
     if stage=='base':

@@ -4,10 +4,10 @@ import numpy as np
 import torch
 from torch.utils.data import DataLoader
 from inference import Predictor
-from common import ROOT,NAMES,DETECTORS,config,sha,atomic_json
-from image_io import Images,rows_for
-from aa_preprocessing import MEAN,STD
-from fast_metrics import category_metrics
+from transprobe.common import ROOT,NAMES,DETECTORS,config,sha,atomic_json
+from transprobe.data.image_io import Images,rows_for
+from transprobe.data.aa_preprocessing import MEAN,STD
+from transprobe.metrics.fast_metrics import category_metrics
 
 def main():
     assert (ROOT/'audit/evaluation_complete.json').exists()

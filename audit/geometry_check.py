@@ -4,9 +4,9 @@ from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 import torch
 from torch.nn import functional as F
-from common import setup,atomic_json,sha
-from window_features import WindowFeatures
-from tensor_ops import resize
+from transprobe.common import setup,atomic_json,sha
+from transprobe.models.window_features import WindowFeatures
+from transprobe.tensor_ops import resize
 setup()
 class Reader:
     def __call__(self,x):

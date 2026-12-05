@@ -3,9 +3,9 @@ import gc,json,subprocess,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 import numpy as np
-from common import read_json,atomic_json,setup
-from image_io import rows_for
-from fast_metrics import category_metrics
+from transprobe.common import read_json,atomic_json,setup
+from transprobe.data.image_io import rows_for
+from transprobe.metrics.fast_metrics import category_metrics
 assert (root/'audit/evaluation_complete.json').is_file()
 rows=rows_for('MVTec');category=sorted({r['class_name'] for r in rows})[0]
 rows=[r for r in rows if r['class_name']==category][:32];assert len(rows)==32

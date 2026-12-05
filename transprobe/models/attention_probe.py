@@ -4,8 +4,8 @@ At blocks 6/12/18/24 replace QK attention by VV, then apply that block's
 original residual and MLP. The factual stream is never modified; interventions
 do not accumulate across blocks. This differs from cumulative DPAM surgery.
 """
-from common import ROOT
-from backbone import FrozenCLIP
+from transprobe.common import ROOT
+from transprobe.models.backbone import FrozenCLIP
 import torch
 from torch import nn
 from torch.nn import functional as F

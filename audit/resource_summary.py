@@ -3,7 +3,7 @@ import json,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 import torch
-from common import read_json,atomic_json,config,sha
+from transprobe.common import read_json,atomic_json,config,sha
 assert read_json(root/'pipeline_status.json')['phase']=='complete'
 assert read_json(root/'audit/completion_verification.json')['complete']
 policy=read_json(root/'execution_policy.json');sessions=[read_json(p) for p in sorted((root/'audit/resources').glob('*/session.json'))]

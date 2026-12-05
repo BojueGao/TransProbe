@@ -2,22 +2,22 @@
 import hashlib,json,math,os,time
 import torch
 from torch.utils.data import DataLoader
-from common import ROOT,ARMS,setup,config,sha,tensor_sha,read_json,atomic_json,checkpoint,rng_state,restore_rng
-from data import Source,FullCoverageSchedule,collate,gpu_targets
-from encoder import Encoder
-from models import BaseModel,StaticModel,localization
-from replay_train import load_frozen,status
-from augmentation import style_plan,styled
-from losses import refinement_loss
-from tensor_ops import resize
-from window_features import WindowFeatures,shared_anchor
-from window_head import WindowHead
+from transprobe.common import ROOT,ARMS,setup,config,sha,tensor_sha,read_json,atomic_json,checkpoint,rng_state,restore_rng,code_hashes
+from transprobe.data.dataset import Source,FullCoverageSchedule,collate,gpu_targets
+from transprobe.models.encoder import Encoder
+from transprobe.models.localization import BaseModel,StaticModel,localization
+from transprobe.training.replay_train import load_frozen,status
+from transprobe.data.augmentation import style_plan,styled
+from transprobe.training.losses import refinement_loss
+from transprobe.tensor_ops import resize
+from transprobe.models.window_features import WindowFeatures,shared_anchor
+from transprobe.models.window_head import WindowHead
 
 def main(max_steps=None):
     setup();cfg=config();stage='controls';run=ROOT/'runs'/stage;run.mkdir(exist_ok=True,parents=True)
     if (run/'complete.json').exists():assert sha(run/'final.pt')==read_json(run/'complete.json')['final_sha256'];return
     source=Source();schedule=FullCoverageSchedule(source.rows)
-    settings=dict(stage=stage,protocol_sha256=sha(ROOT/'protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256={p.name:sha(p) for p in sorted(ROOT.glob('*.py'))})
+    settings=dict(stage=stage,protocol_sha256=sha(ROOT/'protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256=code_hashes())
     if (run/'config.json').exists():assert read_json(run/'config.json')==settings
     else:atomic_json(run/'config.json',settings)
     initial=WindowHead(ARMS[0]).state_dict();models={n:WindowHead(n).cuda() for n in ARMS}

@@ -2,7 +2,7 @@ import json,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 import torch
-from common import read_json,tensor_sha,atomic_json
+from transprobe.common import read_json,tensor_sha,atomic_json
 checks={}
 for stage in ['base','static','detection']:
     current=torch.load(root/f'runs/{stage}/final.pt',map_location='cpu',weights_only=False)

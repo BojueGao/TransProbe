@@ -2,10 +2,10 @@
 import math
 import torch
 from torch.nn import functional as F
-from common import config,rng_state,restore_rng
-from attention_probe import AttentionProbe
-from augmentation import styled
-from tensor_ops import resize
+from transprobe.common import config,rng_state,restore_rng
+from transprobe.models.attention_probe import AttentionProbe
+from transprobe.data.augmentation import styled
+from transprobe.tensor_ops import resize
 
 def spatial(features,size):
     b,l,n,d=features.shape;g=math.isqrt(n)

@@ -1,5 +1,8 @@
 import os,subprocess,sys,time,fcntl
-from common import ROOT,config,read_json,atomic_json,sha
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from transprobe.common import ROOT,config,read_json,atomic_json,sha
 
 def main():
     lock=open(ROOT/'pipeline.lock','w');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
@@ -11,7 +14,7 @@ def main():
     for name,digest in seal['root_code'].items():assert sha(ROOT/name)==digest
     commands=[('train_'+stage,['train.py','--stage',stage]) for stage in config()['stages']]
     commands.insert(3,('replay_check',['audit/replay_check.py']))
-    commands += [('evaluation',['evaluate.py']),('report',['report.py']),('verification',['verify.py'])]
+    commands += [('evaluation',['evaluate.py']),('report',['-m','transprobe.metrics.report']),('verification',['audit/verify.py'])]
     for name,args in commands:
         atomic_json(ROOT/'pipeline_status.json',dict(phase=name,pid=os.getpid(),time=time.time()))
         with (ROOT/f'audit/{name}.log').open('a',buffering=1) as log:

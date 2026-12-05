@@ -1,23 +1,28 @@
 # 代码目录与职责
 
-根目录科学代码与已完成 v33 r1 一致；SOURCE_PROVENANCE.json 记录每个复制文件的原路径及哈希。
+## 常用入口
 
-| 文件 | 职责 |
+| 文件 | 用途 |
 | --- | --- |
-| backbone.py / encoder.py / attention_probe.py | CLIP、事实特征及独立单层 VV 干预 |
-| models.py / blocks.py / detection.py | 基础语义模型、静态细化、独立全局/局部检测 |
-| window_features.py / window_head.py | 四窗口对齐与五组匹配定位头 |
-| losses.py / augmentation.py / aa_preprocessing.py | 损失、源特征统计增强、AA-CLIP 图像增强 |
-| data.py / image_io.py | 源图采样、数据清单、图像掩码读取 |
-| train.py / replay_train.py / train_windows.py | 四阶段训练与检查点恢复 |
-| predictor.py / tools/predict.py | 无目标标签的原图推理 |
-| evaluate.py / metrics.py / fast_metrics.py / auc_gpu.py / report.py | 完整评测及历史比较 |
-| preflight.py / audit/replay_check.py | 训练前检查、基础/静态/检测的 v32 数值重建 |
-| audit/ | 原实验的完整运行、采样、验证、归档代码 |
-| scripts/ | 本次整理增加的路径配置、静态检查与分阶段资源记录工具 |
-| manifests/ | 实际样本 ID、标签、掩码和评测清单 |
-| references/ | v28/v31/v32 统计参考与摘要哈希，均不含权重 |
+| [train.py](../train.py) | 四阶段训练与检查点恢复 |
+| [evaluate.py](../evaluate.py) | 评测固定目标数据集 |
+| [predict.py](../predict.py) | 原图推理，输出图像分数和像素异常图 |
 
-旧 `launch.py`、`run_pipeline.py` 以及 audit 中包含 stop/launch/resume/archive 的运维脚本为完整源码记录。部分依赖原实验 PID、历史目录或旧锁配置；新解压工程不直接执行这些历史入口。使用本包 README 的新运行命令。
+## 实现目录
 
-`verify.py` 的完整逐图历史比对、`audit/provenance.py`、`audit/check_data.py`、`audit/analyze.py` 等历史审计还需要服务器旧版本目录或缓存。它们完整保留，但新机器的训练/主评测不以这些外部历史文件为前提；需用它们时应先恢复相应只读档案。`audit/replay_check.py` 只需要本包 references 中的摘要和新训练模型。
+| 位置 | 职责 |
+| --- | --- |
+| [transprobe/models/](../transprobe/models/) | 冻结 CLIP、事实与干预特征、全局与局部检测、窗口校正头 |
+| [transprobe/data/](../transprobe/data/) | 源域采样、清单读取、图像与掩码读取、训练增强 |
+| [transprobe/training/](../transprobe/training/) | 训练预检、各阶段实现和损失函数 |
+| [transprobe/metrics/](../transprobe/metrics/) | 图像与像素指标、PRO、比较报告 |
+| [transprobe/common.py](../transprobe/common.py)、[tensor_ops.py](../transprobe/tensor_ops.py) | 公共路径、配置、张量操作和检查点工具 |
+| [scripts/](../scripts/) | 数据路径配置、源码检查、分阶段执行与资源记录 |
+| [tools/](../tools/) | 推理兼容入口、速度测试和源域诊断 |
+| [audit/](../audit/) | 原实验启动器与验证脚本 |
+| [manifests/](../manifests/)、[configs/](../configs/) | 样本 ID、标签与数据划分，数据根目录模板与 CLIP 权重配置 |
+| [references/](../references/) | 评测报告和回放校验需要的参考统计与参数摘要 |
+
+用 [运行指南](RUNNING.md) 中的 `scripts/run_stage.py` 或 `scripts/run_all.sh` 执行各阶段。原实验启动器位于 `audit/launch.py`、`audit/launch_legacy.py` 与 `audit/run_pipeline.py`，部分审计步骤需读取原服务器上的历史目录或缓存。标准训练与评测使用仓库自带的回放参考摘要。
+
+[SOURCE_PROVENANCE.json](../SOURCE_PROVENANCE.json) 记录归档时的路径与 SHA-256。调整了导入或路径的文件另记当前仓库校验值。

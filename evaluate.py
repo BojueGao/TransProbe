@@ -3,11 +3,11 @@ from collections import defaultdict
 import numpy as np
 import torch
 from torch.utils.data import DataLoader
-from common import ROOT,NAMES,DETECTORS,TARGETS,config,sha,read_json,atomic_json
-from image_io import Images,rows_for
-from aa_preprocessing import MEAN,STD
-from fast_metrics import category_metrics
-from predictor import Predictor
+from transprobe.common import ROOT,NAMES,DETECTORS,TARGETS,config,sha,read_json,atomic_json
+from transprobe.data.image_io import Images,rows_for
+from transprobe.data.aa_preprocessing import MEAN,STD
+from transprobe.metrics.fast_metrics import category_metrics
+from transprobe.models.predictor import Predictor
 
 @torch.no_grad()
 def main():

@@ -2,7 +2,7 @@
 import json,sys
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
-from common import sha,read_json,atomic_json
+from transprobe.common import sha,read_json,atomic_json
 attempt=root.parent/'v33_attempts/r0_centered_content_20261203'
 assert attempt.is_dir() and not (attempt/'results/raw').exists()
 amendment=read_json(attempt/'audit/fairness_amendment.json')

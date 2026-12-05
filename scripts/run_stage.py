@@ -14,14 +14,14 @@ from pathlib import Path
 
 ROOT=Path(__file__).resolve().parents[1]
 JOBS={
-    'preflight':('preflight.py',[]),
+    'preflight':('transprobe/training/preflight.py',[]),
     'base':('train.py',['--stage','base']),
     'static':('train.py',['--stage','static']),
     'detection':('train.py',['--stage','detection']),
     'replay_check':('audit/replay_check.py',[]),
     'controls':('train.py',['--stage','controls']),
     'evaluate':('evaluate.py',[]),
-    'report':('report.py',[]),
+    'report':('transprobe/metrics/report.py',[]),
     'benchmark':('tools/benchmark.py',[]),
 }
 

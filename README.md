@@ -2,6 +2,16 @@
 
 本仓库提供 TransProbe `v33-window-aligned-amplitude-response / r1`（E005）的源代码、固定实验协议、依赖版本和运行命令。复现参数以仓库中的 [protocol.json](protocol.json)、数据清单和训练脚本为准。
 
+## 代码入口
+
+| 入口 | 用途 |
+| --- | --- |
+| [train.py](train.py) | 训练 `base`、`static`、`detection` 和 `controls` 四个阶段 |
+| [evaluate.py](evaluate.py) | 执行目标数据集评测，生成图像级和像素级指标 |
+| [predict.py](predict.py) | 输入图像和对象类别，生成图像分数与异常图 |
+
+核心代码集中在 [transprobe/](transprobe/)。其中 [models/](transprobe/models/) 放模型与探针，[data/](transprobe/data/) 放数据和预处理，[training/](transprobe/training/) 放训练与损失，[metrics/](transprobe/metrics/) 放指标和报告。
+
 ## 论文总体框架
 
 ![论文图 2，TransProbe 总体框架](docs/paper/figure-2-framework.png)
@@ -89,7 +99,7 @@ bash scripts/run_all.sh --execute   # 执行训练、评测与报告生成
 export CUDA_VISIBLE_DEVICES="$(python -c 'import json; print(json.load(open("execution_policy.json"))["gpu_uuid"])')"
 export TRANSPROBE_DISABLE_SOURCE_CACHE=1
 export TRANSPROBE_DISABLE_TARGET_CACHE=1
-python tools/predict.py --images /absolute/path/example.png --category bottle \
+python predict.py --images /absolute/path/example.png --category bottle \
   --arm D_response --detector global_local --output /absolute/path/prediction
 ```
 

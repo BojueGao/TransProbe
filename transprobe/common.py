@@ -3,7 +3,7 @@ os.environ.setdefault('CUBLAS_WORKSPACE_CONFIG', ':4096:8')
 from pathlib import Path
 import numpy as np
 import torch
-ROOT = Path(__file__).resolve().parent
+ROOT = Path(__file__).resolve().parents[1]
 TARGETS = ['HeadCT','BrainMRI','Br35H','MVTec','MPDD','BTAD','SDD','DTD-S','ISIC','ColonDB','ClinicDB','Kvasir','TN3K','DAGM']
 ARMS = ['A_static','B_intervened','C_concat','D_response','E_direction']
 NAMES = ['global_static','window_anchor',*ARMS]
@@ -23,6 +23,12 @@ def sha(path):
     with Path(path).open('rb') as stream:
         for data in iter(lambda:stream.read(1024*1024),b''):h.update(data)
     return h.hexdigest()
+def code_hashes():
+    """Record the entry points and implementation modules for resume checks."""
+    paths = [*ROOT.glob("*.py"), *(ROOT / "transprobe").rglob("*.py")]
+    return {p.relative_to(ROOT).as_posix(): sha(p) for p in sorted(paths)}
+
+
 def tensor_sha(state):
     h=hashlib.sha256()
     for name,value in sorted(state.items()):

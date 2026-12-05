@@ -8,8 +8,8 @@ import torch
 from torch.utils.data import Dataset
 from torchvision.transforms import functional as TF
 from torchvision.transforms import InterpolationMode
-from aa_preprocessing import AAClipPreprocessing, MEAN, STD, presentation_seed
-from common import ROOT, read_json
+from transprobe.data.aa_preprocessing import AAClipPreprocessing, MEAN, STD, presentation_seed
+from transprobe.common import ROOT, read_json
 
 _cache_path=Path.home()/'.cache/transprobe_v29_source/complete.json'
 _cache=read_json(_cache_path) if _cache_path.is_file() else None

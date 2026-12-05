@@ -2,7 +2,7 @@
 import json,os,shutil,subprocess,sys,time
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
-from common import read_json,atomic_json,sha
+from transprobe.common import read_json,atomic_json,sha
 from gpu_resources import query
 session=sys.argv[1];assert session.replace('_','').isalnum()
 record_path=root/'audit/execution_history'/session;assert not record_path.exists(),'Session already registered; inspect it before any restart'

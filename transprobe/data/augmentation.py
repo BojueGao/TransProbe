@@ -1,7 +1,7 @@
 """Source-only weak feature-statistic augmentation; target inference has none."""
 import torch
 from torch.nn import functional as F
-from common import config
+from transprobe.common import config
 
 @torch.no_grad()
 def style_plan(features,categories,labels):

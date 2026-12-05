@@ -1,12 +1,13 @@
 """Frozen AA-CLIP backbone, using original CLIP attention and QuickGELU."""
-from pathlib import Path
 import sys
 import types
 import torch
 from torch import nn
 from torch.nn import functional as F
 
-BASE = Path(__file__).resolve().parent/'vendor/aa_clip'
+from transprobe.common import ROOT
+
+BASE = ROOT / 'vendor' / 'aa_clip'
 sys.path.insert(0, str(BASE))
 from model.clip import create_model, _MODEL_CONFIGS
 from model.tokenizer import tokenize

@@ -2,7 +2,7 @@ import math
 import torch
 from torch import nn
 from torch.nn import functional as F
-from tensor_ops import resize
+from transprobe.tensor_ops import resize
 
 class ControlHead(nn.Module):
     def __init__(self,arm):

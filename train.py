@@ -1,9 +1,9 @@
 import argparse
-from replay_train import load_frozen,main as replay
+from transprobe.training.replay_train import load_frozen,main as replay
 
 def main(stage,max_steps=None):
     if stage=='controls':
-        from train_windows import main as windows
+        from transprobe.training.train_windows import main as windows
         return windows(max_steps=max_steps)
     assert stage in ['base','static','detection']
     return replay(stage,max_steps)

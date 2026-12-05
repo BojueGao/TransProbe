@@ -6,9 +6,9 @@ from torch.nn import functional as F
 from torch.utils.data import Dataset
 from torch.utils.data._utils.collate import default_collate
 from scipy.ndimage import label as components
-from aa_preprocessing import AAClipPreprocessing, presentation_seed
-from image_io import read_pil, open_mask, rows_for
-from common import config
+from transprobe.data.aa_preprocessing import AAClipPreprocessing, presentation_seed
+from transprobe.data.image_io import read_pil, open_mask, rows_for
+from transprobe.common import config
 
 def region_targets(mask,grid=72):
     labs,count=components(mask[0].numpy()>0,structure=np.ones((3,3),dtype=np.int8))

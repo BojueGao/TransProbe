@@ -4,17 +4,17 @@ import numpy as np
 import torch
 from torch.nn import functional as F
 from torch.utils.data import DataLoader
-from common import ROOT,ARMS,setup,config,sha,tensor_sha,atomic_json,read_json,rng_state,restore_rng
-from data import Source,FullCoverageSchedule,collate,gpu_targets
-from encoder import Encoder
-from models import BaseModel,StaticModel,localization
-from detection import DetectionModel,detection_loss,styled_global
-from augmentation import style_plan,styled
-from losses import base_loss,refinement_loss
-from window_head import WindowHead
-from window_features import WindowFeatures,shared_anchor
-from tensor_ops import resize
-from fast_metrics import category_metrics
+from transprobe.common import ROOT,ARMS,setup,config,sha,tensor_sha,atomic_json,read_json,rng_state,restore_rng
+from transprobe.data.dataset import Source,FullCoverageSchedule,collate,gpu_targets
+from transprobe.models.encoder import Encoder
+from transprobe.models.localization import BaseModel,StaticModel,localization
+from transprobe.models.detection import DetectionModel,detection_loss,styled_global
+from transprobe.data.augmentation import style_plan,styled
+from transprobe.training.losses import base_loss,refinement_loss
+from transprobe.models.window_head import WindowHead
+from transprobe.models.window_features import WindowFeatures,shared_anchor
+from transprobe.tensor_ops import resize
+from transprobe.metrics.fast_metrics import category_metrics
 
 def main():
     setup();cfg=config();base=BaseModel().cuda()

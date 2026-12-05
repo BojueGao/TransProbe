@@ -30,7 +30,7 @@ def main():
                     row.pop('root',None)
             if orig != new:
                 errors.append(f'Manifest semantics changed: {rel}')
-        elif not path.is_file() or digest(path)!=record['sha256']:
+        elif not path.is_file() or digest(path)!=record.get('repository_sha256', record['sha256']):
             errors.append(f'Source hash mismatch: {rel}')
     py=list(ROOT.rglob('*.py'))
     for path in py:

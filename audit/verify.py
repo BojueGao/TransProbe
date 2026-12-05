@@ -1,9 +1,12 @@
-import hashlib,json,math
+import hashlib,json,math,sys
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 import numpy as np
 import torch
 from sklearn.metrics import roc_auc_score,average_precision_score
-from common import ROOT,NAMES,DETECTORS,TARGETS,config,read_json,atomic_json,sha,tensor_sha
-from image_io import rows_for
+from transprobe.common import ROOT,NAMES,DETECTORS,TARGETS,config,read_json,atomic_json,sha,tensor_sha
+from transprobe.data.image_io import rows_for
 
 def main():
     total_images=checks=0;maximum_detection_error=0.

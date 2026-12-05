@@ -2,7 +2,7 @@
 import fcntl, json, os, subprocess, sys, time
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
-from common import read_json,atomic_json,config
+from transprobe.common import read_json,atomic_json,config
 
 def status(phase,**extra):
     row=dict(phase=phase,pid=os.getpid(),time=time.time(),**extra)

@@ -2,7 +2,7 @@
 import hashlib, json, sys, tarfile
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
-from common import read_json, atomic_json, sha
+from transprobe.common import read_json, atomic_json, sha
 
 assert read_json(root/'audit/completion_verification.json')['complete']
 assert read_json(root/'audit/input_preservation_final.json')['all_historical_weights_unchanged']

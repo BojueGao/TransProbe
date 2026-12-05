@@ -2,9 +2,9 @@ import time,json
 import torch
 from torch.utils.data import DataLoader
 from inference import Predictor
-from common import ROOT,atomic_json
-from image_io import Images,rows_for
-from aa_preprocessing import MEAN,STD
+from transprobe.common import ROOT,atomic_json
+from transprobe.data.image_io import Images,rows_for
+from transprobe.data.aa_preprocessing import MEAN,STD
 
 def main():
     assert (ROOT/'audit/evaluation_complete.json').exists()

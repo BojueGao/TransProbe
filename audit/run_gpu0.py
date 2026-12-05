@@ -2,7 +2,7 @@
 import json,os,subprocess,sys,time
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
-from common import atomic_json,read_json,sha,config
+from transprobe.common import atomic_json,read_json,sha,config
 from gpu_resources import sample
 
 def main():
@@ -19,7 +19,7 @@ def main():
     session_start=time.time();records=[];pid=os.getpid();(root/'pipeline.pid').write_text(str(pid))
     jobs=[('train_'+s,'train.py',['--stage',s],root/f'runs/{s}/complete.json') for s in config()['stages']]
     jobs.insert(3,('replay_check','audit/replay_check.py',[],root/'audit/v32_replay_verified.json'))
-    jobs += [('evaluation','evaluate.py',[],root/'audit/evaluation_complete.json'),('report','report.py',[],root/'results/comparison.json'),('verification','verify.py',[],root/'audit/completion_verification.json'),
+    jobs += [('evaluation','evaluate.py',[],root/'audit/evaluation_complete.json'),('report','transprobe/metrics/report.py',[],root/'results/comparison.json'),('verification','audit/verify.py',[],root/'audit/completion_verification.json'),
         ('inference_verification','audit/check_prediction.py',[],root/'audit/inference_verification.json'),('latency','tools/benchmark.py',[],root/'audit/final_latency.json'),
         ('source_diagnostic','tools/diagnose_source.py',[],root/'results/source_diagnostic/diagnostic.json'),('preservation','audit/verify_preservation.py',[],root/'audit/input_preservation_final.json'),
         ('attempt_preservation','audit/attempt_preservation.py',[],None),('response_diagnostic','audit/check_response.py',[],root/'results/response_diagnostic.json'),('analysis','audit/analyze.py',[],root/'results/scientific_summary.json')]

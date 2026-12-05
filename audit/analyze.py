@@ -3,7 +3,7 @@ import json,sys,math
 from pathlib import Path
 root=Path(__file__).resolve().parents[1];sys.path.insert(0,str(root))
 import torch
-from common import read_json,atomic_json,config,NAMES,ARMS
+from transprobe.common import read_json,atomic_json,config,NAMES,ARMS
 verification=read_json(root/'audit/completion_verification.json');assert verification['complete']
 assert read_json(root/'audit/post_status.json')['phase']=='complete'
 r=read_json(root/'results/comparison.json');plan=read_json(root/'analysis_plan.json')

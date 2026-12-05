@@ -1,7 +1,7 @@
 """Exact AUROC from float32 score counts; legacy PRO definition is unchanged."""
 import time,numpy as np
 from sklearn.metrics import roc_auc_score,average_precision_score
-from metrics import pro_pair,category_metrics as reference_metrics
+from transprobe.metrics.core import pro_pair,category_metrics as reference_metrics
 
 def ordered_codes(values):
     values=np.asarray(values,dtype=np.float32)
@@ -13,7 +13,7 @@ def pixel_auroc(masks,maps):
     bins=high-low+1
     # Fallback has exactly the same semantics for unusually wide score ranges.
     if bins>8_000_000:
-        from auc_gpu import pixel_auroc as exact_gpu_auc
+        from transprobe.metrics.auc_gpu import pixel_auroc as exact_gpu_auc
         return exact_gpu_auc(masks,maps)
     positives=np.zeros(bins,dtype=np.int64);negatives=np.zeros(bins,dtype=np.int64)
     for start in range(0,len(maps),16):

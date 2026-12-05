@@ -3,10 +3,10 @@ import math
 import torch
 from torch import nn
 from torch.nn import functional as F
-from blocks import VisualAdapter,norm
-from common import config
-from tensor_ops import resize,shift
-from control_head import ControlHead,localization
+from transprobe.models.blocks import VisualAdapter,norm
+from transprobe.common import config
+from transprobe.tensor_ops import resize,shift
+from transprobe.models.control_head import ControlHead,localization
 
 class StateAnchors(nn.Module):
     def __init__(self):

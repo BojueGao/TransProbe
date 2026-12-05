@@ -1,5 +1,5 @@
 import csv,html,json,math
-from common import ROOT,NAMES,DETECTORS,TARGETS,read_json,atomic_json
+from transprobe.common import ROOT,NAMES,DETECTORS,TARGETS,read_json,atomic_json
 
 def main():
     assert (ROOT/'audit/evaluation_complete.json').exists()
