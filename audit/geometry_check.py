@@ -24,5 +24,5 @@ for channel in [0,1]:
     out=fake(x,feature,feature,None,Base(channel));expected=resize(x[:,channel:channel+1].cuda(),74)
     error=float((out['window_patch']-expected).abs().max());assert error<.02
     errors[str(channel)]=error;assert out['coverage_min']>0
-result=dict(passed=True,axis_errors=errors,all_pixels_covered=True,protocol_sha256=sha(root/'protocol.json'))
+result=dict(passed=True,axis_errors=errors,all_pixels_covered=True,protocol_sha256=sha(root/'configs/protocol.json'))
 atomic_json(root/'audit/geometry_verification.json',result);print(json.dumps(result))

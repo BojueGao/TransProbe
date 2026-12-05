@@ -34,7 +34,7 @@ def tensor_sha(state):
     for name,value in sorted(state.items()):
         h.update(name.encode());h.update(value.detach().cpu().contiguous().numpy().tobytes())
     return h.hexdigest()
-def config(): return read_json(ROOT/'protocol.json')
+def config(): return read_json(ROOT/'configs/protocol.json')
 def setup(seed=0):
     visible=os.environ.get('CUDA_VISIBLE_DEVICES','')
     allowed=config()['gpu_uuids_allowed']

@@ -6,7 +6,7 @@ import torch
 from transprobe.common import read_json,atomic_json,config,sha
 assert read_json(root/'pipeline_status.json')['phase']=='complete'
 assert read_json(root/'audit/completion_verification.json')['complete']
-policy=read_json(root/'execution_policy.json');sessions=[read_json(p) for p in sorted((root/'audit/resources').glob('*/session.json'))]
+policy=read_json(root/'configs/execution_policy.json');sessions=[read_json(p) for p in sorted((root/'audit/resources').glob('*/session.json'))]
 assert sessions and all(s['physical_gpu']==0 and s['gpu_uuid']==policy['gpu_uuid'] for s in sessions)
 assert sessions[-1]['completed']
 records=[x for s in sessions for x in s['records'] if not x.get('skipped_existing_output')]

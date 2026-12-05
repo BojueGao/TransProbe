@@ -17,7 +17,7 @@ def main(max_steps=None):
     setup();cfg=config();stage='controls';run=ROOT/'runs'/stage;run.mkdir(exist_ok=True,parents=True)
     if (run/'complete.json').exists():assert sha(run/'final.pt')==read_json(run/'complete.json')['final_sha256'];return
     source=Source();schedule=FullCoverageSchedule(source.rows)
-    settings=dict(stage=stage,protocol_sha256=sha(ROOT/'protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256=code_hashes())
+    settings=dict(stage=stage,protocol_sha256=sha(ROOT/'configs/protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256=code_hashes())
     if (run/'config.json').exists():assert read_json(run/'config.json')==settings
     else:atomic_json(run/'config.json',settings)
     initial=WindowHead(ARMS[0]).state_dict();models={n:WindowHead(n).cuda() for n in ARMS}

@@ -16,7 +16,7 @@ def main():
     p.add_argument('--runtime',action='store_true',help='Also check installed versions and core imports; no CUDA allocation')
     p.add_argument('--weights',action='store_true',help='Also require the public CLIP checkpoint')
     a=p.parse_args()
-    source=json.loads((ROOT/'SOURCE_PROVENANCE.json').read_text(encoding='utf8'))
+    source=json.loads((ROOT/'provenance/SOURCE_PROVENANCE.json').read_text(encoding='utf8'))
     errors=[]
     for rel,record in source['copied_files'].items():
         path=ROOT/rel
@@ -36,7 +36,7 @@ def main():
     for path in py:
         if '.venv' not in path.parts:
             ast.parse(path.read_text(encoding='utf-8-sig'),filename=str(path))
-    cfg=json.loads((ROOT/'protocol.json').read_text(encoding='utf8'))
+    cfg=json.loads((ROOT/'configs/protocol.json').read_text(encoding='utf8'))
     assert cfg['engineering_revision']=='r1' and cfg['seed']==0 and not cfg['validation']
     assert cfg['source_count']==10821 and cfg['epochs_per_stage']==10
     versions={}

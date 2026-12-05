@@ -92,7 +92,7 @@ def main():
     gen=np.random.default_rng(0);mask=gen.random((4,20,20))>.9;maps=np.round(gen.normal(size=mask.shape),2).astype(np.float32)
     _,metrics=category_metrics([0,0,1,1],[.1,.2,.8,.9],mask,maps,verify=True)
     public=sha(ROOT/'vendor/aa_clip/model/ViT-L-14-336px.pt');assert public=='3035c92b350959924f9f00213499208652fc7ea050643e8b385c2dac08641f02'
-    record=dict(all_checks_passed=True,protocol_sha256=sha(ROOT/'protocol.json'),source_only=True,no_task_checkpoint_loaded=True,source_coverage=schedule.coverage,
+    record=dict(all_checks_passed=True,protocol_sha256=sha(ROOT/'configs/protocol.json'),source_only=True,no_task_checkpoint_loaded=True,source_coverage=schedule.coverage,
         base_and_detector_initial_hashes_match_v32=True,matched_heads=checks,detector_image_gradient=det_grad,
         geometry_max_error=geometry_error,constant_map_error=constant_error,null_intervention_exact=True,
         batch1_native_error=feature_error,batch1_detector_error=score_error,metric_reference=metrics,

@@ -6,7 +6,7 @@ import torch
 from transprobe.common import read_json,atomic_json,config,NAMES,ARMS
 verification=read_json(root/'audit/completion_verification.json');assert verification['complete']
 assert read_json(root/'audit/post_status.json')['phase']=='complete'
-r=read_json(root/'results/comparison.json');plan=read_json(root/'analysis_plan.json')
+r=read_json(root/'results/comparison.json');plan=read_json(root/'configs/analysis_plan.json')
 source=read_json(root/'results/source_diagnostic/diagnostic.json');prior_source=read_json(root.parent/'v32/results/source_diagnostic/diagnostic.json')
 assert source['ids']==prior_source['ids'] and source['labels']==prior_source['labels']
 response=read_json(root/'results/response_diagnostic.json')

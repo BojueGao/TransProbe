@@ -34,7 +34,7 @@ def main():
         for name in NAMES:records.append(dict(category=category,arm=name,metrics=category_metrics(labels[sel],scores['global_local'][sel],masks[sel],maps[name][sel])))
         for name in DETECTORS:detection_records.append(dict(category=category,arm=name,metrics=category_metrics(labels[sel],scores[name][sel],None,[])))
     def means(names,records,metrics):return {n:{m:float(np.mean([r['metrics'][m] for r in records if r['arm']==n])) for m in metrics} for n in names}
-    result=dict(role='post-target seen-source diagnostic, all these images used in training; NOT validation',no_selection=True,images=384,ids=ids,labels=labels,image_scores=scores,aggregates=means(NAMES,records,['I_AUROC','I_AP','P_AUROC','PRO']),detection_aggregates=means(DETECTORS,detection_records,['I_AUROC','I_AP']),records=records,detection_records=detection_records,seconds=time.time()-started,checkpoints={s:sha(ROOT/f'runs/{s}/final.pt') for s in config()['stages']},protocol_sha256=sha(ROOT/'protocol.json'))
+    result=dict(role='post-target seen-source diagnostic, all these images used in training; NOT validation',no_selection=True,images=384,ids=ids,labels=labels,image_scores=scores,aggregates=means(NAMES,records,['I_AUROC','I_AP','P_AUROC','PRO']),detection_aggregates=means(DETECTORS,detection_records,['I_AUROC','I_AP']),records=records,detection_records=detection_records,seconds=time.time()-started,checkpoints={s:sha(ROOT/f'runs/{s}/final.pt') for s in config()['stages']},protocol_sha256=sha(ROOT/'configs/protocol.json'))
     atomic_json(folder/'diagnostic.json',result);print(result['detection_aggregates'],flush=True)
 
 if __name__=='__main__':main()

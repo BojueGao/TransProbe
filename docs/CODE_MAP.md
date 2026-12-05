@@ -25,4 +25,4 @@
 
 用 [运行指南](RUNNING.md) 中的 `scripts/run_stage.py` 或 `scripts/run_all.sh` 执行各阶段。原实验启动器位于 `audit/launch.py`、`audit/launch_legacy.py` 与 `audit/run_pipeline.py`，部分审计步骤需读取原服务器上的历史目录或缓存。标准训练与评测使用仓库自带的回放参考摘要。
 
-[SOURCE_PROVENANCE.json](../SOURCE_PROVENANCE.json) 记录归档时的路径与 SHA-256。调整了导入或路径的文件另记当前仓库校验值。
+[SOURCE_PROVENANCE.json](../provenance/SOURCE_PROVENANCE.json) 记录归档时的路径与 SHA-256。调整了导入或路径的文件另记当前仓库校验值。

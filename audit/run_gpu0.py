@@ -6,12 +6,12 @@ from transprobe.common import atomic_json,read_json,sha,config
 from gpu_resources import sample
 
 def main():
-    session=sys.argv[1];policy=read_json(root/'execution_policy.json');uuid=policy['gpu_uuid']
+    session=sys.argv[1];policy=read_json(root/'configs/execution_policy.json');uuid=policy['gpu_uuid']
     assert os.environ.get('CUDA_VISIBLE_DEVICES')==uuid and policy['physical_gpu_index']==0
     assert not policy['shared_gpu_lock'] and not policy['file_locks_in_active_controller']
     assert os.getpgrp()==os.getpid()
     seal=read_json(root/'audit/input_provenance.json')
-    assert sha(root/'protocol.json')==seal['protocol_sha256'] and sha(root/'analysis_plan.json')==seal['analysis_plan_sha256']
+    assert sha(root/'configs/protocol.json')==seal['protocol_sha256'] and sha(root/'configs/analysis_plan.json')==seal['analysis_plan_sha256']
     for name,digest in seal['root_code'].items():assert sha(root/name)==digest
     check=read_json(root/'audit/preflight.json');assert check['all_checks_passed'] and check['protocol_sha256']==seal['protocol_sha256']
     resource_dir=root/'audit/resources'/session;resource_dir.mkdir(parents=True,exist_ok=True)

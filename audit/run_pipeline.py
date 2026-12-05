@@ -8,9 +8,9 @@ def main():
     lock=open(ROOT/'pipeline.lock','w');fcntl.flock(lock,fcntl.LOCK_EX|fcntl.LOCK_NB)
     assert os.environ.get('CUDA_VISIBLE_DEVICES') in config()['gpu_uuids_allowed']
     (ROOT/'audit').mkdir(exist_ok=True);(ROOT/'pipeline.pid').write_text(str(os.getpid()))
-    checks=read_json(ROOT/'audit/preflight.json');assert checks['all_checks_passed'] and checks['protocol_sha256']==sha(ROOT/'protocol.json')
+    checks=read_json(ROOT/'audit/preflight.json');assert checks['all_checks_passed'] and checks['protocol_sha256']==sha(ROOT/'configs/protocol.json')
     seal=read_json(ROOT/'audit/input_provenance.json')
-    assert seal['protocol_sha256']==sha(ROOT/'protocol.json') and seal['analysis_plan_sha256']==sha(ROOT/'analysis_plan.json')
+    assert seal['protocol_sha256']==sha(ROOT/'configs/protocol.json') and seal['analysis_plan_sha256']==sha(ROOT/'configs/analysis_plan.json')
     for name,digest in seal['root_code'].items():assert sha(ROOT/name)==digest
     commands=[('train_'+stage,['train.py','--stage',stage]) for stage in config()['stages']]
     commands.insert(3,('replay_check',['audit/replay_check.py']))

@@ -13,7 +13,7 @@ pipeline = read_json(root / 'pipeline_status.json')
 assert pipeline['phase'] == 'complete'
 assert read_json(root / 'audit/completion_verification.json')['complete']
 assert read_json(root / 'results/resource_summary.json')['all_nine_pre_resume_checkpoints_preserved']
-policy = read_json(root / 'execution_policy.json')
+policy = read_json(root / 'configs/execution_policy.json')
 group = int(pipeline['pid'])
 for _ in range(30):
     rows = [read_process(pid) for pid in owned_pids(group)]

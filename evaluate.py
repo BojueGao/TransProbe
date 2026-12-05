@@ -47,8 +47,8 @@ def main():
                 torch.cuda.empty_cache();t=time.time();results[name]=category_metrics(labels,scores['global_local'],masks,maps.get(name,[]));metric_seconds[name]=time.time()-t
                 print(json.dumps(dict(phase='metrics',dataset=dataset,category=category,arm=name,metrics=results[name])),flush=True)
             detection_results={n:category_metrics(labels,scores[n],None,[]) for n in DETECTORS}
-            atomic_json(result_file,dict(dataset=dataset,category=category,images=len(rows),metrics=results,detection_metrics=detection_results,checkpoint_sha256=weights,protocol_sha256=sha(ROOT/'protocol.json'),inference_seconds=inference_seconds,metric_seconds=metric_seconds))
+            atomic_json(result_file,dict(dataset=dataset,category=category,images=len(rows),metrics=results,detection_metrics=detection_results,checkpoint_sha256=weights,protocol_sha256=sha(ROOT/'configs/protocol.json'),inference_seconds=inference_seconds,metric_seconds=metric_seconds))
             atomic_json(ROOT/'evaluation_status.json',dict(dataset=dataset,category=category,time=time.time()));del maps,masks;torch.cuda.empty_cache()
-    atomic_json(ROOT/'audit/evaluation_complete.json',dict(datasets=TARGETS,arms=NAMES,checkpoint_sha256=weights,protocol_sha256=sha(ROOT/'protocol.json'),time=time.time()))
+    atomic_json(ROOT/'audit/evaluation_complete.json',dict(datasets=TARGETS,arms=NAMES,checkpoint_sha256=weights,protocol_sha256=sha(ROOT/'configs/protocol.json'),time=time.time()))
 
 if __name__=='__main__':main()

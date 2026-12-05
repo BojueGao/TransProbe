@@ -66,7 +66,7 @@ def main():
         for name in [k for k in row if k not in ['metric','datasets']]:
             values=[r[name] for r in report['detection_rows'] if r['metric']==row['metric']];assert abs(math.fsum(values)/len(values)-row[name])<1e-9;checks+=1
     assert all(v for stage in replay.values() for v in stage.values())
-    atomic_json(ROOT/'audit/completion_verification.json',dict(complete=True,images=total_images,metric_arithmetic_checks=checks,all_source_images_used_per_stage=True,identical_initial_base_and_control_tensors=True,final_epoch_exact=True,shared_detection_identical=True,replay_tensor_hashes=replay,all_v32_base_static_detection_tensors_reproduced=True,v32_detection_max_score_error=maximum_detection_error,global_static_metrics_match_v32=True,protocol_sha256=sha(ROOT/'protocol.json')))
+    atomic_json(ROOT/'audit/completion_verification.json',dict(complete=True,images=total_images,metric_arithmetic_checks=checks,all_source_images_used_per_stage=True,identical_initial_base_and_control_tensors=True,final_epoch_exact=True,shared_detection_identical=True,replay_tensor_hashes=replay,all_v32_base_static_detection_tensors_reproduced=True,v32_detection_max_score_error=maximum_detection_error,global_static_metrics_match_v32=True,protocol_sha256=sha(ROOT/'configs/protocol.json')))
     print(json.dumps(read_json(ROOT/'audit/completion_verification.json')))
 
 if __name__=='__main__':main()

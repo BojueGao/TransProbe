@@ -1,6 +1,6 @@
 # v33 r1 实验设置
 
-本说明对应实际完成的固定协议。`../protocol.json` 保留所有机器可读设置，`../analysis_plan.json` 为预先固定的比较及判据。
+本说明对应实际完成的固定协议。`../configs/protocol.json` 保留所有机器可读设置，`../configs/analysis_plan.json` 为预先固定的比较及判据。
 
 ## 任务、数据与评测
 

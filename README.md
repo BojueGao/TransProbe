@@ -1,6 +1,6 @@
 # TransProbe: Transferable Deviation Probes for Zero-Shot Anomaly Detection
 
-本仓库提供 TransProbe `v33-window-aligned-amplitude-response / r1`（E005）的源代码、固定实验协议、依赖版本和运行命令。复现参数以仓库中的 [protocol.json](protocol.json)、数据清单和训练脚本为准。
+本仓库提供 TransProbe `v33-window-aligned-amplitude-response / r1`（E005）的源代码、固定实验协议、依赖版本和运行命令。复现参数以仓库中的 [protocol.json](configs/protocol.json)、数据清单和训练脚本为准。
 
 ## 代码入口
 
@@ -11,6 +11,8 @@
 | [predict.py](predict.py) | 输入图像和对象类别，生成图像分数与异常图 |
 
 核心代码集中在 [transprobe/](transprobe/)。其中 [models/](transprobe/models/) 放模型与探针，[data/](transprobe/data/) 放数据和预处理，[training/](transprobe/training/) 放训练与损失，[metrics/](transprobe/metrics/) 放指标和报告。
+
+实验配置和路径模板见 [configs/](configs/)，样本清单见 [manifests/](manifests/)，发布清单和来源校验见 [provenance/](provenance/)。
 
 ## 论文总体框架
 
@@ -86,7 +88,7 @@ python scripts/check_package.py --runtime --weights
 
 ### 3. 训练、评测和报告
 
-启动脚本按 [execution_policy.json](execution_policy.json) 使用 A100-15 的物理 GPU 0，并记录同一运行目录累计 24 小时的单卡预算。迁移运行时需检查该文件中的 `gpu_uuid` 与 [protocol.json](protocol.json) 中的 `gpu_uuids_allowed`。脚本要求所选设备为物理 GPU 0。完整评测建议预留约 160 GiB 工作空间。
+启动脚本按 [execution_policy.json](configs/execution_policy.json) 使用 A100-15 的物理 GPU 0，并记录同一运行目录累计 24 小时的单卡预算。迁移运行时需检查该文件中的 `gpu_uuid` 与 [protocol.json](configs/protocol.json) 中的 `gpu_uuids_allowed`。脚本要求所选设备为物理 GPU 0。完整评测建议预留约 160 GiB 工作空间。
 
 ```bash
 bash scripts/run_all.sh             # 打印执行计划
@@ -96,7 +98,7 @@ bash scripts/run_all.sh --execute   # 执行训练、评测与报告生成
 执行顺序为 `preflight → base → static → detection → replay_check → controls → evaluate → report`。训练完成后，单图推理使用当前运行的四阶段权重和对象类别名。
 
 ```bash
-export CUDA_VISIBLE_DEVICES="$(python -c 'import json; print(json.load(open("execution_policy.json"))["gpu_uuid"])')"
+export CUDA_VISIBLE_DEVICES="$(python -c 'import json; print(json.load(open("configs/execution_policy.json"))["gpu_uuid"])')"
 export TRANSPROBE_DISABLE_SOURCE_CACHE=1
 export TRANSPROBE_DISABLE_TARGET_CACHE=1
 python predict.py --images /absolute/path/example.png --category bottle \

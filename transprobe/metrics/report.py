@@ -30,7 +30,7 @@ def main():
             if values:result.append(dict(metric=metric,datasets=len(values),**{name:math.fsum(r[name] for r in values)/len(values) for name in [*references,*names]}))
         return result
     aggregates=aggregate(rows,NAMES);detection_aggregates=aggregate(detection_rows,DETECTORS)
-    plan=read_json(ROOT/'analysis_plan.json');comparisons={};detection_comparisons={}
+    plan=read_json(ROOT/'configs/analysis_plan.json');comparisons={};detection_comparisons={}
     for candidate,baseline in plan['contrasts']:
         local={r['dataset']:{m:next(s[candidate]-s[baseline] for s in rows if s['dataset']==r['dataset'] and s['metric']==m) for m in ['P_AUROC','PRO']} for r in rows if r['metric']=='P_AUROC'}
         delta={r['metric']:r[candidate]-r[baseline] for r in aggregates}

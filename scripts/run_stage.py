@@ -58,7 +58,7 @@ def main():
     p.add_argument('stage',choices=JOBS)
     p.add_argument('--execute',action='store_true')
     a=p.parse_args()
-    cfg=read(ROOT/'execution_policy.json')
+    cfg=read(ROOT/'configs/execution_policy.json')
     entry,args=JOBS[a.stage]
     print(json.dumps(dict(stage=a.stage,entry=entry,args=args,execute=a.execute,
         physical_gpu=0,gpu_uuid=cfg['gpu_uuid'],shared_lock=False,budget_hours=24),indent=2),flush=True)

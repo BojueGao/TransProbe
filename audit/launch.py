@@ -6,7 +6,7 @@ assert not (root/'audit/launch.json').exists(),'Launch record exists; inspect ex
 assert read_json(root/'audit/preflight.json')['all_checks_passed']
 assert read_json(root/'audit/geometry_verification.json')['passed']
 assert read_json(root/'audit/data_integrity.json')['all_file_sha256_passed']
-seal=read_json(root/'audit/input_provenance.json');assert seal['protocol_sha256']==sha(root/'protocol.json')
+seal=read_json(root/'audit/input_provenance.json');assert seal['protocol_sha256']==sha(root/'configs/protocol.json')
 for name,digest in seal['root_code'].items():assert sha(root/name)==digest
 env=dict(os.environ,CUDA_VISIBLE_DEVICES=config()['gpu_uuids_allowed'][0],PYTHONUNBUFFERED='1')
 with (root/'audit/controller.log').open('a',buffering=1) as log:

@@ -16,14 +16,14 @@ def status(stage,**extra):
 def load_frozen(stage,model,key=None):
     path=ROOT/f'runs/{stage}/final.pt';done=read_json(ROOT/f'runs/{stage}/complete.json');assert sha(path)==done['final_sha256']
     saved=torch.load(path,map_location='cpu',weights_only=False)
-    assert saved['epoch']==config()['epochs_per_stage'] and saved['protocol_sha256']==sha(ROOT/'protocol.json')
+    assert saved['epoch']==config()['epochs_per_stage'] and saved['protocol_sha256']==sha(ROOT/'configs/protocol.json')
     model.load_state_dict(saved['models'][key or stage]);return model.cuda().requires_grad_(False).eval()
 
 def main(stage,max_steps=None):
     setup();cfg=config();run=ROOT/'runs'/stage;run.mkdir(parents=True,exist_ok=True)
     if (run/'complete.json').exists():assert sha(run/'final.pt')==read_json(run/'complete.json')['final_sha256'];return
     source=Source();schedule=FullCoverageSchedule(source.rows)
-    settings=dict(stage=stage,protocol_sha256=sha(ROOT/'protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),
+    settings=dict(stage=stage,protocol_sha256=sha(ROOT/'configs/protocol.json'),source_manifest_sha256=sha(ROOT/'manifests/VisA.json'),
                   initial_source_orders=schedule.orders,source_coverage=schedule.coverage,code_sha256=code_hashes())
     if (run/'config.json').exists():assert read_json(run/'config.json')==settings,'Code/configuration changed during run'
     else:atomic_json(run/'config.json',settings)
